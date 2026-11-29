@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态简报 · 2026-11-29</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f5f7; margin: 0; padding: 16px; color: #1a1a1a; line-height: 1.65; }
+  .container { max-width: 860px; margin: 0 auto; }
+  .header { background: #1a2b4a; color: #ffffff; padding: 20px 24px; border-radius: 8px; margin-bottom: 16px; }
+  .header h1 { margin: 0 0 6px 0; font-size: 22px; font-weight: 700; }
+  .header p { margin: 0; font-size: 13px; color: #c9d4e6; }
+  .overview { background: #ffffff; border-left: 4px solid #1a2b4a; padding: 18px 20px; border-radius: 6px; margin-bottom: 20px; }
+  .overview h3 { margin: 0 0 10px 0; font-size: 16px; font-weight: 700; color: #1a2b4a; }
+  .overview p { margin: 0 0 12px 0; font-size: 14px; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #e8edf5; color: #1a2b4a; font-size: 12px; padding: 3px 10px; border-radius: 12px; margin: 0 6px 6px 0; font-weight: 600; }
+  .section { background: #ffffff; border-radius: 8px; padding: 18px 20px; margin-bottom: 18px; }
+  .section-title { font-size: 17px; font-weight: 700; color: #1a2b4a; margin: 0 0 14px 0; padding-bottom: 8px; border-bottom: 2px solid #e8edf5; }
+  .item { border-bottom: 1px dashed #dfe3ea; padding-bottom: 14px; margin-bottom: 14px; }
+  .item:last-of-type { border-bottom: none; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 15px; font-weight: 700; color: #14213d; }
+  .stars { font-size: 12px; color: #e0a800; margin-left: 4px; }
+  .impact { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 10px; margin-left: 6px; font-weight: 600; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #b3261e; }
+  .impact-med { background: #fff3d6; color: #8a6100; }
+  .impact-low { background: #e2f0e5; color: #2e6b3e; }
+  .risk-red { display: inline-block; font-size: 11px; background: #fde2e1; color: #b3261e; padding: 2px 8px; border-radius: 10px; margin-left: 6px; font-weight: 600; }
+  .risk-yellow { display: inline-block; font-size: 11px; background: #fff3d6; color: #8a6100; padding: 2px 8px; border-radius: 10px; margin-left: 6px; font-weight: 600; }
+  .item-summary { font-size: 14px; margin: 0 0 10px 0; }
+  .num-up { color: #1a7f37; font-weight: 700; }
+  .num-down { color: #c62828; font-weight: 700; }
+  .num-key { color: #0b5cad; font-weight: 700; }
+  .bilingual { background: #f7f9fc; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+  .en-title { font-size: 13px; font-weight: 700; color: #1a2b4a; margin: 0 0 6px 0; }
+  .en-summary { font-size: 13px; color: #3d4a5c; margin: 0 0 10px 0; }
+  .vocab-card { background: #ffffff; border: 1px solid #e3e8f0; border-radius: 6px; padding: 10px 12px; }
+  .vocab-title { font-size: 12px; font-weight: 700; color: #1a2b4a; margin-bottom: 6px; }
+  .vocab-item { display: inline-block; font-size: 12px; background: #eef2f8; border-radius: 10px; padding: 2px 9px; margin: 0 6px 6px 0; }
+  .vocab-item b { color: #0b5cad; font-weight: 700; }
+  .deepdive { background: #fbfbfd; border: 1px solid #e6e9ef; border-radius: 6px; padding: 8px 12px; margin-bottom: 10px; }
+  .deepdive summary { cursor: pointer; font-size: 13px; font-weight: 700; color: #1a2b4a; }
+  .deepdive-content { padding-top: 8px; }
+  .dl { font-size: 13px; margin: 0 0 8px 0; }
+  .dl-label { font-weight: 700; color: #1a2b4a; }
+  .dl-what { }
+  .dl-prospect { }
+  .dl-vision { }
+  .item-source { font-size: 12px; color: #7a8494; margin: 0; }
+  .item-source a { color: #0b5cad; text-decoration: none; }
+  .trend-comment { background: #eef4ec; border-left: 3px solid #2e6b3e; font-size: 13px; color: #2b3a2e; padding: 10px 14px; border-radius: 4px; margin-top: 6px; }
+  .compare-box { margin: 12px 0; }
+  .compare-side { display: inline-block; width: 47%; vertical-align: top; font-size: 13px; padding: 10px 12px; border-radius: 6px; margin-right: 2%; box-sizing: border-box; }
+  .compare-bull { background: #e8f4ea; color: #1e5230; }
+  .compare-bear { background: #fdeceb; color: #8c2620; }
+  .compare-label { font-weight: 700; margin-bottom: 5px; font-size: 13px; }
+  .timeline { background: #1a2b4a; color: #ffffff; border-radius: 8px; padding: 16px 20px; margin-bottom: 18px; }
+  .timeline h4 { margin: 0 0 12px 0; font-size: 15px; font-weight: 700; }
+  .timeline-item { font-size: 13px; padding: 7px 0; border-bottom: 1px solid #2f4266; }
+  .timeline-item:last-child { border-bottom: none; }
+  .timeline-date { display: inline-block; background: #2f4266; color: #cfe0ff; font-weight: 700; font-size: 12px; padding: 2px 9px; border-radius: 10px; margin-right: 10px; }
+  .footer { text-align: center; font-size: 12px; color: #8a93a3; padding: 14px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🌐 全球动态简报</h1>
+    <p>2026年11月29日 · 七大板块精选 · 高密度信息整合</p>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日主线清晰：全球增长动能被能源价格与高利率双重压制，IMF 将 <span class="num-key">2026</span> 年全球增速锚定在 <span class="num-key">3.0%</span>，而 S&amp;P 警告"更高更久"的通胀正在侵蚀韧性。科技侧则逆势扩张，数据中心资本开支与 AI 工具渗透成为美联储研究焦点，华为终端与国产算力链条持续补位。学术界中国高校在自然指数与高被引榜单上完成历史性登顶，科研重心东移信号增强。整体风向：宏观谨慎、科技乐观、地缘承压。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">📉 全球增速3.0%</span>
+      <span class="overview-tag">⚡ 能源通胀黏性</span>
+      <span class="overview-tag">🤖 AI资本开支潮</span>
+      <span class="overview-tag">🇨🇳 科研重心东移</span>
+      <span class="overview-tag">🔴 供应链重组</span>
+    </div>
+  </div>
+
+  <!-- 板块1 生命科学 -->
+  <div class="section">
+    <h2 class="section-title">🧬 生命科学 / 医学</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">自然指数2026榜单揭晓：浙大登顶，哈佛十年首次跌落榜首</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">2026年度自然指数科研领导者榜单显示，高校榜首十年来首次易主，浙江大学超越哈佛登顶，中国高校整体份额较十年前提升约 <span class="num-up">+40%</span> 量级，标志全球基础科研产出结构发生实质性位移。</p>
+      <div class="bilingual">
+        <p class="en-title">Nature Index 2026: Zhejiang University Overtakes Harvard for First Time in a Decade</p>
+        <p class="en-summary">The Nature Index 2026 research leaders ranking has recorded the first change at the top of its university table in ten years, with Zhejiang University displacing Harvard. The shift reflects a sustained rise in high-quality research output from Chinese institutions and a broadening of the global basic-science landscape.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>research output</b> 科研产出</span>
+            <span class="vocab-item"><b>institutional ranking</b> 机构排名</span>
+            <span class="vocab-item"><b>basic science</b> 基础科学</span>
+            <span class="vocab-item"><b>shift</b> 位移、转变</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>自然指数统计全球机构在顶级期刊上的论文贡献份额，相当于科研界的"联赛积分榜"。榜首易主意味着长期由欧美垄断的高质量论文产出格局被打破，中国高校首次站上单点最高位。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）将带动国际联合实验室与合作项目向中国高校倾斜；中期（3-10年）人才回流与博士生培养规模效应显现，可能重塑生命科学、材料等领域的国际合作分工。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若趋势延续，全球科研评价体系将从"欧美中心"转向多极格局，学术话语权与标准制定权随之分散，科研经费与顶尖人才的全球流向将被重新洗牌。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://news.qq.com/rain/a/20260617A08HYW00" target="_blank">腾讯新闻 · 自然指数2026</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">2026全球高被引科学家名单：中国科学院以264人次居首</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">2026年度全球高被引科学家名单公布，中国内地上榜人次继续攀升，中国科学院以 <span class="num-key">264</span> 人次领跑全球机构，清华、浙大位列高校前二，反映中国在生命科学与交叉学科的高影响力成果持续积累。</p>
+      <div class="bilingual">
+        <p class="en-title">Highly Cited Researchers 2026: Chinese Academy of Sciences Leads with 264 Entries</p>
+        <p class="en-summary">The 2026 Highly Cited Researchers list shows continued growth in mainland China's representation, with the Chinese Academy of Sciences topping all institutions at 264 entries. Tsinghua and Zhejiang University rank first and second among universities, underscoring China's expanding footprint in high-impact life-science and interdisciplinary research.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>highly cited</b> 高被引</span>
+            <span class="vocab-item"><b>interdisciplinary</b> 交叉学科</span>
+            <span class="vocab-item"><b>representation</b> 代表性、占比</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>高被引科学家指其论文被同行引用次数位居全球前1%的学者，是衡量科研影响力的"硬指标"。中科院264人次居首，相当于一个机构撑起了国家级科研影响力基本盘。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，高被引学者聚集将强化重点实验室与临床转化平台建设；中长期看，生命科学领域的基因治疗、免疫学方向有望形成规模化人才梯队。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人才密度持续提升，中国有望从"论文大国"转向"原创药物与疗法输出国"，全球临床试验与生物医药产业链重心将进一步东移。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.sohu.com/a/1103354390_121651744" target="_blank">搜狐 · 2026高被引科学家</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国科研机构在自然指数与高被引榜单双线突破，说明基础研究投入已进入产出兑现期。生命科学作为高被引最集中的领域之一，将成为下一阶段国际科研合作与竞争的核心战场。</div>
+  </div>
+
+  <!-- 板块2 经济金融 -->
+  <div class="section">
+    <h2 class="section-title">💰 经济 / 金融</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">IMF：2026年全球增速3.0%，2027年回升至3.4%</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">IMF《世界经济展望》更新显示，全球增速预计 <span class="num-key">2026</span> 年为 <span class="num-key">3.0%</span>、<span class="num-key">2027</span> 年回升至 <span class="num-up">3.4%</span>，累计基本持平，但增长分化加剧、通胀反弹风险重燃，韧性正承受压力。</p>
+      <div class="bilingual">
+        <p class="en-title">IMF Projects 3.0% Global Growth in 2026, 3.4% in 2027</p>
+        <p class="en-summary">The IMF World Economic Outlook Update projects global growth at 3.0 percent for 2026 and 3.4 percent for 2027, broadly unchanged cumulatively. The report highlights widening growth divergences and renewed inflation pressures that are straining economic resilience.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>growth divergence</b> 增长分化</span>
+            <span class="vocab-item"><b>inflation pressure</b> 通胀压力</span>
+            <span class="vocab-item"><b>resilience</b> 韧性</span>
+            <span class="vocab-item"><b>projection</b> 预测</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>IMF预测相当于全球经济的"天气预报"：3.0%意味着增长温和但未失速，3.4%的回升则依赖通胀受控与利率下行。分化加剧意味着"有的国家复苏、有的继续低迷"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，2027年回升预期为权益市场提供支撑；中期看，若能源价格维持高位，通胀黏性可能迫使央行推迟降息，压制投资与消费。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若分化持续，全球经济可能演化为"高增长科技板块+低增长传统板块"的双轨结构，政策协调难度上升，新兴市场融资成本长期偏高。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.imf.org/en/publications/weo/issues/2026/07/08/world-economic-outlook-update-july-2026" target="_blank">IMF · World Economic Outlook Update</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">S&amp;P Global：能源价格冲击叠加主权收益率上行，全球风险扩大</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">S&amp;P Global 9月展望指出，"更高更久"的能源价格意味着通胀更高更久、增长更低更久；主权收益率上行与 PMI 韧性并存，正考验各国央行的政策空间。</p>
+      <div class="bilingual">
+        <p class="en-title">S&amp;P Global: Energy Shocks and Rising Sovereign Yields Widen Global Risks</p>
+        <p class="en-summary">S&amp;P Global's September outlook warns that higher-for-longer energy prices imply higher-for-longer inflation and lower-for-longer growth. Rising sovereign yields combined with resilient PMIs are testing central banks' room for manoeuvre.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>sovereign yield</b> 主权债收益率</span>
+            <span class="vocab-item"><b>higher-for-longer</b> 长期维持高位</span>
+            <span class="vocab-item"><b>policy space</b> 政策空间</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>能源贵→运输与制造成本高→物价难降→央行不敢降息→政府借债成本高。这条链条一旦锁死，经济就像"踩着刹车爬坡"，动力持续被消耗。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，高收益率将压制房地产与高负债企业；中期看，若能源供给改善，通胀回落可为降息打开窗口。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若"高利率+高能源"成为常态，全球资本将更偏好现金流稳定的资产，重资产行业融资难度上升，能源转型投资节奏可能被迫放缓。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/global-economic-outlook-september-2026" target="_blank">S&amp;P Global · Global Economic Outlook</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美联储研究：数据中心资本开支爆发，AI工具渗透率快速提升</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">美联储 FEDS 工作论文记录到数据中心资本投资热潮与 AI 工具在企业中的加速采用，显示 AI 相关投资正成为拉动美国资本开支的重要变量，并对生产率与通胀路径产生结构性影响。</p>
+      <div class="bilingual">
+        <p class="en-title">Fed Research Documents Data Center Capex Boom and Rapid AI Adoption</p>
+        <p class="en-summary">A Federal Reserve working paper documents a boom in data center capital investment and the accelerating adoption of AI tools across firms. The findings suggest AI-related spending is becoming a material driver of US capital expenditure with structural implications for productivity and inflation.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>capex</b> 资本开支</span>
+            <span class="vocab-item"><b>adoption rate</b> 采用率</span>
+            <span class="vocab-item"><b>productivity</b> 生产率</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>数据中心是 AI 的"发电厂"，其建设热潮相当于新一轮基建投资。AI 工具渗透率上升意味着企业开始用 AI 替代或增强人力，直接影响效率与用工结构。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，算力与电力需求激增带动相关产业链；中期看，若生产率提升兑现，可对冲部分通胀压力，为货币政策提供缓冲。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若 AI 渗透率持续走高，劳动力市场结构将深刻重塑，白领岗位任务被重新切分，政策需在再培训与社会保障上提前布局。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.federalreserve.gov/econres/feds/2026.htm" target="_blank">Federal Reserve · FEDS 2026</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        IMF 认为 2027 年全球增速回升至 3.4%，AI 资本开支与生产率改善将提供新动能。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        S&amp;P Global 警告能源价格与主权收益率"更高更久"，通胀黏性压制降息空间与增长。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：宏观判断出现明显分歧——机构在"AI 拉动增长"与"能源通胀压制"之间拉锯。短期市场将围绕央行降息节奏定价，任何能源价格波动都可能放大波动率。</div>
+  </div>
+
+  <!-- 板块3 人工智能 -->
+  <div class="section">
+    <h2 class="section-title">🤖 人工智能</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">OpenAI 将安全防御经验产品化，举办 Cyber at the Frontier 活动</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">OpenAI 表示正把自身防御经验转化为面向客户的安全工具，并将在周四举办 "Cyber at the Frontier" 活动，标志其从模型提供方向"AI 安全能力输出方"延伸。</p>
+      <div class="bilingual">
+        <p class="en-title">OpenAI Turns Defensive Lessons into Customer-Facing Security Tools</p>
+        <p class="en-summary">OpenAI is converting its internal defensive lessons into practical tools for customers and will host a "Cyber at the Frontier" event on Thursday. The move signals a shift from pure model provision toward exporting AI security capabilities.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>defensive</b> 防御性的</span>
+            <span class="vocab-item"><b>capability export</b> 能力输出</span>
+            <span class="vocab-item"><b>frontier</b> 前沿</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>相当于把自己"挨过的打"变成"防身术"卖给客户。AI 公司从卖模型转向卖安全能力，是商业模式的一次延伸。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，企业级 AI 安全需求旺盛；中期看，安全能力或成为模型厂商差异化竞争的关键维度。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若 AI 安全成为基础设施，未来企业采购 AI 将像买保险一样标配安全服务，行业标准与合规体系随之成型。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://x.com/OpenAI" target="_blank">OpenAI · X</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek 持续开源，47 个 GitHub 仓库构建开放生态</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">DeepSeek 官网与 GitHub 显示其已维护 <span class="num-key">47</span> 个开源仓库，覆盖模型与工具链，并同步提供 API 平台与 iOS/Android 应用，坚持开源与通用 AI 双线推进。</p>
+      <div class="bilingual">
+        <p class="en-title">DeepSeek Maintains 47 Open-Source Repositories, Expanding Open Ecosystem</p>
+        <p class="en-summary">DeepSeek's GitHub presence now spans 47 repositories covering models and tooling, alongside an API platform and mobile apps. The company continues to pursue a dual track of open-source releases and general-purpose AI development.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>open-source</b> 开源的</span>
+            <span class="vocab-item"><b>tooling</b> 工具链</span>
+            <span class="vocab-item"><b>dual track</b> 双轨</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>开源仓库相当于把"配方"公开，让全球开发者免费使用并共建。47 个仓库意味着已形成较完整的工具生态，而非单一模型。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，开源策略加速开发者采用；中期看，生态黏性可转化为 API 与云服务收入。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若开源模型性能持续逼近闭源，AI 能力将更像"水电"一样普及，行业利润从模型层向应用层与应用基础设施迁移。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://github.com/deepseek-ai" target="_blank">DeepSeek · GitHub</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：头部厂商路径分化明显——OpenAI 向安全与商业化纵深，DeepSeek 以开源扩生态。两条路线将共同推高 AI 采用率，但也加剧模型层竞争与安全治理压力。</div>
+  </div>
+
+  <!-- 板块4 硬科技 -->
+  <div class="section">
+    <h2 class="section-title">💻 科技 / 硬科技</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">华为终端矩阵更新：畅享100 Pro Max 搭载 8800mAh 巨鲸电池</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">华为官网显示，畅享 100 Pro Max 搭载 <span class="num-key">8800mAh</span> 巨鲸电池，主打超长续航；Pura 80 Ultra 等旗舰同步在列，终端产品线持续以电池与影像为差异化抓手。</p>
+      <div class="bilingual">
+        <p class="en-title">Huawei Updates Device Lineup with 8,800mAh Battery on Enjoy 100 Pro Max</p>
+        <p class="en-summary">Huawei's official site lists the Enjoy 100 Pro Max with an 8,800mAh "whale" battery targeting extended endurance, alongside flagship Pura 80 Ultra models. The lineup continues to differentiate on battery capacity and imaging.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>battery capacity</b> 电池容量</span>
+            <span class="vocab-item"><b>endurance</b> 续航</span>
+            <span class="vocab-item"><b>differentiation</b> 差异化</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>8800mAh 相当于普通手机电池容量的近两倍，主打"一天半不用充"。在芯片受限背景下，电池与影像成为国产终端最容易做出差异化的赛道。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，大电池+快充组合在中端市场具备强吸引力；中期看，若硅碳负极等材料进步，续航竞争将进一步升级。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若续航焦虑被彻底解决，手机形态与使用场景将被重新定义，移动办公与户外场景的渗透率显著提升。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://consumer.huawei.com/cn/phones/" target="_blank">华为官网 · 手机</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">半导体产业边界持续扩展：从材料定义到系统集成</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">行业资料显示，半导体作为导电性介于导体与绝缘体之间的材料，其产业已从单纯器件制造扩展至设计、制造、封测与设备材料的完整链条，成为全球科技竞争的核心基础设施。</p>
+      <div class="bilingual">
+        <p class="en-title">Semiconductor Industry Expands from Materials to Full-Stack Integration</p>
+        <p class="en-summary">The semiconductor industry has evolved from basic materials science into a full chain spanning design, fabrication, packaging and equipment. It remains the foundational infrastructure underpinning global technological competition.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>fabrication</b> 制造</span>
+            <span class="vocab-item"><b>packaging</b> 封装</span>
+            <span class="vocab-item"><b>infrastructure</b> 基础设施</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>半导体像"数字世界的水泥"，从手机到数据中心都离不开。产业链从材料到封测环环相扣，任一环节受限都会传导至终端。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，先进封装与设备材料成为竞争焦点；中期看，供应链区域化重组将持续推高成本。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若供应链彻底区域化，全球可能形成多套并行标准，效率损失换来的安全冗余成为常态。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://en.m.wikipedia.org/wiki/Semiconductor_industry" target="_blank">Wikipedia · Semiconductor industry</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子计算从实验室走向工程化：存储与算力平台并行推进</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">量子力学相关产业动态显示，量子计算正从理论描述走向工程平台，多家企业将量子与高性能存储、算力调度结合，探索商业化落地路径。</p>
+      <div class="bilingual">
+        <p class="en-title">Quantum Computing Moves from Lab to Engineering Platforms</p>
+        <p class="en-summary">Quantum computing is transitioning from theoretical description toward engineering platforms, with firms combining quantum approaches with high-performance storage and compute scheduling to explore commercialization paths.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>quantum mechanics</b> 量子力学</span>
+            <span class="vocab-item"><b>commercialization</b> 商业化</span>
+            <span class="vocab-item"><b>scheduling</b> 调度</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>量子计算利用量子态并行处理信息，理论上在特定问题上远超经典计算机。工程化意味着从"能不能算"转向"能不能稳定用"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，量子与经典算力混合调度是务实路线；中期看，药物模拟与材料设计或率先受益。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若容错量子计算实现，密码学、药物研发与材料发现将被彻底改写，安全体系需提前迁移至抗量子算法。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://en.m.wikipedia.org/wiki/Quantum_mechanics" target="_blank">Wikipedia · Quantum mechanics</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技呈现"终端补位+底层攻坚"双线格局。华为以电池与影像稳住终端竞争力，半导体与量子则代表长期基础设施竞争，短期难见爆发但战略价值持续上升。</div>
+  </div>
+
+  <!-- 板块5 材料科学 -->
+  <div class="section">
+    <h2 class="section-title">🔬 材料科学</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">三星 The Freestyle+ 便携投影：AI 智能与轻量化材料结合</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">三星推出 The Freestyle+ 便携 AI 投影，支持 <span class="num-key">30</span>–<span class="num-key">100</span> 英寸画面，主打轻量化机身与自动对焦、梯形校正，体现消费电子对轻质材料与光学模组的集成需求。</p>
+      <div class="bilingual">
+        <p class="en-title">Samsung The Freestyle+ Combines AI Smarts with Lightweight Materials</p>
+        <p class="en-summary">Samsung's The Freestyle+ portable AI projector supports 30- to 100-inch images with auto-focus and keystone correction in a lightweight body. The product reflects growing consumer-electronics demand for lightweight materials and integrated optical modules.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>lightweight</b> 轻量化的</span>
+            <span class="vocab-item"><b>keystone correction</b> 梯形校正</span>
+            <span class="vocab-item"><b>optical module</b> 光学模组</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把"影院"装进口袋，靠的是轻质外壳材料与小型化光学模组。材料越轻、散热越好，便携设备性能上限越高。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，便携投影在户外与租房场景渗透；中期看，AR 眼镜等形态将复用轻量化与光学材料成果。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若材料与光学持续小型化，屏幕将"无处不在"，物理显示与虚拟显示边界进一步模糊。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.samsung.com/us/tvs/the-freestyle/" target="_blank">Samsung · The Freestyle</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">电池材料竞赛升级：硅碳负极与大容量电芯成为焦点</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">随着华为等终端厂商将电芯容量推至 <span class="num-key">8800mAh</span> 量级，硅碳负极、高能量密度正极与散热材料的协同优化成为材料科学竞争新焦点。</p>
+      <div class="bilingual">
+        <p class="en-title">Battery Materials Race Intensifies Around Silicon-Carbon Anodes</p>
+        <p class="en-summary">As device makers push cell capacity toward 8,800mAh, silicon-carbon anodes, high-energy-density cathodes and thermal materials are becoming focal points of materials-science competition.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>anode</b> 负极</span>
+            <span class="vocab-item"><b>energy density</b> 能量密度</span>
+            <span class="vocab-item"><b>thermal management</b> 热管理</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>硅碳负极能在同样体积下储存更多锂离子，相当于"把油箱做大"。但硅膨胀问题需材料与结构设计协同解决。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，硅碳负极在高端手机与电动车渗透；中期看，固态电池材料体系将接棒成为下一竞争高地。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若高能量密度与安全兼得，电动航空与长续航储能将成为现实，能源结构转型获得关键材料支撑。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://consumer.huawei.com/cn/phones/" target="_blank">华为官网 · 终端材料</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学正从"幕后"走向"台前"——终端产品的续航、便携与散热体验，本质都是材料竞争的投影。电池与光学材料将成为消费电子差异化的核心变量。</div>
+  </div>
+
+  <!-- 板块6 中国政策 -->
+  <div class="section">
+    <h2 class="section-title">🇨🇳 中国政策与监管</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">A股从一年低位反弹，全球股市周五集体走强</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">路透报道，周五全球股市走强，中国股市从一年低位反弹，美股指数同步上行，市场情绪在政策预期与外部环境边际改善下出现修复迹象。</p>
+      <div class="bilingual">
+        <p class="en-title">Chinese Shares Rebound from One-Year Low as Global Markets Rally</p>
+        <p class="en-summary">Global stock markets rallied on Friday, with Chinese shares bouncing back from a one-year low while US indexes also advanced. Sentiment improved on policy expectations and a marginal easing of external conditions.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>rebound</b> 反弹</span>
+            <span class="vocab-item"><b>sentiment</b> 市场情绪</span>
+            <span class="vocab-item"><b>rally</b> 上涨行情</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>从一年低位反弹意味着市场此前已充分定价悲观预期，任何边际利好都容易触发修复性上涨。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，反弹持续性取决于成交量与政策落地；中期看，若盈利预期改善，估值修复空间打开。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若资本市场信心持续修复，居民资产配置将更多流向权益市场，融资结构随之优化。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.reuters.com/world/china/" target="_blank">Reuters · China News</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">人民币汇率中间价机制持续透明化，外汇管理强调稳定预期</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">国家外汇管理局与中国银行持续公布人民币汇率中间价与外汇牌价，覆盖美元、欧元、日元等主要货币，监管层通过透明化机制稳定跨境资金流动预期。</p>
+      <div class="bilingual">
+        <p class="en-title">China's FX Regulator Emphasizes Transparent Central Parity Mechanism</p>
+        <p class="en-summary">SAFE and Bank of China continue publishing the RMB central parity rate and FX quotes across major currencies. The transparency supports stable expectations for cross-border capital flows.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>central parity rate</b> 中间价</span>
+            <span class="vocab-item"><b>cross-border capital</b> 跨境资本</span>
+            <span class="vocab-item"><b>transparency</b> 透明度</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中间价是每日人民币汇率的"锚"，透明化相当于提前告诉市场"规则不变"，减少恐慌性换汇。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，有助于抑制单边贬值预期；中期看，汇率弹性提升将为货币政策留出更多空间。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人民币国际化持续推进，跨境贸易与投资结算将更多使用本币，降低对单一货币体系的依赖。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.safe.gov.cn/safe/rmbhlzjj/" target="_blank">国家外汇管理局</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：政策端呈现"稳预期+促修复"双目标。股市反弹与汇率透明化共同指向信心管理，后续关键在于政策落地节奏与外部环境的边际变化。</div>
+  </div>
+
+  <!-- 板块7 地缘政治 -->
+  <div class="section">
+    <h2 class="section-title">🌍 地缘政治与国际关系</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">《经济学人》：特朗普深圳之行预期落空，供应链"去风险"存疑</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">《经济学人》评论指出，特朗普在深圳取得进展的期望"从一开始就不现实"，并质疑美国供应链是否真的更具韧性，地缘博弈与产业链重组的不确定性持续上升。</p>
+      <div class="bilingual">
+        <p class="en-title">Economist: Trump's Shenzhen Hopes Were Delusional; Supply-Chain Resilience Questioned</p>
+        <p class="en-summary">The Economist argues that hopes of progress in Shenzhen were always delusional and questions whether America's supply chains are genuinely more resilient. The commentary underscores persistent uncertainty in geopolitical bargaining and industrial restructuring.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>delusional</b> 不切实际的</span>
+            <span class="vocab-item"><b>supply-chain resilience</b> 供应链韧性</span>
+            <span class="vocab-item"><b>restructuring</b> 重组</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>"去风险"指把供应链从单一国家分散到多国。但重组成本高、周期长，短期难以真正实现"既安全又便宜"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，企业将维持"中国+1"布局；中期看，关键矿产与先进制程仍是博弈焦点。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若供应链彻底分裂，全球将出现两套并行技术标准，创新效率下降但安全冗余上升。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.economist.com/topics/geopolitics" target="_blank">The Economist · Geopolitics</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">G20 外长会主席声明发布，多边协调机制持续运转</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">美国国务院披露 G20 外长会主席声明（<span class="num-key">10</span> 月 <span class="num-key">31</span> 日），显示在地缘分歧加剧背景下，多边协调机制仍在维持基本运转，但共识达成难度上升。</p>
+      <div class="bilingual">
+        <p class="en-title">G20 Foreign Ministers' Chair Statement Signals Continued Multilateral Coordination</p>
+        <p class="en-summary">The US State Department published the G20 Foreign Ministers' Meeting chair statement dated October 31. It indicates that multilateral mechanisms continue to function even as geopolitical divergences make consensus harder to reach.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>chair statement</b> 主席声明</span>
+            <span class="vocab-item"><b>multilateral</b> 多边的</span>
+            <span class="vocab-item"><b>consensus</b> 共识</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>主席声明是各方折中后的"最小共识"文本，措辞越模糊，说明分歧越大。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，多边机制仍是大国沟通的必要渠道；中期看，议题将更聚焦气候、债务等低敏感领域。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若多边机制持续弱化，区域小多边协定将填补空白，全球治理呈现"碎片化拼图"格局。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.state.gov/policy-issues/geopolitics/" target="_blank">U.S. Department of State</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">"一带一路"持续扩容，官网与多语种资料同步更新</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">"一带一路"官方网站与多语种百科资料持续更新，覆盖丝绸之路经济带与21世纪海上丝绸之路，显示该倡议在基础设施与贸易联通领域的长期推进节奏未变。</p>
+      <div class="bilingual">
+        <p class="en-title">Belt and Road Initiative Continues Expansion with Updated Multilingual Resources</p>
+        <p class="en-summary">Official Belt and Road portals and multilingual references continue to be updated, covering the Silk Road Economic Belt and the 21st-Century Maritime Silk Road. The initiative maintains its long-term push on infrastructure and trade connectivity.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>connectivity</b> 互联互通</span>
+            <span class="vocab-item"><b>infrastructure</b> 基础设施</span>
+            <span class="vocab-item"><b>initiative</b> 倡议</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>一带一路以基建与贸易通道为核心，相当于在全球铺设"经济血管"，连接资源国与市场国。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，绿色能源与数字基建成为新重点；中期看，项目融资可持续性与债务管理是核心挑战。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若联通网络成熟，亚欧非贸易成本显著下降，区域价值链将更紧密地嵌入全球体系。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.yidaiyilu.gov.cn/" target="_blank">中国一带一路网</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：地缘格局呈现"竞争加剧+机制维持"并存。供应链重组与多边协调同时推进，短期摩擦难消，但全面脱钩成本过高，博弈将长期化、精细化。</div>
+  </div>
+
+  <div class="timeline">
+    <h4>⏰ 近期关键时间节点</h4>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-12-03</span>
+      <span>OpenAI 举办 "Cyber at the Frontier" 安全活动（周四）</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2027 全年</span>
+      <span>IMF 预期全球增速回升至 3.4%，市场关注降息节奏</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">持续跟踪</span>
+      <span>能源价格与主权收益率走势，决定通胀与政策空间</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    全球动态简报 · 2026-11-29 · 信息整合仅供参考，不构成投资建议
+  </div>
+
+</div>
+</body>
+</html>
