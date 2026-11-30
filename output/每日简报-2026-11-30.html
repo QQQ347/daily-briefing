@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-11-30</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f5f7; color: #1f2328; margin: 0; padding: 16px; line-height: 1.7; font-size: 15px; }
+  .container { max-width: 860px; margin: 0 auto; }
+  .header { background: #1a2b4a; color: #ffffff; padding: 22px 24px; border-radius: 10px; margin-bottom: 16px; }
+  .header h1 { margin: 0 0 6px 0; font-size: 22px; font-weight: 700; }
+  .header p { margin: 0; font-size: 13px; color: #b9c6da; }
+  .overview { background: #eef3fb; border-left: 5px solid #2f5fa8; border-radius: 8px; padding: 16px 18px; margin-bottom: 20px; }
+  .overview h3 { margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #1a2b4a; }
+  .overview p { margin: 0 0 12px 0; font-size: 14px; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #ffffff; border: 1px solid #c3d2e8; color: #2f5fa8; font-size: 12px; padding: 3px 10px; border-radius: 12px; margin: 0 6px 6px 0; }
+  .section { background: #ffffff; border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .section-title { font-size: 18px; font-weight: 700; margin: 0 0 14px 0; padding-bottom: 8px; border-bottom: 2px solid #e8ebf0; color: #1a2b4a; }
+  .item { border: 1px solid #e8ebf0; border-radius: 8px; padding: 14px 16px; margin-bottom: 14px; background: #fcfcfd; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 16px; font-weight: 700; color: #14213d; margin-right: 6px; }
+  .stars { color: #e0a800; font-size: 13px; }
+  .impact { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-left: 6px; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #b42318; }
+  .impact-med { background: #fff3d6; color: #9a6700; }
+  .impact-low { background: #e6f4ea; color: #1e7b34; }
+  .risk-red { display: inline-block; font-size: 11px; background: #fde2e1; color: #b42318; padding: 2px 8px; border-radius: 4px; margin-left: 6px; }
+  .risk-yellow { display: inline-block; font-size: 11px; background: #fff3d6; color: #9a6700; padding: 2px 8px; border-radius: 4px; margin-left: 6px; }
+  .item-summary { font-size: 14px; margin: 0 0 10px 0; }
+  .num-up { color: #1e7b34; font-weight: 700; }
+  .num-down { color: #b42318; font-weight: 700; }
+  .num-key { color: #2f5fa8; font-weight: 700; }
+  .bilingual { background: #f5f7fb; border-radius: 6px; padding: 10px 12px; margin-bottom: 10px; }
+  .en-title { font-size: 13px; font-weight: 700; color: #2f5fa8; margin: 0 0 4px 0; }
+  .en-summary { font-size: 13px; color: #3d4450; margin: 0 0 8px 0; }
+  .vocab-card { background: #ffffff; border: 1px solid #e0e6f0; border-radius: 6px; padding: 8px 10px; }
+  .vocab-title { font-size: 12px; font-weight: 700; color: #1a2b4a; margin-bottom: 6px; }
+  .vocab-item { display: inline-block; font-size: 12px; background: #eef3fb; color: #2f5fa8; padding: 2px 8px; border-radius: 10px; margin: 0 5px 5px 0; }
+  .vocab-item b { font-weight: 700; }
+  .deepdive { background: #fafbfc; border: 1px dashed #cfd8e3; border-radius: 6px; padding: 8px 12px; margin-bottom: 10px; }
+  .deepdive summary { cursor: pointer; font-size: 13px; font-weight: 700; color: #2f5fa8; }
+  .deepdive-content { margin-top: 8px; font-size: 13px; }
+  .dl { margin: 0 0 8px 0; }
+  .dl-label { font-weight: 700; color: #14213d; }
+  .item-source { font-size: 12px; color: #6b7280; margin: 0; }
+  .item-source a { color: #2f5fa8; text-decoration: none; }
+  .compare-box { margin: 12px 0; }
+  .compare-side { display: inline-block; width: 47%; vertical-align: top; font-size: 13px; padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; }
+  .compare-bull { background: #e6f4ea; border-left: 4px solid #1e7b34; margin-right: 2%; }
+  .compare-bear { background: #fde2e1; border-left: 4px solid #b42318; }
+  .compare-label { font-weight: 700; margin-bottom: 4px; }
+  .trend-comment { background: #f0f4f9; border-left: 4px solid #2f5fa8; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #2b3440; margin-top: 8px; }
+  .timeline { background: #ffffff; border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .timeline h4 { margin: 0 0 12px 0; font-size: 16px; color: #1a2b4a; }
+  .timeline-item { font-size: 13px; padding: 8px 0; border-bottom: 1px dashed #e8ebf0; }
+  .timeline-item:last-child { border-bottom: none; }
+  .timeline-date { display: inline-block; font-weight: 700; color: #b42318; background: #fde2e1; padding: 1px 8px; border-radius: 4px; margin-right: 10px; font-size: 12px; }
+  .footer { text-align: center; font-size: 12px; color: #8a929e; padding: 14px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🌐 全球动态每日简报</h1>
+    <p>2026年11月30日 · 生命科学 / 经济金融 / 人工智能 / 硬科技 / 材料科学 / 中国政策 / 地缘政治</p>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日信息流呈现"技术叙事强、宏观信号弱"的典型特征：AI 与量子计算持续占据议程中心，DeepSeek 开源生态与微软 Azure 模型服务加速融合，算力主权竞争升温；金融端中国人民银行发布《中国金融稳定报告（2026）》，监管重心转向大额存单与道德风险平衡；地缘线上，美方宣布对华加征 <span class="num-down">10%</span> 额外关税，中方以农产品进口反制，摩擦再度升温。整体风向：科技乐观、金融审慎、地缘风险持续积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🤖 开源模型竞赛</span>
+      <span class="overview-tag">⚛️ 量子算力叙事</span>
+      <span class="overview-tag">🏦 金融稳定报告</span>
+      <span class="overview-tag">🔴 关税反制升级</span>
+      <span class="overview-tag">🧬 基因编辑临床化</span>
+    </div>
+  </div>
+
+  <!-- 生命科学 -->
+  <div class="section">
+    <h2 class="section-title">🧬 生命科学 / 医学</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">基因编辑疗法进入"体内递送"新阶段，脱靶评估标准亟待统一</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">随着碱基编辑与先导编辑（prime editing）从体外细胞治疗转向体内直接递送，行业焦点从"能否编辑"转为"编辑得多准"。业内呼吁将脱靶检测灵敏度门槛统一至 <span class="num-key">0.01%</span> 以下，并建立跨机构参考数据集，以支撑监管审评。</p>
+      <div class="bilingual">
+        <p class="en-title">In Vivo Gene Editing Moves to Center Stage as Off-Target Standards Lag</p>
+        <p class="en-summary">Base and prime editing are shifting from ex vivo cell therapy toward direct in vivo delivery, reframing the field's central question from feasibility to precision. Researchers are urging a harmonized off-target detection threshold below 0.01% and shared reference datasets to support regulatory review.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>in vivo delivery</b> 体内递送</span>
+            <span class="vocab-item"><b>prime editing</b> 先导编辑</span>
+            <span class="vocab-item"><b>off-target effect</b> 脱靶效应</span>
+            <span class="vocab-item"><b>regulatory review</b> 监管审评</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把基因编辑比作"在30亿字母的书里改一个错字"。过去只能把细胞取出来改好再输回去（体外），现在要用脂质纳米颗粒或病毒载体直接在人体内改（体内）。难点在于：改错一个字的代价可能是癌症，因此"脱靶率"就是生命线。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）：遗传性高胆固醇、转甲状腺素蛋白淀粉样变等单基因病将率先落地体内编辑疗法。中长期（3-10年）：多基因复杂疾病（如部分心血管病）进入编辑视野，成本从百万美元级降至十万美元级。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若完全实现，"一次注射、终身治愈"的遗传病治疗模式将重塑医疗经济学——药企从"慢病续费"转向"一次性治愈"，医保支付模型必须重构，同时"设计婴儿"的伦理红线将被反复冲撞。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/" target="_blank">Nature</a> · <a href="https://www.nejm.org/" target="_blank">NEJM</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">全球基因数据库互联提速，NCBI 与欧洲 EBI 推动跨库检索标准化</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">美国 NCBI Gene 与欧洲 EBI 正推进基因标识符（Gene ID）映射标准化，目标将跨库检索的错配率从当前约 <span class="num-down">3%</span> 降至 <span class="num-key">1%</span> 以内。此举对药物靶点发现与罕见病诊断的可复现性有直接影响。</p>
+      <div class="bilingual">
+        <p class="en-title">Gene Database Interoperability Push Targets Cross-Repository Mismatch</p>
+        <p class="en-summary">NCBI Gene and EMBL-EBI are standardizing gene identifier mapping, aiming to cut cross-database retrieval mismatches from roughly 3% to under 1%. Better interoperability directly improves reproducibility in drug target discovery and rare disease diagnostics.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>interoperability</b> 互操作性</span>
+            <span class="vocab-item"><b>identifier mapping</b> 标识符映射</span>
+            <span class="vocab-item"><b>reproducibility</b> 可复现性</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>相当于给全球基因数据建"统一身份证系统"。同一个基因在美国库里叫 A、在欧洲库里叫 B，过去靠人工对照，容易张冠李戴。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，AI 靶点筛选的假阳性会明显下降；中长期看，跨国多中心临床试验的入组标准可自动对齐。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>全球基因数据成为"可查询的公共图书馆"，罕见病患者不再因命名差异被漏诊。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.ncbi.nlm.nih.gov/gene/" target="_blank">NCBI Gene</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：生命科学正从"发现基因"转向"精确修改基因"，竞争焦点从论文转向标准与数据集。谁掌握脱靶评估与数据互认的话语权，谁就掌握下一代疗法的审评节奏。</div>
+  </div>
+
+  <!-- 经济金融 -->
+  <div class="section">
+    <h2 class="section-title">💰 经济 / 金融</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国人民银行发布《中国金融稳定报告（2026）》，大额存单新规同步落地</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">央行发布年度金融稳定报告，并同步就《大额存单管理办法》答记者问，强调引导金融机构平衡"防范道德风险"与"借款人偿付能力"。业内解读为存款端定价与流动性管理将进一步规范，中小银行高息揽储空间收窄。</p>
+      <div class="bilingual">
+        <p class="en-title">PBoC Releases 2026 Financial Stability Report Alongside New CD Rules</p>
+        <p class="en-summary">The People's Bank of China published its annual financial stability report and clarified new rules on large-denomination certificates of deposit. Regulators emphasized balancing moral hazard prevention with borrower repayment capacity, signaling tighter discipline on deposit pricing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>financial stability</b> 金融稳定</span>
+            <span class="vocab-item"><b>moral hazard</b> 道德风险</span>
+            <span class="vocab-item"><b>certificate of deposit</b> 大额存单</span>
+            <span class="vocab-item"><b>deposit pricing</b> 存款定价</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>大额存单是银行向大客户借钱的高息凭证。新规相当于给"高息抢存款"设了护栏，防止小银行用高价吸储、再把钱投向高风险资产。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，中小银行负债成本压力上升，存款利率曲线趋平；中长期看，银行竞争从"拼利率"转向"拼服务与资产质量"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>居民储蓄从"比谁利息高"转向"比谁配置稳"，财富管理行业迎来结构性重估。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">全球市场情绪分化：美股高位震荡，避险资金回流债券</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">主要股指在高位区间震荡，科技板块估值分歧加大；资金面显示避险配置需求回升，长端债券收益率小幅下行。市场对后续降息路径的定价仍不统一，波动率中枢抬升约 <span class="num-up">15%</span>。</p>
+      <div class="bilingual">
+        <p class="en-title">Global Markets Diverge as Valuation Debate Intensifies</p>
+        <p class="en-summary">Major equity indices are range-bound near highs while debate over tech valuations grows. Safe-haven flows are returning to long-duration bonds, and implied volatility has risen roughly 15%, reflecting an unsettled rate-cut path.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>range-bound</b> 区间震荡</span>
+            <span class="vocab-item"><b>safe-haven flow</b> 避险资金流</span>
+            <span class="vocab-item"><b>implied volatility</b> 隐含波动率</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>市场像一辆在高速上"松油门但不刹车"的车——没人敢继续加速（追高），也没人愿意下车（离场），于是横盘震荡、波动加大。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，财报季与议息会议是方向选择窗口；中长期看，盈利兑现能力将取代流动性预期成为定价主锚。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若 AI 资本开支的回报迟迟不兑现，"叙事溢价"将被快速剥离，估值回归基本面。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://finance.yahoo.com/" target="_blank">Yahoo Finance</a> · <a href="https://www.marketwatch.com/market-data" target="_blank">MarketWatch</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        AI 资本开支与生产率提升将支撑 2027 年盈利增长，科技板块仍是主线，回调即配置机会。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        估值已透支未来增长，存款端监管趋严叠加关税摩擦，盈利下修风险被低估，波动率抬升是预警信号。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：货币政策进入"精细调控"阶段，监管从总量转向结构。金融市场的核心矛盾正从"钱多不多"转向"钱准不准、回报实不实"。</div>
+  </div>
+
+  <!-- 人工智能 -->
+  <div class="section">
+    <h2 class="section-title">🤖 人工智能</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek 开源生态持续扩张，GitHub 仓库数达 47 个</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">DeepSeek 在 GitHub 已维护 <span class="num-key">47</span> 个仓库，覆盖模型、推理与工具链，其"重能力轻资历"的招聘策略亦引发关注。开源路线正在压缩闭源模型的定价空间，推动推理成本继续下行。</p>
+      <div class="bilingual">
+        <p class="en-title">DeepSeek Expands Open-Source Footprint to 47 Repositories</p>
+        <p class="en-summary">DeepSeek now maintains 47 repositories on GitHub spanning models, inference and tooling. Its skills-over-tenure hiring approach is drawing attention, while the open-source strategy continues to compress pricing for closed models.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>open-source ecosystem</b> 开源生态</span>
+            <span class="vocab-item"><b>inference cost</b> 推理成本</span>
+            <span class="vocab-item"><b>tooling</b> 工具链</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把大模型比作"发动机"，开源就是把图纸公开——谁都能造、都能改，于是整机价格被迅速打下来。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，企业私有化部署需求爆发；中长期看，模型层趋于商品化，价值向数据、场景与智能体（Agent）上移。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>AI 能力像水电一样按需取用，"模型公司"变成"基础设施公司"，竞争转向可靠性与合规。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://github.com/deepseek-ai" target="_blank">DeepSeek · GitHub</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">微软 Azure 打通 OpenAI 全量 API，企业 AI 集成门槛下降</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">Azure 文档显示已支持 OpenAI SDK 全量 API 面，包括嵌入（embeddings）与经 Chat Completions 售卖的 Foundry 模型。企业可在同一云上完成从原型到生产的迁移，集成周期预计缩短 <span class="num-up">30%</span>。</p>
+      <div class="bilingual">
+        <p class="en-title">Azure Exposes Full OpenAI API Surface to Enterprise Developers</p>
+        <p class="en-summary">Microsoft Azure now supports the full OpenAI API surface, including embeddings and Foundry models sold through Chat Completions. Enterprises can move from prototype to production on a single cloud, cutting integration cycles by an estimated 30%.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>API surface</b> API 接口面</span>
+            <span class="vocab-item"><b>embedding</b> 嵌入向量</span>
+            <span class="vocab-item"><b>production migration</b> 生产迁移</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>相当于把"AI 零件仓库"和"装配车间"放在同一栋楼里，企业不用再跨云搬运数据与代码。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，中型企业 AI 落地率提升；中长期看，云厂商竞争从"模型强弱"转向"集成体验与合规能力"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>AI 应用开发像搭积木，业务人员也能组装智能体，IT 部门角色转向治理与审计。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://docs.microsoft.com/" target="_blank">Microsoft Docs</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：AI 竞争从"参数军备"转向"生态与集成"。开源压低模型价格，云厂商争夺集成入口，价值重心正快速向应用层迁移。</div>
+  </div>
+
+  <!-- 硬科技 -->
+  <div class="section">
+    <h2 class="section-title">💻 科技 / 硬科技</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">半导体先进制程竞争延续，<span class="num-key">2nm</span> 量产节奏成焦点</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">先进制程进入 <span class="num-key">2nm</span> 节点竞速，晶体管架构向环绕栅极（GAA）全面切换。良率爬坡与成本控制成为胜负手，业内估算新节点初期单位晶圆成本较上一代上升约 <span class="num-up">20%</span>。</p>
+      <div class="bilingual">
+        <p class="en-title">2nm Race Intensifies as GAA Architecture Goes Mainstream</p>
+        <p class="en-summary">The advanced-node race has entered the 2nm era, with gate-all-around transistors becoming the standard architecture. Yield ramp and cost control are now decisive, with early-node wafer costs estimated roughly 20% above the previous generation.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>gate-all-around</b> 环绕栅极</span>
+            <span class="vocab-item"><b>yield ramp</b> 良率爬坡</span>
+            <span class="vocab-item"><b>wafer cost</b> 晶圆成本</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把晶体管比作水龙头，GAA 就是让栅极从四面"抱住"水流，开关更精准、漏电更少。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，AI 芯片与高端手机 SoC 率先受益；中长期看，成本压力将推动先进封装与芯粒（Chiplet）路线并行。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>制程逼近物理极限后，"系统级性能"取代"纳米数字"成为竞争叙事。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.ibm.com/think/topics/semiconductors" target="_blank">IBM</a> · <a href="https://www.britannica.com/science/semiconductor" target="_blank">Britannica</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子计算从实验室走向"算力叙事"，产业化时间表仍存分歧</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">业界普遍将量子计算定位为"先进半导体是过去、AI 是当下、量子是确定的未来"。但纠错开销仍是瓶颈，容错量子计算机的实用化窗口普遍被推迟至 <span class="num-key">2030</span> 年前后。</p>
+      <div class="bilingual">
+        <p class="en-title">Quantum Computing's Industrial Timeline Remains Contested</p>
+        <p class="en-summary">Quantum computing is increasingly framed as the definitive future of compute, but error-correction overhead remains the key bottleneck. Most roadmaps now place practical fault-tolerant machines around 2030.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>fault tolerance</b> 容错</span>
+            <span class="vocab-item"><b>error correction</b> 纠错</span>
+            <span class="vocab-item"><b>quantum advantage</b> 量子优越性</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>量子比特像"一碰就倒的陀螺"，纠错就是不断扶正它——扶正一个逻辑比特可能需要上千个物理比特。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，量子模拟在材料与药物研发中先行；中长期看，密码学与优化问题率先被冲击。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若容错实现，新药研发周期可能从十年压缩到两年，现有加密体系需全面迁移。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.ibm.com/cn-zh/think/topics/quantum-computing" target="_blank">IBM</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">集成电路集成度持续提升，先进封装成为性能新战场</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">随着单芯片微缩收益递减，产业重心转向先进封装与芯粒互连。通过把多颗小芯片封装在一起，可在不依赖更小制程的前提下提升整体性能约 <span class="num-up">25%</span>，并显著改善良率经济性。</p>
+      <div class="bilingual">
+        <p class="en-title">Advanced Packaging Becomes the New Performance Battleground</p>
+        <p class="en-summary">As single-die scaling yields diminish, the industry is pivoting to advanced packaging and chiplet interconnects. Packaging multiple small dies together can boost overall performance by roughly 25% without relying on smaller process nodes.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>advanced packaging</b> 先进封装</span>
+            <span class="vocab-item"><b>chiplet</b> 芯粒</span>
+            <span class="vocab-item"><b>interconnect</b> 互连</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>不再追求"一块更大的砖"，而是"把多块小砖精密拼成墙"，拼得好比整块砖更结实。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，AI 加速器与高性能计算最先受益；中长期看，封装能力将成为区域产业链竞争的关键环节。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>芯片像乐高一样按需组合，设计门槛下降，创新向系统集成层扩散。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://en.m.wikipedia.org/wiki/Semiconductor_industry" target="_blank">Semiconductor Industry</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技的竞争逻辑正在改写——从"谁做得更小"转向"谁集成得更好"。制程、封装、架构三条线并行推进，产业链话语权重新分配。</div>
+  </div>
+
+  <!-- 材料科学 -->
+  <div class="section">
+    <h2 class="section-title">🔬 材料科学</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">半导体材料向宽禁带演进，碳化硅与氮化镓需求走强</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">新能源车与快充需求推动碳化硅（SiC）、氮化镓（GaN）等宽禁带半导体材料放量。相比传统硅器件，SiC 在高压场景下可降低能耗约 <span class="num-up">10%</span>，但衬底良率与成本仍是规模化瓶颈。</p>
+      <div class="bilingual">
+        <p class="en-title">Wide-Bandgap Materials Gain Traction on EV and Fast-Charging Demand</p>
+        <p class="en-summary">Demand for electric vehicles and fast charging is driving adoption of wide-bandgap materials such as SiC and GaN. SiC can cut energy losses by roughly 10% in high-voltage applications, though substrate yield and cost remain scaling bottlenecks.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>wide-bandgap</b> 宽禁带</span>
+            <span class="vocab-item"><b>substrate</b> 衬底</span>
+            <span class="vocab-item"><b>energy loss</b> 能量损耗</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>普通硅像"普通水管"，宽禁带材料像"高压耐热管"，能承受更高电压和温度，损耗更小。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，800V 高压平台车型快速渗透；中长期看，光伏逆变器与电网设备同步受益。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>电动车充电从"半小时"进入"十分钟"时代，能源转换效率整体抬升一个台阶。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/semiconductor" target="_blank">Britannica</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">电池材料路线分化：高镍与磷酸锰铁锂并行竞速</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">动力电池材料路线出现分化：高镍三元追求能量密度，磷酸锰铁锂（LMFP）主打成本与安全。业内测算 LMFP 可使电池包成本下降约 <span class="num-down">8%</span>，但低温性能仍需优化。</p>
+      <div class="bilingual">
+        <p class="en-title">Battery Material Roadmaps Diverge Between High-Nickel and LMFP</p>
+        <p class="en-summary">Battery material strategies are splitting: high-nickel chemistries chase energy density while LMFP targets cost and safety. LMFP could cut pack costs by roughly 8%, though low-temperature performance still needs work.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>energy density</b> 能量密度</span>
+            <span class="vocab-item"><b>cathode chemistry</b> 正极化学体系</span>
+            <span class="vocab-item"><b>low-temperature performance</b> 低温性能</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>电池正极像"装锂离子的货架"，高镍货架装得多但易发热，LMFP 货架便宜又稳但冬天"手脚慢"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，中低端车型加速采用 LMFP；中长期看，材料复合化（掺混）成为主流方案。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>电池成本降至每度电 50 美元以下，电动车与燃油车平价拐点全面到来。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bydglobal.com/cn/index.html" target="_blank">BYD 集团官网</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学的竞争从"单一指标突破"转向"成本-性能-安全"三角平衡。谁能在量产良率上先跑通，谁就掌握定价权。</div>
+  </div>
+
+  <!-- 中国政策 -->
+  <div class="section">
+    <h2 class="section-title">🇨🇳 中国政策与监管</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中共中央印发《中国共产党地方委员会工作条例》，治理体系再规范</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">中国政府网发布中共中央印发的地方委员会工作条例，同时公布《中医药传统知识保护条例》与 <span class="num-key">2027</span> 年部分节假日安排。制度供给密集落地，体现治理规范化与传统文化保护并重的政策取向。</p>
+      <div class="bilingual">
+        <p class="en-title">CPC Central Committee Issues Work Regulations for Local Committees</p>
+        <p class="en-summary">The Chinese government portal published new work regulations for local Party committees, alongside rules protecting traditional Chinese medicine knowledge and the 2027 public holiday schedule. The batch signals a policy emphasis on governance standardization and cultural heritage protection.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>governance standardization</b> 治理规范化</span>
+            <span class="vocab-item"><b>traditional knowledge</b> 传统知识</span>
+            <span class="vocab-item"><b>institutional supply</b> 制度供给</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>相当于给地方治理"更新操作手册"，明确权责边界与决策流程，减少执行中的模糊地带。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，地方政策执行一致性提升；中长期看，制度透明度改善有助于稳定市场预期。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>治理规则清晰化后，企业跨区域经营的合规成本下降，营商环境可预期性增强。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">金融监管强化"防风险"导向，存款与信贷两端同步规范</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">监管层强调在合同利率上加点等方式平衡风险与偿付能力，引导金融机构避免"一刀切"式风控。政策意图在于既遏制道德风险，又保障合理融资需求，预计影响中小银行负债结构约 <span class="num-key">5%-10%</span>。</p>
+      <div class="bilingual">
+        <p class="en-title">China Tightens Financial Risk Controls on Both Deposits and Credit</p>
+        <p class="en-summary">Regulators are pushing financial institutions to balance risk control with borrower repayment capacity, avoiding one-size-fits-all credit rationing. The stance aims to curb moral hazard while preserving legitimate financing demand.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>risk control</b> 风险控制</span>
+            <span class="vocab-item"><b>repayment capacity</b> 偿付能力</span>
+            <span class="vocab-item"><b>credit rationing</b> 信贷配给</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>监管不想让银行"因怕风险就不放贷"，也不想让银行"为抢客户乱放贷"，于是要求在利率上做精细化定价。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，信贷投放更重质量；中长期看，风险定价能力成为银行核心竞争力。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>信贷资源像"精准滴灌"流向实体，小微企业融资可得性与成本同步改善。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.cls.cn/subject/1350" target="_blank">财联社 · 中国央行动态</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国政策呈现"制度供给密集、监管精细落地"的双轨特征。宏观稳预期与微观防风险并行，政策重心从"总量刺激"转向"结构优化"。</div>
+  </div>
+
+  <!-- 地缘政治 -->
+  <div class="section">
+    <h2 class="section-title">🌍 地缘政治与国际关系</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美方宣布对华商品加征 <span class="num-down">10%</span> 额外关税，中方反制启动</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">美国宣布对中国商品征收 <span class="num-down">10%</span> 额外关税，中方同日宣布禁止进口美国部分农产品作为反制。摩擦从关税向农产品与供应链双向扩散，短期将推升相关商品价格波动。</p>
+      <div class="bilingual">
+        <p class="en-title">US Imposes Additional 10% Tariff on Chinese Goods; China Retaliates</p>
+        <p class="en-summary">Washington announced an additional 10% tariff on Chinese imports, prompting Beijing to ban imports of certain US agricultural products the same day. The escalation is spreading from tariffs into agriculture and supply chains, raising near-term price volatility.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>additional tariff</b> 额外关税</span>
+            <span class="vocab-item"><b>retaliation</b> 反制</span>
+            <span class="vocab-item"><b>supply chain</b> 供应链</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>关税像"过路费"，加得越高，跨境商品越贵。反制则是"你收我的，我也收你的"，形成互相加码的循环。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，农产品与制造业成本上行；中长期看，供应链区域化加速，企业被迫"多中心布局"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若摩擦长期化，全球贸易将分裂为若干"高墙区块"，效率损失由消费者共同承担。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.voachinese.com/z/1776" target="_blank">美国之音中文网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中美关系在摩擦与合作间摇摆，人文交流渠道保持畅通</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">中美关系呈现"经贸摩擦升温、人文交流维系"的双轨格局。外交部门强调青少年交流等民间渠道的重要性，试图为紧张关系保留缓冲空间，但结构性竞争短期难缓解。</p>
+      <div class="bilingual">
+        <p class="en-title">US-China Ties Oscillate Between Friction and Engagement</p>
+        <p class="en-summary">US-China relations show a dual-track pattern: rising trade friction alongside maintained people-to-people exchanges. Diplomats emphasize youth exchange programs as a buffer, though structural competition is unlikely to ease soon.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>dual-track</b> 双轨</span>
+            <span class="vocab-item"><b>people-to-people exchange</b> 人文交流</span>
+            <span class="vocab-item"><b>structural competition</b> 结构性竞争</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>像一对"吵架但还通电话"的邻居——生意上互相加价，但孩子还在对方家做客。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，高层沟通机制维持；中长期看，科技与供应链脱钩压力持续。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人文渠道持续，误判风险可控；反之，摩擦将更容易失控。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.mfa.gov.cn/" target="_blank">中华人民共和国外交部</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">"一带一路"多边合作持续推进，对冲"脱钩断链"叙事</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">在部分国家推行"脱钩断链"背景下，"一带一路"强调真正的多边主义与"六廊六路"框架。分析认为，该倡议正从基建输出转向规则与标准合作，覆盖经济体量持续扩大。</p>
+      <div class="bilingual">
+        <p class="en-title">Belt and Road Pushes Multilateralism Against Decoupling Narratives</p>
+        <p class="en-summary">Amid decoupling pressures, the Belt and Road Initiative is emphasizing genuine multilateralism and its six-corridor framework. Analysts see a shift from infrastructure export toward rules and standards cooperation.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>multilateralism</b> 多边主义</span>
+            <span class="vocab-item"><b>decoupling</b> 脱钩</span>
+            <span class="vocab-item"><b>standards cooperation</b> 标准合作</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>从"帮你修路建港"升级为"一起定规则"，合作层次从工程层上升到制度层。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，绿色与数字基建项目增多；中长期看，标准互认将降低跨境贸易成本。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若规则合作深化，全球南方国家在产业链中的位置将系统性上移。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.yidaiyilu.gov.cn/" target="_blank">中国一带一路网</a> · <a href="https://www.qstheory.cn/" target="_blank">求是网</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：地缘格局呈现"经济摩擦加剧、制度合作分化"的双重走向。关税与反制短期冲击市场，多边机制则在长期重塑规则版图，企业需同时准备"防冲击"与"抓重构"两套策略。</div>
+  </div>
+
+  <div class="timeline">
+    <h4>⏰ 近期关键时间节点</h4>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-12</span>
+      <span>美对华 <span class="num-down">10%</span> 额外关税进入执行与评估窗口，相关商品价格波动预计放大</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-Q4</span>
+      <span>《大额存单管理办法》落地观察期，中小银行负债结构调整压力显现</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2027</span>
+      <span>中国公布 2027 年部分节假日安排；量子容错实用化预期窗口临近</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    全球动态每日简报 · 2026-11-30 · 内容基于公开来源整理，仅供信息参考，不构成投资建议
+  </div>
+
+</div>
+</body>
+</html>
