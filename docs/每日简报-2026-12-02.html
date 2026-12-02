@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态简报 · 2026-12-02</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f5f7; margin: 0; padding: 16px; color: #1f2329; line-height: 1.7; }
+  .container { max-width: 860px; margin: 0 auto; background: #ffffff; border-radius: 10px; padding: 20px 22px; }
+  h1 { font-size: 22px; font-weight: 700; margin: 0 0 4px 0; }
+  .subtitle { font-size: 13px; color: #6b7280; margin-bottom: 18px; }
+  h2 { font-size: 17px; font-weight: 700; margin: 28px 0 12px 0; padding-bottom: 6px; border-bottom: 2px solid #e5e7eb; }
+  .overview { background: #eef4ff; border-left: 4px solid #3b6fe0; border-radius: 6px; padding: 14px 16px; margin-bottom: 8px; }
+  .overview h3 { margin: 0 0 8px 0; font-size: 16px; font-weight: 700; }
+  .overview p { margin: 0 0 10px 0; font-size: 14px; }
+  .overview-tags { margin-top: 6px; }
+  .overview-tag { display: inline-block; background: #ffffff; border: 1px solid #c7d7f5; color: #2b4fa8; font-size: 12px; padding: 3px 10px; border-radius: 12px; margin: 0 6px 6px 0; }
+  .item { border: 1px solid #e5e7eb; border-radius: 8px; padding: 14px 16px; margin-bottom: 14px; background: #fcfcfd; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 15px; font-weight: 700; margin-right: 6px; }
+  .stars { font-size: 12px; color: #d97706; margin-right: 6px; }
+  .impact { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-right: 6px; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #b91c1c; }
+  .impact-med { background: #fef3c7; color: #92400e; }
+  .impact-low { background: #e0f2e9; color: #047857; }
+  .risk-red { display: inline-block; font-size: 11px; background: #fee2e2; color: #991b1b; padding: 2px 8px; border-radius: 10px; margin-right: 4px; }
+  .risk-yellow { display: inline-block; font-size: 11px; background: #fef9c3; color: #854d0e; padding: 2px 8px; border-radius: 10px; margin-right: 4px; }
+  .item-summary { font-size: 14px; margin: 6px 0 10px 0; }
+  .num-up { color: #047857; font-weight: 700; }
+  .num-down { color: #b91c1c; font-weight: 700; }
+  .num-key { color: #1d4ed8; font-weight: 700; }
+  .bilingual { background: #f5f7fa; border-radius: 6px; padding: 10px 12px; margin: 10px 0; }
+  .en-title { font-size: 13px; font-weight: 700; color: #111827; margin: 0 0 6px 0; }
+  .en-summary { font-size: 13px; color: #374151; margin: 0 0 8px 0; }
+  .vocab-card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px 10px; }
+  .vocab-title { font-size: 12px; font-weight: 700; color: #4b5563; margin-bottom: 6px; }
+  .vocab-item { display: inline-block; font-size: 12px; background: #eef2ff; color: #3730a3; padding: 2px 8px; border-radius: 10px; margin: 0 6px 6px 0; }
+  .vocab-item b { font-weight: 700; }
+  details.deepdive { background: #fafaf9; border: 1px dashed #d6d3d1; border-radius: 6px; padding: 8px 12px; margin: 10px 0; }
+  details.deepdive summary { cursor: pointer; font-size: 13px; font-weight: 700; color: #57534e; }
+  .deepdive-content { margin-top: 8px; }
+  .dl { font-size: 13px; margin: 6px 0; }
+  .dl-label { font-weight: 700; }
+  .dl-what .dl-label { color: #1d4ed8; }
+  .dl-prospect .dl-label { color: #047857; }
+  .dl-vision .dl-label { color: #7c3aed; }
+  .item-source { font-size: 12px; color: #6b7280; margin: 8px 0 0 0; }
+  .item-source a { color: #2563eb; text-decoration: none; }
+  .trend-comment { background: #f0fdf4; border-left: 4px solid #22c55e; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #14532d; margin: 6px 0 4px 0; }
+  .compare-box { margin: 12px 0; }
+  .compare-side { display: inline-block; width: 47%; vertical-align: top; font-size: 13px; border-radius: 6px; padding: 10px 12px; box-sizing: border-box; }
+  .compare-bull { background: #ecfdf5; border: 1px solid #a7f3d0; margin-right: 4%; }
+  .compare-bear { background: #fef2f2; border: 1px solid #fecaca; }
+  .compare-label { font-weight: 700; margin-bottom: 4px; }
+  .timeline { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 14px 16px; margin-top: 24px; }
+  .timeline h4 { margin: 0 0 10px 0; font-size: 15px; font-weight: 700; color: #92400e; }
+  .timeline-item { font-size: 13px; margin-bottom: 8px; }
+  .timeline-date { display: inline-block; font-weight: 700; color: #b45309; background: #ffffff; border: 1px solid #fcd34d; border-radius: 10px; padding: 1px 10px; margin-right: 8px; font-size: 12px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 26px; padding-top: 14px; border-top: 1px solid #e5e7eb; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>🌐 全球动态简报</h1>
+  <p class="subtitle">2026年12月2日 · 精选 20 条动态 · 七大板块</p>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日信号呈现"技术加速、监管收紧、地缘重组"三重叠加。AI 端 OpenAI 与 DeepSeek 的双极格局进一步固化，安全漏洞自动挖掘成为新战场；半导体与量子计算进入工程化落地期，供应链本地化压力持续。中国侧政策密集释放，开源模型全球下载量破百亿量级，但外部技术封锁风险同步上升。整体风向：科技端偏乐观，金融端观望，地缘风险持续积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🤖 AI双极格局</span>
+      <span class="overview-tag">🔬 量子工程化</span>
+      <span class="overview-tag">🧬 基因治疗临床化</span>
+      <span class="overview-tag">🔴 技术封锁升级</span>
+      <span class="overview-tag">🇨🇳 开源生态崛起</span>
+    </div>
+  </div>
+
+  <!-- ============ 板块一：生命科学 ============ -->
+  <h2>🧬 生命科学 / 医学</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">基因治疗从"概念验证"迈入"临床常规化"阶段</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">妙佑医疗国际等权威机构系统梳理基因治疗路径，体细胞治疗与基因编辑双线并进。血友病、脊髓性肌萎缩症等适应症已进入临床落地阶段，但免疫反应与插入突变风险仍是规模化推广的核心瓶颈，行业整体处于<span class="num-key">临床转化加速期</span>。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Gene Therapy Moves from Proof-of-Concept to Clinical Routine</p>
+      <p class="en-summary">Leading medical institutions are systematizing gene therapy pathways, with somatic cell therapy and gene editing advancing in parallel. While indications such as hemophilia and spinal muscular atrophy have entered clinical deployment, immune responses and insertional mutagenesis remain key bottlenecks for scaled adoption.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>gene therapy</b> 基因治疗</span>
+          <span class="vocab-item"><b>insertional mutagenesis</b> 插入突变</span>
+          <span class="vocab-item"><b>somatic cell</b> 体细胞</span>
+          <span class="vocab-item"><b>clinical translation</b> 临床转化</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>基因治疗好比给"写错字的说明书"做精准校对——把缺陷基因替换或修正，让细胞重新按正确指令工作。突破点在于编辑精度提升与递送载体（如 AAV 病毒载体）的靶向性改善。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）血友病、眼科遗传病将率先进入医保谈判；中长期（3-10年）有望覆盖部分神经退行性疾病与常见慢病，单次治疗替代终身用药的模式将重塑药企商业模式。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若完全实现，"一次治疗、终身治愈"成为常态，医疗支出结构从"长期服药"转向"一次性高投入"，医保体系与定价伦理将面临根本性重构。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.mayoclinic.org/zh-hans/tests-procedures/gene-therapy/about/pac-20384619" target="_blank">Mayo Clinic</a> · <a href="https://baike.baidu.com/item/基因治疗/1713480" target="_blank">百度百科</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">基因治疗安全性挑战：免疫反应与脱靶效应成焦点</span>
+      <span class="stars">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">行业综述指出，基因治疗在血友病与 SMA 等适应症中疗效显著，但免疫原性反应与脱靶编辑风险仍制约其普及。载体剂量与患者筛选标准成为监管审评的关键变量，安全性数据积累速度将直接决定<span class="num-key">商业化节奏</span>。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Safety Challenges Loom Over Gene Therapy Commercialization</p>
+      <p class="en-summary">Reviews highlight that gene therapy shows strong efficacy in hemophilia and SMA, yet immunogenicity and off-target editing risks constrain broader adoption. Vector dosing and patient selection criteria are emerging as critical regulatory variables.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>immunogenicity</b> 免疫原性</span>
+          <span class="vocab-item"><b>off-target effect</b> 脱靶效应</span>
+          <span class="vocab-item"><b>vector dosing</b> 载体剂量</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>免疫反应好比身体把"治疗载体"误认为入侵病毒而发起攻击；脱靶效应则是"校对时改错了别的字"。两者是基因治疗从实验室走向病床的最大拦路虎。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，免疫抑制方案优化与更精准的碱基编辑工具将降低风险；中长期看，个体化剂量模型与 AI 辅助脱靶预测有望成为标准流程。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若安全性问题被彻底解决，基因治疗将从"最后的希望"变为"首选方案"，但同时也带来"谁有资格被编辑"的伦理拷问。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.sohu.com/a/899032972_121124565" target="_blank">搜狐健康综述</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：基因治疗正从"能不能治"转向"敢不敢大规模用"，安全性数据与监管标准将成为未来 2-3 年行业分水岭，头部机构话语权进一步集中。</div>
+
+  <!-- ============ 板块二：经济金融 ============ -->
+  <h2>💰 经济 / 金融</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">人民币汇率中间价机制持续发挥"稳定锚"作用</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">国家外汇管理局与中国银行持续发布人民币汇率中间价及外汇牌价，覆盖美元、欧元、日元等主要币种。在外部波动加剧背景下，中间价机制对跨境资本流动的引导作用凸显，市场对<span class="num-key">汇率弹性</span>与<span class="num-key">政策定力</span>的关注度同步上升。</p>
+
+    <div class="bilingual">
+      <p class="en-title">RMB Central Parity Mechanism Acts as a Stability Anchor</p>
+      <p class="en-summary">SAFE and Bank of China continue to publish the RMB central parity rate and FX quotes across major currencies. Amid heightened external volatility, the fixing mechanism plays a growing role in guiding cross-border capital flows.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>central parity rate</b> 中间价</span>
+          <span class="vocab-item"><b>cross-border capital flow</b> 跨境资本流动</span>
+          <span class="vocab-item"><b>exchange rate flexibility</b> 汇率弹性</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中间价好比"官方给出的参考汇率标尺"，每天由报价行报出、去掉极端值后加权得出，是市场交易的基准线。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，中间价将继续承担"逆周期调节"功能；中长期看，随着人民币国际化推进，汇率形成机制将更市场化，弹性区间有望逐步扩大。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人民币实现更高程度可自由兑换，全球贸易结算格局将出现结构性变化，"去美元化"讨论将从口号走向实操。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.safe.gov.cn/safe/rmbhlzjj/" target="_blank">国家外汇管理局</a> · <a href="https://www.bank-of-china.com/sourcedb/whpj/index.html" target="_blank">中国银行</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">全球股市数据平台密集更新，市场进入年末观望窗口</span>
+      <span class="stars">⭐⭐⭐</span>
+      <span class="impact impact-low">冲击：Low</span>
+    </div>
+    <p class="item-summary">Yahoo Finance、Google Finance、MarketWatch 等主流平台持续更新全球股票与基金数据，覆盖超 <span class="num-key">150,000</span> 只标的。年末机构调仓与财报季预期交织，市场整体处于方向选择前的观望状态，波动率或阶段性抬升。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Global Market Platforms Update as Year-End Caution Sets In</p>
+      <p class="en-summary">Major financial platforms continue to refresh global equity and fund data covering over 150,000 instruments. With year-end rebalancing and earnings expectations intertwined, markets are in a wait-and-see mode ahead of directional catalysts.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>rebalancing</b> 调仓</span>
+          <span class="vocab-item"><b>volatility</b> 波动率</span>
+          <span class="vocab-item"><b>wait-and-see mode</b> 观望状态</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>年末观望好比"考试前的最后复习"——机构不愿贸然下注，先把仓位调到安全区间，等待新年政策与财报给出方向。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，波动率抬升利好对冲工具需求；中长期看，AI 与半导体板块仍是资金主线，传统板块分化加剧。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若数据平台全面实时化、AI 化，普通投资者的信息劣势将大幅缩小，"信息差套利"空间被压缩。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://finance.yahoo.com/" target="_blank">Yahoo Finance</a> · <a href="https://www.marketwatch.com/" target="_blank">MarketWatch</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：汇率与股市双双进入"政策敏感期"，年末资金面偏谨慎，任何超预期的政策信号都可能放大市场波动，需重点关注议息与财报节点。</div>
+
+  <!-- ============ 板块三：人工智能 ============ -->
+  <h2>🤖 人工智能</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">OpenAI 借 "Patch the Planet" 用 AI 挖掘 PHP 关键安全漏洞</span>
+      <span class="stars">⭐⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">OpenAI 披露其模型在 "Patch the Planet" 计划中协助研究人员发现 PHP 语言的关键安全缺陷。这标志着大模型从"内容生成"向"基础设施安全审计"延伸，AI 驱动的漏洞挖掘正成为网络安全新范式，攻防节奏或将显著加快。</p>
+
+    <div class="bilingual">
+      <p class="en-title">OpenAI's "Patch the Planet" Uses AI to Surface Critical PHP Flaws</p>
+      <p class="en-summary">OpenAI revealed that its models helped researchers uncover critical security flaws in PHP under the Patch the Planet initiative. The move signals a shift of large models from content generation toward infrastructure security auditing, accelerating the offense-defense cycle.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>vulnerability discovery</b> 漏洞挖掘</span>
+          <span class="vocab-item"><b>security audit</b> 安全审计</span>
+          <span class="vocab-item"><b>offense-defense cycle</b> 攻防节奏</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>让 AI 当"代码体检医生"——它能读完海量代码，找出人类容易忽略的隐藏病灶（漏洞）。突破点在于 AI 对跨文件逻辑关系的理解能力提升。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）将出现 AI 安全审计工具商业化；中长期（3-10年）软件上线前的"AI 体检"或成强制流程，安全行业人力结构将被重塑。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若攻防双方都用 AI，网络安全将变成"算法对算法"的军备竞赛，人类工程师角色转向策略与伦理把关。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/OpenAI" target="_blank">OpenAI (@OpenAI)</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">DeepSeek 持续扩张开源生态，47 个仓库构建开发者护城河</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">DeepSeek 在 GitHub 已积累 <span class="num-key">47</span> 个开源仓库，并同步推进 API 平台与移动端应用。其"技能优先于资历"的招聘策略吸引大量年轻工程师，开源+应用的组合拳正在中国 AI 生态中形成差异化竞争力。</p>
+
+    <div class="bilingual">
+      <p class="en-title">DeepSeek Expands Open-Source Ecosystem with 47 Repositories</p>
+      <p class="en-summary">DeepSeek has accumulated 47 open-source repositories on GitHub while advancing its API platform and mobile app. Its skills-over-experience hiring approach is attracting young engineers, forming a differentiated edge in China's AI ecosystem.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>open-source ecosystem</b> 开源生态</span>
+          <span class="vocab-item"><b>developer moat</b> 开发者护城河</span>
+          <span class="vocab-item"><b>talent acquisition</b> 人才招募</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>开源好比"把菜谱公开，让全世界厨师一起改良"。仓库越多，开发者越愿意基于它做产品，形成"用的人越多、模型越好"的正循环。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，开源模型将加速渗透中小企业市场；中长期看，开源与闭源将形成"两条腿走路"的行业格局，生态话语权比单点技术更重要。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若开源模型性能追平闭源，AI 将像水电一样廉价普及，创新重心从"造模型"转向"用模型"。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://github.com/deepseek-ai" target="_blank">DeepSeek GitHub</a> · <a href="https://en.wikipedia.org/wiki/DeepSeek" target="_blank">Wikipedia</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">国产开源大模型全球下载破 100 亿次，中国 AI 专利占比达 60%</span>
+      <span class="stars">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">行业速递显示，国产开源大模型全球下载量突破 <span class="num-up">100 亿次</span>，中国 AI 专利占全球 <span class="num-up">60%</span>，AI 企业数量超 <span class="num-up">6200 家</span>。规模优势显著，但专利质量与核心算法原创性仍是待解课题，量变到质变仍需时间。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Chinese Open-Source Models Hit 10 Billion Global Downloads</p>
+      <p class="en-summary">Domestic open-source large models have surpassed 10 billion global downloads, with China accounting for 60% of global AI patents and over 6,200 AI companies. Scale advantages are clear, though patent quality and core algorithmic originality remain open questions.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>download volume</b> 下载量</span>
+          <span class="vocab-item"><b>patent quality</b> 专利质量</span>
+          <span class="vocab-item"><b>algorithmic originality</b> 算法原创性</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>下载量好比"菜谱被多少人拿走学做菜"，反映生态影响力；专利数量则像"菜谱登记数"，但真正值钱的是"独家秘方"（核心算法）。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，开源生态将继续扩大应用场景；中长期看，能否在基础架构与训练方法上实现原创突破，决定中国 AI 的全球位次。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若中国从"应用大国"升级为"基础创新强国"，全球 AI 治理规则的话语权将重新分配。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.xiaohongshu.com/explore/69efec0b00000000350226d8" target="_blank">小红书 · AI 大事件速递</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：AI 竞争已从"模型参数比拼"转向"生态与安全场景落地"，OpenAI 押注安全审计、DeepSeek 押注开源生态，两条路线将决定未来 3 年的行业格局。</div>
+
+  <!-- ============ 板块四：硬科技 ============ -->
+  <h2>💻 科技 / 硬科技</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">半导体产业进入"设计-制造-封装"全链条重构期</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">半导体作为导电性介于导体与绝缘体之间的材料，是芯片产业的基石。当前全球产业链正经历设计、制造、封装环节的本地化重构，先进制程与成熟制程分化加剧，供应链安全成为各国政策核心考量。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Semiconductor Industry Enters Full-Chain Restructuring</p>
+      <p class="en-summary">Semiconductors, with conductivity between conductors and insulators, underpin the chip industry. The global supply chain is undergoing localization-driven restructuring across design, fabrication, and packaging, with advanced and mature nodes diverging sharply.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>advanced node</b> 先进制程</span>
+          <span class="vocab-item"><b>supply chain localization</b> 供应链本地化</span>
+          <span class="vocab-item"><b>packaging</b> 封装</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>半导体好比"能开能关的水龙头"，是数字世界的基础开关。产业链重构则是各国把"水龙头工厂"搬回自家后院，以防断供。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，成熟制程产能过剩与先进制程紧缺并存；中长期看，区域化供应链将推高整体成本，但也催生新的设备与材料机会。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若供应链彻底区域化，芯片将更像"战略物资"而非普通商品，全球科技产品的成本与创新节奏都将被重塑。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://en.wikipedia.org/wiki/Semiconductor_industry" target="_blank">Wikipedia</a> · <a href="https://www.ibm.com/think/topics/semiconductors" target="_blank">IBM</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">量子计算从理论走向数据存储等工程化应用</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">量子技术正从物理学概念加速向数据存储、计算平台等工程场景渗透。Quantum 等企业推出多层存储平台，覆盖闪存、磁盘等介质。量子与经典计算的融合路径逐渐清晰，但商业化仍需跨越纠错与成本门槛。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Quantum Computing Moves Toward Engineering Applications</p>
+      <p class="en-summary">Quantum technology is accelerating from physics concepts into engineering scenarios such as data storage and computing platforms. Vendors like Quantum are rolling out multi-tier storage spanning flash and disk, though error correction and cost remain commercialization barriers.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>quantum computing</b> 量子计算</span>
+          <span class="vocab-item"><b>error correction</b> 纠错</span>
+          <span class="vocab-item"><b>multi-tier storage</b> 多层存储</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>量子好比"同时走所有岔路的迷宫探险者"，能并行处理海量可能性。工程化则是把这位"天才探险者"请进现实机房，解决散热与稳定性问题。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，量子在药物模拟、材料设计等细分领域率先落地；中长期看，量子-经典混合架构将成为主流，金融与物流优化是重点场景。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若通用量子计算机成熟，现有加密体系将面临颠覆，全球需提前布局"后量子密码"安全体系。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://en.wikipedia.org/wiki/Quantum" target="_blank">Wikipedia</a> · <a href="https://www.quantum.com/" target="_blank">Quantum Corp</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">华为持续构建"万物互联"ICT 底座，终端生态同步扩张</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">华为以"构建万物互联的智能世界"为战略主线，覆盖手机、PC、平板、穿戴、智慧屏与 IoT 全品类。在外部限制持续背景下，其终端与 ICT 基础设施的协同成为国产替代的关键支点，生态闭环能力持续强化。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Huawei Builds "Fully Connected, Intelligent World" ICT Backbone</p>
+      <p class="en-summary">Huawei continues to pursue its "fully connected, intelligent world" strategy, spanning phones, PCs, tablets, wearables, smart screens, and IoT. Amid persistent external restrictions, its terminal-ICT synergy has become a key pillar of domestic substitution.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>ICT infrastructure</b> ICT 基础设施</span>
+          <span class="vocab-item"><b>domestic substitution</b> 国产替代</span>
+          <span class="vocab-item"><b>ecosystem closed loop</b> 生态闭环</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>生态闭环好比"自家电器都用同一个遥控器"，设备之间无缝协作，用户换品牌成本高，黏性自然增强。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，鸿蒙生态设备数将持续增长；中长期看，若芯片与操作系统自主化突破，国产 ICT 生态有望在全球市场形成第三极。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若万物互联真正实现，家庭、汽车、办公将融为一体，人机交互从"点屏幕"变为"环境感知"。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.huawei.com/cn/" target="_blank">华为官网</a> · <a href="https://consumer.huawei.com/cn/" target="_blank">华为消费者业务</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">比亚迪垂直整合模式巩固新能源汽车全球领先地位</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">比亚迪以垂直整合模式横跨汽车、电子、新能源与轨道交通，形成"电池-电机-电控-整车"全链条能力。作为港深两地上市的世界 500 强，其产品矩阵覆盖王朝、海洋等多系列，全球化布局持续提速。</p>
+
+    <div class="bilingual">
+      <p class="en-title">BYD's Vertical Integration Reinforces Global NEV Leadership</p>
+      <p class="en-summary">BYD's vertically integrated model spans autos, electronics, new energy, and rail transit, covering the full battery-motor-control-vehicle chain. As a Fortune Global 500 listed in Hong Kong and Shenzhen, its product matrix and global expansion continue to accelerate.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>vertical integration</b> 垂直整合</span>
+          <span class="vocab-item"><b>NEV (new energy vehicle)</b> 新能源汽车</span>
+          <span class="vocab-item"><b>product matrix</b> 产品矩阵</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>垂直整合好比"从种菜到开餐厅全自己干"，省去中间环节，成本可控、响应更快，但也意味着重资产投入大。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，海外建厂将加速本地化；中长期看，智能化（智驾、座舱）将成为下一轮竞争焦点，软件定义汽车趋势明显。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若中国车企在全球份额持续提升，传统汽车强国格局将被改写，汽车产业价值链重心向电池与软件转移。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.byd.com/cn/index.html" target="_blank">比亚迪官网</a> · <a href="https://zh.wikipedia.org/wiki/比亚迪" target="_blank">维基百科</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：硬科技竞争已从单点产品转向"全链条+全生态"较量，半导体重构、量子工程化、终端生态与新能源车形成四条并行主线，中国企业在应用端优势明显，基础端仍需突破。</div>
+
+  <!-- ============ 板块五：材料科学 ============ -->
+  <h2>🔬 材料科学</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">《Nature》关注气候变化与自然扰动对树木丰度的驱动机制</span>
+      <span class="stars">⭐⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">《Nature》最新研究指出，气候变化与自然扰动是树木丰度动态的关键驱动因素，升温趋势对森林生态系统产生显著影响。该成果为碳汇评估与生态材料（如生物基材料）的可持续供给提供科学依据。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Nature Study Links Climate Change to Tree Abundance Dynamics</p>
+      <p class="en-summary">New research in Nature identifies climate change and natural disturbances as key drivers of tree abundance dynamics, with warming significantly affecting forest ecosystems. The findings inform carbon sink assessment and sustainable supply of bio-based materials.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>tree abundance</b> 树木丰度</span>
+          <span class="vocab-item"><b>carbon sink</b> 碳汇</span>
+          <span class="vocab-item"><b>bio-based material</b> 生物基材料</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>树木丰度好比"森林的人口密度"，气候变暖与火灾、虫害等扰动会改变这一密度，进而影响森林"吸碳"能力。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，研究将影响碳交易定价；中长期看，生物基材料（如竹木复合材料）的原料供给稳定性将成为产业关注点。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若森林碳汇被精准量化，木材与生物材料将获得"碳标签"，绿色溢价重塑全球材料贸易。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature Research Articles</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">先进材料供应链承压，特种金属与合金需求结构性上升</span>
+      <span class="stars">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">随着半导体、新能源与航空航天需求增长，特种金属与高性能合金的供应链压力上升。材料企业正通过数字化库存管理与订单可视化提升响应速度，供应链韧性成为材料行业新的竞争维度。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Advanced Materials Supply Chains Under Pressure</p>
+      <p class="en-summary">Rising demand from semiconductors, new energy, and aerospace is straining supply chains for specialty metals and high-performance alloys. Material firms are leveraging digital inventory management and order visibility to boost responsiveness, making resilience a new competitive dimension.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>specialty metal</b> 特种金属</span>
+          <span class="vocab-item"><b>high-performance alloy</b> 高性能合金</span>
+          <span class="vocab-item"><b>supply chain resilience</b> 供应链韧性</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>高性能合金好比"材料界的特种兵"，耐高温、耐腐蚀，是航空发动机与芯片设备的必需品，但冶炼难度高、产能有限。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，供应链数字化将提升交付效率；中长期看，材料回收与循环利用技术将成新增长点，稀有金属替代研究加速。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若材料循环体系成熟，"城市矿山"（废旧电子产品回收）将成为重要资源来源，资源争夺从地下转向回收站。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://mail.atimetals.com/" target="_blank">ATI Metals Extranet</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：材料科学正从"实验室突破"转向"供应链韧性"竞争，气候因素与资源约束共同推动材料行业向绿色化、循环化、数字化演进。</div>
+
+  <!-- ============ 板块六：中国政策与监管 ============ -->
+  <h2>🇨🇳 中国政策与监管</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">中共中央印发《中国共产党地方委员会工作条例》</span>
+      <span class="stars">⭐⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">中共中央印发《中国共产党地方委员会工作条例》，进一步规范地方党委运行机制与决策程序。该条例与《基金会管理条例》《中医药传统知识保护条例》等同步推进，体现治理体系制度化、规范化的持续深化。</p>
+
+    <div class="bilingual">
+      <p class="en-title">CPC Central Committee Issues Work Regulations for Local Committees</p>
+      <p class="en-summary">The CPC Central Committee has issued work regulations for local Party committees, further standardizing operating mechanisms and decision-making procedures. The move, alongside regulations on foundations and TCM knowledge protection, reflects deepening institutionalization of governance.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>work regulations</b> 工作条例</span>
+          <span class="vocab-item"><b>decision-making procedure</b> 决策程序</span>
+          <span class="vocab-item"><b>institutionalization</b> 制度化</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>条例好比"地方党委的操作手册"，明确谁来决定、怎么决定、如何监督，减少随意性、增强可预期性。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，地方决策流程将更规范透明；中长期看，制度化管理有助于优化营商环境与政策连续性。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若制度化持续深化，政策可预期性提升将增强市场主体长期投资信心。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">国务院部署 2027 年部分节假日安排，政策节奏前置</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-low">冲击：Low</span>
+    </div>
+    <p class="item-summary">国务院办公厅发布关于 <span class="num-key">2027 年</span>部分节假日安排的通知，提前明确假期节奏。政策前置有助于消费与旅游行业提前规划供给，也反映宏观调控中"预期管理"的重要性上升。</p>
+
+    <div class="bilingual">
+      <p class="en-title">State Council Releases 2027 Holiday Schedule</p>
+      <p class="en-summary">The State Council General Office has issued the 2027 partial holiday schedule, clarifying the holiday rhythm well in advance. Early policy release helps consumption and tourism sectors plan supply, highlighting the growing role of expectation management.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>holiday schedule</b> 节假日安排</span>
+          <span class="vocab-item"><b>expectation management</b> 预期管理</span>
+          <span class="vocab-item"><b>supply planning</b> 供给规划</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>提前公布假期表好比"提前发考试日程"，让企业和消费者都能提前安排，减少临时调整的摩擦成本。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，旅游与零售将受益于可预期的消费窗口；中长期看，假期制度优化或与带薪休假改革联动。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若弹性休假普及，"集中出行"压力将缓解，文旅消费从"黄金周"转向"全年均衡"。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">中医药传统知识保护条例推进，知识产权保护体系补强</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">《中医药传统知识保护条例》纳入政策议程，旨在为中医药传统知识建立专门保护机制。这填补了现行知识产权体系对"传统知识"保护的空白，有助于防止不当占有与生物海盗行为。</p>
+
+    <div class="bilingual">
+      <p class="en-title">China Advances Regulation on TCM Traditional Knowledge Protection</p>
+      <p class="en-summary">The Regulation on the Protection of Traditional Knowledge of Traditional Chinese Medicine is on the policy agenda, aiming to establish a dedicated protection mechanism. It fills a gap in the current IP system regarding traditional knowledge and helps prevent misappropriation and biopiracy.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>traditional knowledge</b> 传统知识</span>
+          <span class="vocab-item"><b>biopiracy</b> 生物海盗</span>
+          <span class="vocab-item"><b>IP protection</b> 知识产权保护</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>传统知识保护好比给"祖传秘方"上户口，防止被他人抢注专利后反过来限制原创者使用。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，中医药企业将更重视知识资产梳理；中长期看，中医药国际化需要这套保护体系作为谈判筹码。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若传统知识保护成为国际共识，全球原住民与传统文化社区都将受益，知识产权体系更趋多元。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：中国政策呈现"制度补短板+预期管理前置"双特征，从党内治理到传统知识保护，制度化建设持续深化，政策可预期性成为稳市场的重要工具。</div>
+
+  <!-- ============ 板块七：地缘政治 ============ -->
+  <h2>🌍 地缘政治与国际关系</h2>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">技术供应链成地缘博弈核心战场，风险分析需求激增</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">地缘政治分析机构指出，武装冲突与供应链风险已成为全球关注焦点，技术出口管制与关键矿产争夺交织。企业在地缘风险评估上的投入显著上升，"供应链地图"正成为跨国公司的战略必备工具。</p>
+
+    <div class="bilingual">
+      <p class="en-title">Tech Supply Chains Emerge as Core Geopolitical Battleground</p>
+      <p class="en-summary">Geopolitical analysis firms note that armed conflict and supply chain risks have become global focal points, with tech export controls and critical mineral competition intertwined. Corporate investment in geopolitical risk assessment is rising sharply.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>export control</b> 出口管制</span>
+          <span class="vocab-item"><b>critical mineral</b> 关键矿产</span>
+          <span class="vocab-item"><b>geopolitical risk</b> 地缘政治风险</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>供应链地图好比"企业的作战沙盘"，标出每个零件来自哪里、经过哪条航线，一旦某地出事，能迅速找到替代方案。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，企业将加速"中国+1"布局；中长期看，全球供应链将形成"区域化+多元化"新格局，成本上升但韧性增强。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若地缘风险持续高企，"效率优先"的全球化将让位于"安全优先"的区域化，全球贸易增速可能长期低于 GDP 增速。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.geopoliticalmonitor.com/" target="_blank">Geopolitical Monitor</a> · <a href="https://thegeopolitics.com/" target="_blank">The Geopolitics</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">中美关系与签证、领事事务成关注焦点</span>
+      <span class="stars">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">美国国务院更新赴华旅行相关信息，涵盖签证、使领馆位置与疫苗接种要求。人员往来便利化程度直接影响商务与学术交流恢复节奏，成为观察中美关系温度的"微观指标"。</p>
+
+    <div class="bilingual">
+      <p class="en-title">US-China Ties: Visa and Consular Affairs in Focus</p>
+      <p class="en-summary">The US State Department has updated travel information for China, covering visas, embassy and consulate locations, and vaccination requirements. The ease of personnel exchanges directly affects the pace of business and academic exchange recovery.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>consular affairs</b> 领事事务</span>
+          <span class="vocab-item"><b>personnel exchange</b> 人员往来</span>
+          <span class="vocab-item"><b>vaccination requirement</b> 疫苗接种要求</span>
+        </div>
+      </div>
+    </div>
+
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>签证便利度好比"两国之间的门开多大"，门开得大，人流、资金流、思想流都更顺畅。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，学术会议与商务考察将逐步恢复；中长期看，人文交流是稳定双边关系的"压舱石"。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人员往来全面恢复，中美在气候、公共卫生等领域的合作空间将重新打开。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.state.gov/countries-areas/china/" target="_blank">US Department of State</a> · <a href="https://www.reuters.com/world/china/" target="_blank">Reuters China</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：地缘博弈重心从"贸易关税"转向"技术+资源+人员"三维竞争，供应链安全与人员往来便利度成为观察双边关系的关键温度计。</div>
+
+  <!-- ============ 时间提醒 ============ -->
+  <div class="timeline">
+    <h4>⏰ 近期关键时间节点</h4>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-12 下旬</span>
+      <span>年末机构调仓窗口，全球股市波动率或阶段性抬升</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2027 全年</span>
+      <span>国务院已明确 2027 年部分节假日安排，消费与旅游供给进入规划期</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2027-03</span>
+      <span>第十四届全国人大期间国务院任期节点临近，政策连续性受关注</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    全球动态简报 · 2026-12-02 · 内容基于公开来源整理，仅供参考，不构成投资建议
+  </div>
+
+</div>
+</body>
+</html>
