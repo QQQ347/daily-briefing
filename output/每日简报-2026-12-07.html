@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-12-07</title>
+<style>
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+    background: #f2f4f7;
+    color: #1f2933;
+    margin: 0;
+    padding: 16px;
+    line-height: 1.65;
+    font-size: 15px;
+  }
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #dde3ea;
+    border-radius: 8px;
+    padding: 20px 22px;
+  }
+  .report-header {
+    border-bottom: 3px solid #1a4f8b;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+  }
+  .report-header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    color: #102a43;
+  }
+  .report-header .date-line {
+    font-size: 13px;
+    color: #62748a;
+  }
+  .overview {
+    background: #eef4fb;
+    border-left: 5px solid #1a4f8b;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 26px;
+  }
+  .overview h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #1a4f8b;
+  }
+  .overview p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #243b53;
+  }
+  .overview-tags {
+    margin-top: 6px;
+  }
+  .overview-tag {
+    display: inline-block;
+    background: #ffffff;
+    border: 1px solid #b9cde4;
+    color: #1a4f8b;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin: 0 6px 6px 0;
+  }
+  .section {
+    margin-bottom: 30px;
+  }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #102a43;
+    border-bottom: 2px solid #e1e8f0;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+  }
+  .news-item {
+    border: 1px solid #e1e8f0;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    background: #fbfcfe;
+  }
+  .item-header {
+    margin-bottom: 8px;
+  }
+  .item-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #102a43;
+    margin: 0 0 6px 0;
+  }
+  .stars {
+    color: #e0a800;
+    font-size: 13px;
+    margin-right: 8px;
+  }
+  .impact {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .impact-high {
+    background: #fde8e8;
+    color: #b42318;
+  }
+  .impact-med {
+    background: #fdf3d7;
+    color: #8a6100;
+  }
+  .impact-low {
+    background: #e6f4ea;
+    color: #1e7b3c;
+  }
+  .risk-red {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    background: #fde8e8;
+    color: #b42318;
+    padding: 2px 8px;
+    border-radius: 10px;
+  }
+  .risk-yellow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    background: #fdf3d7;
+    color: #8a6100;
+    padding: 2px 8px;
+    border-radius: 10px;
+  }
+  .item-summary {
+    font-size: 14px;
+    color: #334e68;
+    margin: 0 0 10px 0;
+  }
+  .num-up {
+    color: #1e7b3c;
+    font-weight: 700;
+  }
+  .num-down {
+    color: #b42318;
+    font-weight: 700;
+  }
+  .num-key {
+    color: #1a4f8b;
+    font-weight: 700;
+  }
+  .bilingual {
+    background: #f4f7fb;
+    border: 1px dashed #b9cde4;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin: 10px 0;
+  }
+  .en-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a4f8b;
+    margin: 0 0 4px 0;
+  }
+  .en-summary {
+    font-size: 13px;
+    color: #486581;
+    margin: 0 0 8px 0;
+  }
+  .vocab-card {
+    background: #ffffff;
+    border: 1px solid #dde3ea;
+    border-radius: 5px;
+    padding: 8px 10px;
+  }
+  .vocab-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #334e68;
+    margin-bottom: 5px;
+  }
+  .vocab-item {
+    display: inline-block;
+    font-size: 12px;
+    color: #486581;
+    background: #eef4fb;
+    border-radius: 4px;
+    padding: 2px 8px;
+    margin: 0 6px 5px 0;
+  }
+  .vocab-item b {
+    color: #1a4f8b;
+    font-weight: 700;
+  }
+  .deepdive {
+    background: #f7f9fc;
+    border: 1px solid #dde3ea;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 10px 0;
+  }
+  .deepdive summary {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a4f8b;
+    cursor: pointer;
+    outline: none;
+  }
+  .deepdive-content {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #334e68;
+  }
+  .dl {
+    margin: 0 0 7px 0;
+  }
+  .dl-label {
+    font-weight: 700;
+    color: #102a43;
+  }
+  .item-source {
+    font-size: 12px;
+    color: #829ab1;
+    margin: 8px 0 0 0;
+  }
+  .item-source a {
+    color: #1a4f8b;
+    text-decoration: none;
+  }
+  .trend-comment {
+    background: #eef4fb;
+    border-left: 4px solid #486581;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #243b53;
+    margin: 6px 0 0 0;
+  }
+  .compare-box {
+    border: 1px solid #dde3ea;
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 14px 0;
+  }
+  .compare-side {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .compare-bull {
+    background: #e6f4ea;
+    border-bottom: 1px solid #cfe8d6;
+  }
+  .compare-bear {
+    background: #fdecec;
+  }
+  .compare-label {
+    font-weight: 700;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  .compare-bull .compare-label {
+    color: #1e7b3c;
+  }
+  .compare-bear .compare-label {
+    color: #b42318;
+  }
+  .timeline {
+    background: #fffaf0;
+    border: 1px solid #f0d9a8;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 26px;
+  }
+  .timeline h4 {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #8a6100;
+  }
+  .timeline-item {
+    font-size: 13px;
+    color: #5c4a1a;
+    padding: 5px 0;
+    border-bottom: 1px dashed #f0d9a8;
+  }
+  .timeline-item:last-child {
+    border-bottom: none;
+  }
+  .timeline-date {
+    display: inline-block;
+    font-weight: 700;
+    color: #8a6100;
+    background: #fdf3d7;
+    border-radius: 4px;
+    padding: 1px 8px;
+    margin-right: 8px;
+    font-size: 12px;
+  }
+  .footer {
+    border-top: 1px solid #dde3ea;
+    margin-top: 26px;
+    padding-top: 12px;
+    font-size: 12px;
+    color: #829ab1;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="report-header">
+    <h1>全球动态每日简报</h1>
+    <div class="date-line">2026年12月7日 · 星期一 · 生命科学 / 金融 / AI / 硬科技 / 材料 / 中国 / 地缘</div>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日简报主线清晰：中美科技博弈正从"芯片禁令"向"司法判决+产能竞赛"双重升级，华为在美被判有罪的同时加速AI芯片扩产，供应链脱钩压力实质化；AI侧OpenAI与DeepSeek的模型迭代与免费化浪潮正在重塑商业模型，算力与成本成为胜负手；生命科学与材料科学今日缺乏重磅一手数据，信号偏弱。整体风向：科技端高波动、金融端观望、地缘风险继续积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">⚖️ 华为司法判决</span>
+      <span class="overview-tag">🤖 AI模型免费化</span>
+      <span class="overview-tag">🔴 芯片产能竞赛</span>
+      <span class="overview-tag">📉 供应链重组</span>
+      <span class="overview-tag">🧬 生物数据静默期</span>
+    </div>
+  </div>
+
+  <!-- 板块1 生命科学 -->
+  <div class="section">
+    <div class="section-title">🧬 生命科学 / 医学</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">Nature 刊发法国西南部旧石器晚期古人类基因组测序研究</p>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">《Nature》最新研究文章披露，科研团队对法国西南部旧石器时代晚期古人类材料完成基因组测序，为欧洲早期现代人迁徙与群体分化提供直接遗传证据。该成果将古DNA可解析时间窗口与地理覆盖进一步扩展，样本来自<span class="num-key">旧石器晚期</span>关键遗址。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Nature Publishes Genome Sequencing of Late Upper Palaeolithic Humans from Southwestern France</p>
+        <p class="en-summary">A research article in Nature reports genome sequencing of ancient human material from the late Upper Palaeolithic of southwestern France. The data offer direct genetic evidence on early modern human migration and population divergence in Europe, extending the resolvable window of ancient DNA analysis.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>Upper Palaeolithic</b> 旧石器时代晚期</span>
+            <span class="vocab-item"><b>genome sequencing</b> 基因组测序</span>
+            <span class="vocab-item"><b>population divergence</b> 群体分化</span>
+            <span class="vocab-item"><b>ancient DNA</b> 古DNA</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>古DNA测序相当于给数万年前的骨骼"读取硬盘"，从中恢复遗传信息。此次突破点在于把可稳定解析的样本年代与地理范围再往前推，且样本来自西欧关键通道区域。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）将补充欧洲人群迁徙图谱，修正现有考古年代模型；中长期（3-10年）可与古蛋白、同位素数据结合，重建气候-迁徙-农业传播的联动机制，并为现代人群疾病易感基因溯源提供参照。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若古DNA解析成本持续下降，人类将拥有一部"可读的迁徙史"，考古学从器物推断转向遗传实证；但也会带来遗骸伦理、原住民群体认同等敏感议题。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature Research Articles</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">基因定义与遗传学基础数据持续更新，NCBI与权威机构口径趋同</p>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">NIH、Cleveland Clinic、Britannica 等机构近期更新基因定义条目，统一强调"基因是转录的DNA序列"，明确纳入<span class="num-key">非编码蛋白基因</span>，反映功能基因组学对经典"一基因一蛋白"范式的持续修正，为教学与临床解读提供更严谨口径。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Gene Definition Entries Updated Across Major Reference Sources</p>
+        <p class="en-summary">Major reference sources including NIH and Britannica have refined the definition of a gene as a transcribed DNA sequence, explicitly including non-protein-coding genes. The update reflects the ongoing revision of the classical one-gene-one-protein paradigm in functional genomics.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>non-coding gene</b> 非编码基因</span>
+            <span class="vocab-item"><b>transcription</b> 转录</span>
+            <span class="vocab-item"><b>paradigm</b> 范式</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去教科书把基因等同于"编码蛋白质的片段"，而人类基因组中绝大部分转录产物并不编码蛋白。新定义相当于承认"基因是一段会被读取的指令"，而非只产出蛋白的流水线。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期影响医学遗传学报告解读与教学标准；中长期将推动非编码变异致病性判读规范，利好罕见病诊断与RNA药物设计。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当"非编码"不再是边缘地带，疾病归因将更完整，但也意味着变异解读的复杂度与不确定性显著上升。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.genome.gov/genetics-glossary/Gene" target="_blank">NIH Genome Glossary</a> · <a href="https://www.britannica.com/science/gene" target="_blank">Britannica</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：今日生命科学缺乏临床级重磅数据，信号以基础定义与古基因组学为主，属于"静默积累期"。真正的爆点仍待CRISPR临床读出与AI制药管线数据，短期内板块热度将低于AI与地缘。</div>
+  </div>
+
+  <!-- 板块2 经济金融 -->
+  <div class="section">
+    <div class="section-title">💰 经济 / 金融</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">彭博终端与专业服务持续更新，机构数据基础设施成竞争焦点</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">彭博专业服务发布<span class="num-key">11月30日</span>软件更新，覆盖终端、Office插件、Webview与BQuant等模块。金融数据终端正从"信息展示"转向"分析+模型+合规"一体化平台，机构对低延迟数据与AI辅助决策的依赖度持续上升。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Bloomberg Rolls Out November Software Updates Across Terminal and BQuant</p>
+        <p class="en-summary">Bloomberg Professional Services released software updates covering the Terminal, Office add-ins, Webview and BQuant. The move underscores how financial data platforms are shifting from information display toward integrated analytics, modeling and compliance workflows.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>terminal</b> 金融终端</span>
+            <span class="vocab-item"><b>low-latency data</b> 低延迟数据</span>
+            <span class="vocab-item"><b>compliance workflow</b> 合规流程</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>金融终端相当于投研人员的"操作系统"，更新意味着把数据、模型、报表与合规检查塞进同一个入口，减少跨系统切换损耗。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，机构采购将更看重"平台整合度"而非单一数据源；中长期，AI代理接入终端将改变分析师工作流，初级数据整理岗位承压。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若终端进化为"会自己写研报的助手"，投研行业的人力结构将被重写，数据垄断与模型垄断的监管问题也会浮出水面。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://professional.bloomberg.com/support/customer-support/software-updates/" target="_blank">Bloomberg Professional Services</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">AI订阅制商业模型承压：免费化与封号风控并行</p>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">围绕ChatGPT<span class="num-key">20美元/月</span>订阅模式的可持续性讨论升温，社区传出"大规模封号"传闻，同时有模型以"免费不限量"策略抢占用户。核心矛盾在于推理成本与用户用量上限之间的平衡，<span class="num-down">成本压力</span>正在倒逼分层定价与限额策略。</p>
+
+      <div class="bilingual">
+        <p class="en-title">AI Subscription Economics Under Strain as Free Tiers and Account Bans Coexist</p>
+        <p class="en-summary">Debate is intensifying over the sustainability of the $20-per-month ChatGPT subscription model, amid reports of large-scale account bans and rivals pushing free unlimited access. The core tension lies between inference costs and usage caps, pushing providers toward tiered pricing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>inference cost</b> 推理成本</span>
+            <span class="vocab-item"><b>tiered pricing</b> 分层定价</span>
+            <span class="vocab-item"><b>usage cap</b> 用量上限</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>大模型每次回答都要消耗算力，相当于"每句话都在烧电"。包月不限量本质是赌大多数用户用量有限，一旦重度用户比例上升，模型就会亏钱。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期将出现更多"低价+限额+广告"组合；中长期模型效率提升（稀疏化、量化）可能让免费成为获客标配，付费转向企业级与高价值功能。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若推理成本趋近于零，AI将像搜索一样免费且无处不在，但"注意力变现"与数据隐私的旧问题会以新形式回归。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.zhihu.com/question/2102508937723565758" target="_blank">知乎讨论</a> · <a href="https://www.zhihu.com/question/2068986574256312589" target="_blank">知乎讨论</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        AI免费化将快速扩大用户基数，摊薄单位成本，长期打开广告与企业服务变现空间，平台型公司受益。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        推理成本刚性存在，免费不限量将侵蚀毛利，叠加封号风控损害用户体验，订阅收入模型面临结构性压力。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：金融板块今日无宏观数据发布，焦点集中在"数据基础设施"与"AI商业模型"两条暗线。前者是慢变量，后者是快变量，二者共同指向同一结论：算力成本正在重定价一切数字服务。</div>
+  </div>
+
+  <!-- 板块3 人工智能 -->
+  <div class="section">
+    <div class="section-title">🤖 人工智能</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">OpenAI披露研究者AI使用数据：使用量指数级上升，Agent成主力</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">OpenAI发布新数据称，内部研究者对AI的使用"持续指数级上升"，Agent类工具正从辅助走向承担实际研究任务。这一信号意味着AI在科研流程中的角色由"检索助手"升级为"执行单元"，<span class="num-up">使用量指数增长</span>对算力与验证机制提出更高要求。</p>
+
+      <div class="bilingual">
+        <p class="en-title">OpenAI Reports Exponential Rise in Researcher AI Usage, Agents Take Center Stage</p>
+        <p class="en-summary">OpenAI shared new data showing researchers' AI usage continues to rise exponentially, with agents increasingly performing substantive research tasks. The shift moves AI from retrieval assistant to execution unit, raising demands on compute and verification.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>exponential growth</b> 指数级增长</span>
+            <span class="vocab-item"><b>AI agent</b> AI代理</span>
+            <span class="vocab-item"><b>verification</b> 验证</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>Agent相当于"会自己拆任务、调工具、反复试错"的AI实习生，而不是只会回答问题的聊天框。使用量指数上升说明科研人员已把它当生产力工具而非玩具。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）文献综述、实验设计、代码复现将大量由Agent承担；中长期（3-10年）可能出现"AI主导假设生成+人类验证"的科研范式，论文产出速度显著提升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若Agent能自主完成闭环实验，科学发现的速度将不再受人类工时限制，但"谁对错误结论负责"将成为学术伦理的核心难题。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://x.com/OpenAI" target="_blank">OpenAI on X</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">DeepSeek V4系列开放API，国产大模型进入"版本快跑"阶段</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">DeepSeek官网与API平台显示，V4系列已开放调用，模型标识为<span class="num-key">deepseek-v4-pro</span>，覆盖编码、内容创作与文件读取。国产模型以开源+低价API策略持续施压，模型迭代周期压缩至数月级，价格战与能力战同步推进。</p>
+
+      <div class="bilingual">
+        <p class="en-title">DeepSeek Opens V4 Series API as Domestic Models Accelerate Release Cadence</p>
+        <p class="en-summary">DeepSeek's platform now exposes the V4 series, including the deepseek-v4-pro model, for coding, content creation and file reading. The open-source plus low-cost API strategy keeps pressure on rivals, compressing model iteration cycles to a few months.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>open-source</b> 开源</span>
+            <span class="vocab-item"><b>API pricing</b> API定价</span>
+            <span class="vocab-item"><b>iteration cycle</b> 迭代周期</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>API就是"按次收费的AI能力插座"，开发者把模型接进自己的产品。V4开放意味着国产模型在能力上追赶的同时，用价格和开放性争夺开发者生态。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期国内应用层将出现大量低成本AI产品；中长期开源模型可能成为"基础设施"，闭源模型转向高端与企业定制。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若开源模型能力逼近闭源，AI将更像水电而非奢侈品，但模型安全与滥用治理的公共成本会显著上升。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.deepseek.com/en/platform/" target="_blank">DeepSeek API Platform</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：AI板块呈现"双轨竞速"——OpenAI用Agent讲科研生产力故事，DeepSeek用开源与低价抢开发者。两条路线共同指向：模型能力差距收窄，竞争焦点转向成本、生态与可信度。</div>
+  </div>
+
+  <!-- 板块4 硬科技 -->
+  <div class="section">
+    <div class="section-title">💻 科技 / 硬科技</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">华为在美被判多项刑事罪名成立，标志性案件落地</p>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">彭博报道，华为技术有限公司在美国被判多项刑事指控成立，涉及欺诈与洗钱等罪名，为<span class="num-key">2026年11月24日</span>裁定的标志性案件。判决将加剧中美科技企业跨境合规风险，并可能影响供应链合作与融资环境。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Huawei Found Guilty on Multiple US Criminal Charges in Landmark Case</p>
+        <p class="en-summary">Huawei Technologies was found guilty of multiple US criminal charges including fraud and money laundering, in a landmark ruling dated November 24, 2026. The verdict raises cross-border compliance risks for Chinese tech firms and may affect supply chain cooperation and financing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>criminal charges</b> 刑事指控</span>
+            <span class="vocab-item"><b>money laundering</b> 洗钱</span>
+            <span class="vocab-item"><b>compliance risk</b> 合规风险</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>这不是普通商业纠纷，而是美国司法体系对一家中国科技巨头的刑事定性，相当于给其国际业务贴上"高风险"标签。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期将推高跨境合规成本，合作伙伴趋于谨慎；中长期可能加速中国科技企业"去美国化"的供应链与法律架构重构。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若司法工具常态化用于科技竞争，全球科技产业可能分裂为两套合规体系，创新效率让位于安全考量。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bloomberg.com/news/articles/2026-11-24/huawei-found-guilty-of-us-criminal-charges-in-landmark-case" target="_blank">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">华为拟翻倍扩产顶级AI芯片，英伟达在华份额承压</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">彭博此前报道，华为准备大幅提升其最先进AI芯片产量，计划<span class="num-up">产量翻倍</span>，而英伟达在华业务出现动摇。国产算力替代从"能用"走向"上量"，供给瓶颈正由设计转向制造与先进封装。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Huawei to Double Output of Advanced AI Chips as Nvidia Wavers in China</p>
+        <p class="en-summary">Huawei is preparing to sharply ramp up production of its most advanced AI chips, targeting a doubling of output, while Nvidia's China business shows signs of wavering. Domestic compute substitution is shifting from viability to volume, with bottlenecks moving to manufacturing and advanced packaging.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>advanced packaging</b> 先进封装</span>
+            <span class="vocab-item"><b>compute substitution</b> 算力替代</span>
+            <span class="vocab-item"><b>ramp up</b> 扩产</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>AI芯片是训练大模型的"发动机"，扩产意味着国产替代不再停留在样机阶段，而是进入规模化供货。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期国内云厂商将获得更多国产算力选项；中长期若先进制程与封装持续突破，全球AI芯片格局可能从"一家独大"转向"双体系并存"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若算力供给多元化，AI发展将不再被单一供应链卡脖子，但技术标准分裂也会增加全球协作成本。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bloomberg.com/news/articles/2025-09-29/huawei-to-double-output-of-top-ai-chip-as-nvidia-wavers-in-china" target="_blank">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">华为重夺中国智能手机市场第一，终端业务修复信号明确</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">彭博报道，华为在中国智能手机市场拿下第一，为四年多来首次。终端业务回暖与AI芯片扩产形成呼应，显示其在"芯片-终端-生态"链条上的修复能力，但<span class="num-key">高端市场</span>竞争仍激烈。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Huawei Tops China Smartphone Market for First Time in Years</p>
+        <p class="en-summary">Huawei took the top spot in China's smartphone market for the first time in more than four years. The recovery in devices echoes its AI chip ramp-up, signaling repair across the chip-device-ecosystem chain, though high-end competition remains intense.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>market share</b> 市场份额</span>
+            <span class="vocab-item"><b>device ecosystem</b> 终端生态</span>
+            <span class="vocab-item"><b>high-end segment</b> 高端市场</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>手机市场份额是消费者用钱包投票的结果，重夺第一说明供应链与品牌信任度已从低谷修复。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期将带动国产供应链订单；中长期看，终端与AI能力结合（端侧模型）可能成为差异化关键。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若端侧AI成熟，手机将变成"随身算力节点"，终端厂商与云厂商的边界会被重新划定。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bloomberg.com/news/articles/2025-07-16/huawei-tops-china-smartphone-market-for-first-time-in-years" target="_blank">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">集成电路基础认知持续普及，芯片成现代工业"核心控制单元"</p>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">百科与科普内容持续强调芯片作为集成电路的本质：通过光刻等工艺将晶体管互联集成于半导体晶片，实现<span class="num-key">低成本、高性能、低功耗</span>。这类基础认知的普及，反映公众对半导体产业链关注度上升。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Chip Literacy Rising as Integrated Circuits Remain the Core Control Unit of Modern Industry</p>
+        <p class="en-summary">Popular science content continues to emphasize chips as integrated circuits that interconnect transistors on a semiconductor wafer via lithography, achieving low cost, high performance and low power. The trend reflects growing public attention to the semiconductor supply chain.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>integrated circuit</b> 集成电路</span>
+            <span class="vocab-item"><b>lithography</b> 光刻</span>
+            <span class="vocab-item"><b>transistor</b> 晶体管</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>芯片就是把海量"开关"（晶体管）用光刻技术印在一小块硅片上，让它们协同完成计算，相当于把一座城市的电路微缩到指甲盖大小。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期科普热度与产业政策共振；中长期看，先进制程、先进封装与材料创新将决定产业话语权。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当芯片认知成为公共常识，半导体政策的公众讨论质量将提升，产业博弈也更透明。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://zh.wikipedia.org/wiki/集成电路" target="_blank">维基百科</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技今日由华为"三连击"主导——司法判决、AI芯片扩产、手机份额登顶，构成"风险与修复并存"的复杂图景。核心判断：外部压力越大，国产替代的内部动力越强，但合规成本将长期化。</div>
+  </div>
+
+  <!-- 板块5 材料科学 -->
+  <div class="section">
+    <div class="section-title">🔬 材料科学</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">先进封装与半导体材料需求随AI芯片扩产同步升温</p>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">在华为AI芯片扩产与全球算力竞赛背景下，先进封装、高带宽存储与散热材料需求同步上行。材料端正从"配角"变为"瓶颈决定者"，<span class="num-key">先进封装</span>与<span class="num-key">高导热材料</span>成为算力提升的关键变量。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Advanced Packaging and Semiconductor Materials Demand Rises with AI Chip Ramp-Up</p>
+        <p class="en-summary">Amid Huawei's AI chip ramp-up and the global compute race, demand for advanced packaging, high-bandwidth memory and thermal materials is rising in tandem. Materials are shifting from supporting role to bottleneck determinant for compute performance.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>advanced packaging</b> 先进封装</span>
+            <span class="vocab-item"><b>thermal material</b> 导热材料</span>
+            <span class="vocab-item"><b>bottleneck</b> 瓶颈</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>当制程逼近物理极限，把多颗芯片"叠起来、封在一起"成为提升算力的新路径，而封装需要特殊材料与散热方案，相当于给芯片造"高层公寓+空调系统"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期封装材料与设备订单饱满；中长期看，玻璃基板、新型互连材料可能重塑封装技术路线。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若材料突破使封装密度再上一个量级，算力增长将摆脱单纯依赖制程微缩，半导体竞争规则被改写。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bloomberg.com/profile/company/40978Z:CH" target="_blank">Bloomberg Company Profile</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">材料科学今日缺乏一手重磅数据，信息流以聚合与科普为主</p>
+        <span class="stars">⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">今日材料科学板块未见顶刊论文或产业级突破披露，信息流以新闻聚合与科普内容为主。判断：材料领域正处于"数据静默期"，真正的信号需等待电池、半导体材料或超导方向的期刊与产线数据。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Materials Science Sees a Quiet News Day with No First-Hand Breakthroughs</p>
+        <p class="en-summary">No top-journal papers or industrial-scale breakthroughs were disclosed in materials science today, with information flow dominated by aggregation and popular science. The field appears to be in a data-quiet period pending battery, semiconductor or superconductor updates.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>breakthrough</b> 突破</span>
+            <span class="vocab-item"><b>superconductor</b> 超导体</span>
+            <span class="vocab-item"><b>data-quiet period</b> 数据静默期</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>材料科学是"慢科学"，从实验室到产线往往需要数年，因此单日无重磅属正常节奏。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期关注半导体材料与电池材料产线验证；中长期固态电池、钙钛矿与超导仍是高赔率方向。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>材料突破往往"十年不鸣、一鸣惊人"，一旦固态电池或超导落地，能源与交通将被彻底重写。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://news.google.com/" target="_blank">Google News</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学今日信号弱，但与硬科技形成"隐性联动"——算力扩产必然拉动封装与散热材料需求。建议把材料板块视为硬科技的"上游先行指标"持续跟踪。</div>
+  </div>
+
+  <!-- 板块6 中国政策 -->
+  <div class="section">
+    <div class="section-title">🇨🇳 中国政策与监管</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">中国科技企业跨境合规压力上升，司法判决倒逼法律架构重构</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">华为在美被判有罪后，中国科技企业面临的跨境合规与法律风险显著上升。企业需重新评估海外实体架构、数据合规与融资路径，<span class="num-key">合规成本</span>将成为出海企业的固定支出项，监管与司法工具化趋势值得警惕。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Chinese Tech Firms Face Rising Cross-Border Compliance Pressure After Landmark Verdict</p>
+        <p class="en-summary">Following Huawei's guilty verdict in the US, Chinese tech firms face heightened cross-border legal and compliance risks. Companies must reassess overseas entity structures, data compliance and financing paths, with compliance costs becoming a fixed expense for going global.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>cross-border compliance</b> 跨境合规</span>
+            <span class="vocab-item"><b>entity structure</b> 实体架构</span>
+            <span class="vocab-item"><b>going global</b> 出海</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>合规就像企业的"签证与保险"，过去可以事后补，现在必须前置设计，否则一次判决就可能切断海外业务。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期法律与合规服务需求激增；中长期企业将更多采用本地化实体与多元结算体系降低单点风险。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若司法与监管工具持续武器化，全球化将从"效率优先"转向"安全优先"，企业组织形态更碎片化。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bloomberg.com/news/articles/2026-11-24/huawei-found-guilty-of-us-criminal-charges-in-landmark-case" target="_blank">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">国产大模型与算力自主成为政策与产业共振主线</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">DeepSeek V4开放API与华为AI芯片扩产形成呼应，显示"模型-算力-应用"自主链条加速闭合。政策端对国产算力与大模型生态的支持预期升温，<span class="num-up">国产替代</span>从单点突破转向体系化推进。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Domestic LLMs and Compute Self-Reliance Emerge as Policy-Industry Resonance</p>
+        <p class="en-summary">DeepSeek's V4 API release and Huawei's AI chip ramp-up echo each other, signaling an accelerating closed loop across models, compute and applications. Policy support for domestic compute and LLM ecosystems is expected to intensify.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>self-reliance</b> 自主可控</span>
+            <span class="vocab-item"><b>ecosystem</b> 生态</span>
+            <span class="vocab-item"><b>closed loop</b> 闭环</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把模型、芯片、应用串成一条自己能控制的链，相当于"从种子到餐桌"全流程自建，减少被外部卡点影响。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期国产算力采购与模型适配需求旺盛；中长期看，生态成熟度决定能否形成可持续商业闭环。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若自主链条跑通，中国AI产业将具备抗冲击能力，但也要警惕封闭生态带来的创新活力下降。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.deepseek.com/" target="_blank">DeepSeek</a> · <a href="https://www.reuters.com/world/china/" target="_blank">Reuters China</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国政策今日主线是"外部压力→内部自强"的传导链。司法风险与算力自主是一枚硬币的两面：外部越收紧，内部替代与合规重构的动力越强。</div>
+  </div>
+
+  <!-- 板块7 地缘政治 -->
+  <div class="section">
+    <div class="section-title">🌍 地缘政治与国际关系</div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">美中供应链脆弱性之争升温，《经济学人》聚焦AI backlash 外溢</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">《经济学人》地缘板块提出关键追问：美国供应链是否真的比中国更脆弱？并指出美国国内对AI的反弹情绪将同样伤及中国。判断：技术民族主义与AI监管情绪正交织成新的不确定性来源，<span class="num-key">供应链安全</span>叙事持续强化。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Economist Probes US-China Supply Chain Vulnerability and AI Backlash Spillover</p>
+        <p class="en-summary">The Economist asks whether America's supply chains are truly more vulnerable than China's, and notes that a US backlash against AI will hurt China too. Tech nationalism and AI regulatory sentiment are converging into a new source of uncertainty.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>supply chain vulnerability</b> 供应链脆弱性</span>
+            <span class="vocab-item"><b>backlash</b> 反弹/抵制</span>
+            <span class="vocab-item"><b>tech nationalism</b> 技术民族主义</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>供应链脆弱性指"关键环节被单一来源卡住"的风险。争论焦点是谁更依赖谁，以及脱钩代价由谁承担。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期关键矿产、芯片与医药原料的"友岸外包"加速；中长期全球供应链将更区域化、冗余化，效率让位于韧性。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若供应链全面区域化，全球化红利将部分逆转，商品成本上升，但抗风险能力增强。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.economist.com/topics/geopolitics" target="_blank">The Economist</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">以色列政局变动：前军方高层组建新政府，或终结现总理时代</p>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">CNN报道，以色列前军方总参谋长Gadi Eisenkot宣布组建新政府，此举可能终结现总理任期。中东政局进入再平衡窗口，安全政策与地区谈判走向存在不确定性，能源与航运风险溢价值得关注。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Israel Political Shift: Former Military Chief Forms New Government</p>
+        <p class="en-summary">Former Israeli military chief Gadi Eisenkot announced the formation of a new government, a move that could end the incumbent prime minister's tenure. The Middle East enters a rebalancing window, with uncertainty over security policy and regional negotiations.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>coalition</b> 联合政府</span>
+            <span class="vocab-item"><b>rebalancing</b> 再平衡</span>
+            <span class="vocab-item"><b>risk premium</b> 风险溢价</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>由前军方高层牵头组阁，意味着安全议题在政治中的权重上升，政策可能更偏向"安全优先"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期地区谈判节奏可能变化；中长期看，以色列内政走向将影响中东能源与航运的稳定预期。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若中东出现新一轮和解窗口，全球能源格局与航运成本将迎来结构性缓和；反之则风险溢价长期化。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.cnn.com/" target="_blank">CNN</a></p>
+    </div>
+
+    <div class="news-item">
+      <div class="item-header">
+        <p class="item-title">美国中期选举共和党失利，2028总统候选人格局生变</p>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">News4JAX报道，共和党中期选举失利为潜在2028总统候选人带来新的机会与风险。美国政治周期提前进入"后中期"博弈，政策连续性预期下降，对贸易、科技监管与财政路径的定价将更敏感。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Republican Midterm Losses Reshape 2028 Presidential Contender Landscape</p>
+        <p class="en-summary">Republican midterm losses create new openings and risks for potential 2028 presidential candidates. US politics is entering a post-midterm contest earlier than usual, lowering policy continuity expectations and making trade, tech regulation and fiscal paths more sensitive to pricing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>midterm elections</b> 中期选举</span>
+            <span class="vocab-item"><b>policy continuity</b> 政策连续性</span>
+            <span class="vocab-item"><b>contender</b> 竞争者</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中期选举是总统任期的"期中考试"，失利往往预示执政党在下一轮大选面临更大挑战。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期政策推进难度上升；中长期贸易与科技政策可能随选情摇摆，企业需做情景规划。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若政治周期波动加剧，全球市场对美政策的"折价"将长期存在，避险资产需求上升。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.news4jax.com/" target="_blank">News4JAX</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        中东政局变动或打开新的和解窗口，供应链区域化也能提升抗风险能力，长期看有助于降低系统性风险。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        司法工具化、技术民族主义与政治周期波动叠加，地缘风险将持续积累，全球协作成本上升、效率下降。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：地缘板块今日呈现"多点扰动"——中东政局、美国选情、中美供应链叙事同时发酵。核心判断：不确定性正从"单点冲突"转向"结构性摩擦"，市场需要为长期高波动定价。</div>
+  </div>
+
+  <!-- 时间节点 -->
+  <div class="timeline">
+    <h4>⏰ 近期关键时间节点</h4>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-11-24</span>
+      <span>华为在美刑事判决落地，后续量刑与上诉程序值得跟踪</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-11-30</span>
+      <span>彭博专业服务软件更新发布，机构终端功能迭代生效</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2026-12 下旬</span>
+      <span>Q4财报季临近，AI芯片扩产与手机份额数据将迎验证窗口</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">2027 年内</span>
+      <span>DeepSeek V4系列生态适配与国产算力采购落地节奏观察</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    本简报由全球动态分析系统自动生成 · 2026-12-07 · 内容基于公开来源，不构成投资建议
+  </div>
+
+</div>
+</body>
+</html>
