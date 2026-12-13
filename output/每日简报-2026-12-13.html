@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日全球重要动态简报 - 2026-12-13</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Microsoft YaHei", "PingFang SC", sans-serif;
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 24px 20px;
+      background: #f0f2f5;
+      word-break: break-word;
+      overflow-x: hidden;
+    }
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 26px 24px;
+      border-radius: 14px;
+      margin-bottom: 24px;
+    }
+    header h1 { font-size: 21px; margin-bottom: 6px; }
+    header p { font-size: 12px; opacity: 0.65; line-height: 1.6; }
+
+    .overview {
+      background: #1a237e;
+      color: #fff;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 28px;
+    }
+    .overview h3 { font-size: 12px; opacity: 0.7; margin-bottom: 12px; }
+    .overview p { font-size: 14px; line-height: 1.9; opacity: 0.95; }
+    .overview-tags { margin-top: 14px; }
+    .overview-tag {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.18);
+      font-size: 12px;
+      padding: 4px 14px;
+      border-radius: 16px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    h2 {
+      font-size: 17px;
+      color: #1a1a2e;
+      margin: 30px 0 14px 0;
+      padding-bottom: 7px;
+      border-bottom: 2px solid #dde3ea;
+    }
+
+    .item {
+      background: #fff;
+      border-left: 3px solid #4a90d9;
+      border-radius: 0 10px 10px 0;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .item-header { margin-bottom: 8px; }
+    .item-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a1a2e;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .item-meta { margin-bottom: 10px; }
+    .star-rating, .risk-red, .risk-yellow, .impact {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-right: 6px;
+      margin-bottom: 4px;
+      display: inline-block;
+      font-weight: 600;
+    }
+    .star-rating { color: #f5a623; background: #fffbf0; border: 1px solid #f5d88a; }
+    .risk-red { background: #ffebee; color: #c62828; }
+    .risk-yellow { background: #fff8e1; color: #e65100; }
+    .impact { background: #f3e5f5; color: #6a1b9a; border: 1px solid #e1bee7; }
+    .impact-high { background: #fce4ec; color: #880e4f; }
+    .impact-med  { background: #fff3e0; color: #bf360c; }
+    .impact-low  { background: #f3e5f5; color: #6a1b9a; }
+
+    .item-summary {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+
+    .num-up, .num-down, .num-key {
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .num-up   { color: #1b5e20; background: #e8f5e9; }
+    .num-down { color: #b71c1c; background: #ffebee; }
+    .num-key  { color: #0d47a1; background: #e3f2fd; }
+
+    .item-source { font-size: 11px; color: #bbb; margin-top: 10px; }
+    .item-source a { color: #4a90d9; text-decoration: none; }
+
+    .bilingual {
+      margin: 14px 0;
+      padding: 12px 14px;
+      background: #f0f7ff;
+      border-radius: 9px;
+      border: 1px solid #bbdefb;
+    }
+    .en-title { font-size: 13px; color: #1565c0; font-weight: 700; margin-bottom: 6px; }
+    .en-summary { font-size: 13px; color: #37474f; line-height: 1.7; margin-bottom: 10px; }
+    .vocab-card { background: #fff; border: 1px solid #dde6f0; border-radius: 7px; padding: 8px 12px; }
+    .vocab-title { font-size: 12px; color: #6a1b9a; font-weight: 700; margin-bottom: 5px; }
+    .vocab-item { font-size: 12px; color: #424242; line-height: 1.9; margin-right: 12px; display: inline-block; }
+    .vocab-item b { color: #1a237e; background: #e8eaf6; padding: 1px 4px; border-radius: 3px; }
+
+    .compare-box { margin: 16px 0; }
+    .compare-side {
+      padding: 12px 14px;
+      border-radius: 9px;
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .compare-bull { background: #e8f5e9; border-left: 3px solid #2e7d32; }
+    .compare-bear { background: #ffebee; border-left: 3px solid #c62828; }
+    .compare-label { font-weight: 700; font-size: 11px; margin-bottom: 5px; }
+
+    .deepdive { margin-top: 10px; }
+    .deepdive summary {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1b5e20;
+      padding: 7px 10px;
+      background: #e8f5e9;
+      border-radius: 7px;
+      border: 1px solid #c8e6c9;
+      margin-bottom: 2px;
+    }
+    .deepdive-content {
+      background: #fafcfa;
+      border: 1px solid #dde8dd;
+      border-radius: 7px;
+      padding: 12px 14px;
+      margin-top: 2px;
+      font-size: 13px;
+      line-height: 1.8;
+      color: #444;
+    }
+    .deepdive-content .dl { margin: 6px 0; }
+    .deepdive-content .dl-label { font-weight: 700; }
+    .dl-what { color: #1565c0; }
+    .dl-prospect { color: #e65100; }
+    .dl-vision { color: #6a1b9a; }
+
+    .trend-comment {
+      background: #f3e5f5;
+      border-left: 3px solid #9575cd;
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
+      margin: 14px 0 24px 0;
+      font-size: 13px;
+      color: #4a148c;
+      font-style: italic;
+      line-height: 1.8;
+    }
+
+    .timeline {
+      background: #fff;
+      border: 1px solid #ffd54f;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 22px 0;
+    }
+    .timeline h4 { font-size: 13px; color: #e65100; font-weight: 700; margin-bottom: 12px; }
+    .timeline-item { font-size: 13px; color: #4e342e; padding: 7px 0; border-bottom: 1px solid #fff8e1; }
+    .timeline-item:last-child { border-bottom: none; }
+    .timeline-date {
+      background: #fff9c4;
+      border: 1px solid #ffd54f;
+      color: #5d4037;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11px;
+      margin-right: 10px;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      color: #aaa;
+      font-size: 11px;
+      margin-top: 36px;
+      padding: 14px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 16px 12px; }
+      header { padding: 20px 16px; }
+      .item { padding: 14px 14px; }
+      .overview { padding: 16px 16px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📡 每日全球重要动态简报</h1>
+  <p>生成时间: 2026-12-13 08:00 CST &nbsp;·&nbsp; 数据来源: Tavily Search + DeepSeek AI &nbsp;·&nbsp; v2 深度解读版</p>
+</header>
+这是为您生成的2026年12月13日全球动态简报HTML代码。它包含今日综述、七个新闻板块（每条新闻均含冲击指数、双语词汇和深度解读）以及关键时间节点，结构清晰，适合快速浏览与深度学习。
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态简报 · 2026-12-13</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f5f7; color: #1a1a1a; margin: 0; padding: 0; line-height: 1.7; }
+  .container { max-width: 860px; margin: 0 auto; padding: 16px; }
+  .header { background: #1a2332; color: #ffffff; padding: 22px 20px; border-radius: 10px; margin-bottom: 18px; }
+  .header h1 { margin: 0 0 6px 0; font-size: 24px; font-weight: 700; }
+  .header p { margin: 0; font-size: 14px; color: #b8c4d6; }
+  .overview { background: #ffffff; border-left: 5px solid #2b6cb0; padding: 18px 20px; border-radius: 8px; margin-bottom: 22px; }
+  .overview h3 { margin: 0 0 10px 0; font-size: 18px; font-weight: 700; color: #1a2332; }
+  .overview p { margin: 0 0 12px 0; font-size: 14.5px; color: #333; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #e8eef7; color: #2b6cb0; font-size: 12.5px; padding: 4px 10px; border-radius: 12px; margin: 0 6px 6px 0; font-weight: 600; }
+  .section { margin-bottom: 26px; }
+  .section-title { font-size: 19px; font-weight: 700; color: #1a2332; padding: 10px 0 8px 0; border-bottom: 2px solid #d8dee8; margin-bottom: 14px; }
+  .item { background: #ffffff; border-radius: 8px; padding: 16px 18px; margin-bottom: 14px; }
+  .item-header { margin-bottom: 10px; }
+  .item-title { font-size: 16.5px; font-weight: 700; color: #1a2332; display: inline; }
+  .stars { font-size: 13px; color: #d69e2e; margin-left: 6px; }
+  .impact { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 8px; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #c53030; }
+  .impact-med { background: #fef3cd; color: #b7791f; }
+  .impact-low { background: #e6f4ea; color: #2f855a; }
+  .risk-red { display: inline-block; font-size: 11.5px; font-weight: 700; color: #c53030; background: #fde2e1; padding: 2px 8px; border-radius: 10px; margin-left: 6px; }
+  .risk-yellow { display: inline-block; font-size: 11.5px; font-weight: 700; color: #b7791f; background: #fef3cd; padding: 2px 8px; border-radius: 10px; margin-left: 6px; }
+  .item-summary { font-size: 14.5px; color: #2d3748; margin: 0 0 12px 0; }
+  .num-up { color: #2f855a; font-weight: 700; }
+  .num-down { color: #c53030; font-weight: 700; }
+  .num-key { color: #2b6cb0; font-weight: 700; }
+  .bilingual { background: #f7f9fc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px 14px; margin-bottom: 12px; }
+  .en-title { font-size: 14px; font-weight: 700; color: #1a365d; margin: 0 0 6px 0; }
+  .en-summary { font-size: 13px; color: #4a5568; margin: 0 0 10px 0; font-style: italic; }
+  .vocab-card { }
+  .vocab-title { font-size: 12.5px; font-weight: 700; color: #2b6cb0; margin-bottom: 6px; }
+  .vocab-list { }
+  .vocab-item { display: inline-block; font-size: 12px; background: #ffffff; border: 1px solid #d8dee8; padding: 3px 8px; border-radius: 4px; margin: 0 6px 6px 0; color: #2d3748; }
+  .vocab-item b { color: #1a365d; }
+  .deepdive { background: #fbfbfd; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px; margin-bottom: 10px; }
+  .deepdive summary { font-size: 13.5px; font-weight: 700; color: #2b6cb0; cursor: pointer; }
+  .deepdive-content { padding-top: 10px; }
+  .dl { font-size: 13.5px; color: #2d3748; margin: 0 0 8px 0; }
+  .dl-label { font-weight: 700; color: #1a365d; }
+  .item-source { font-size: 12px; color: #718096; margin: 0; }
+  .item-source a { color: #2b6cb0; text-decoration: none; }
+  .trend-comment { background: #eef4fb; border-left: 4px solid #2b6cb0; padding: 12px 16px; font-size: 13.5px; color: #1a365d; border-radius: 0 6px 6px 0; margin-bottom: 6px; }
+  .compare-box { margin: 12px 0; }
+  .compare-side { display: inline-block; width: 48%; vertical-align: top; padding: 10px 12px; border-radius: 6px; font-size: 13px; box-sizing: border-box; }
+  .compare-bull { background: #e6f4ea; color: #22543d; margin-right: 2%; }
+  .compare-bear { background: #fde2e1; color: #742a2a; }
+  .compare-label { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+  .timeline { background: #ffffff; border-radius: 8px; padding: 18px 20px; margin-bottom: 20px; }
+  .timeline h4 { margin: 0 0 14px 0; font-size: 16px; font-weight: 700; color: #1a2332; }
+  .timeline-item { margin-bottom: 10px; font-size: 14px; color: #2d3748; }
+  .timeline-date { display: inline-block; background: #2b6cb0; color: #ffffff; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 10px; margin-right: 10px; }
+  .footer { text-align: center; font-size: 12px; color: #a0aec0; padding: 18px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🌐 全球动态简报</h1>
+    <p>2026年12月13日 · 高密度情报 · 每日更新</p>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日简报呈现三条主线：美联储逆势加息至<span class="num-key">4%–4.25%</span>，与IMF年初预测的降息路径全面背离，全球金融条件骤然收紧；中国创新药2026上半年批准<span class="num-up">38个</span>1类新药，11款新靶点药均为国产，研发端优势正加速向支付端传导；AI领域并购交易在2026年显著回暖，算力与模型层整合提速。整体风向：科技自主与产业升级确定性高，宏观流动性风险持续积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">📈 美联储逆势加息</span>
+      <span class="overview-tag">💊 中国创新药爆发</span>
+      <span class="overview-tag">🤖 AI并购回暖</span>
+      <span class="overview-tag">🔬 研究前沿发布</span>
+      <span class="overview-tag">🏭 算力基建加码</span>
+    </div>
+  </div>
+
+  <!-- ============ 板块1：生命科学/医学 ============ -->
+  <div class="section">
+    <div class="section-title">🧬 生命科学 / 医学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国2026上半年批准38个1类创新药，11款新靶点药均为国产</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">国家药监局最新统计显示，2026年上半年我国批准<span class="num-up">38个</span>1类创新药上市，其中我国自主研发的新靶点、新机制药物达<span class="num-up">11款</span>，全部为国产。行业瓶颈已从研发端转向支付端，商业化能力成为下一阶段核心变量。</p>
+      <div class="bilingual">
+        <p class="en-title">China Approves 38 Class-1 Innovative Drugs in H1 2026, 11 Novel-Target Drugs All Domestically Developed</p>
+        <p class="en-summary">China's NMPA approved 38 class-1 innovative drugs in the first half of 2026, with 11 novel-target and novel-mechanism therapies all developed domestically. Industry analysts note that the bottleneck is shifting from R&D to reimbursement and market access.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>novel target</b> 新靶点</span>
+            <span class="vocab-item"><b>market access</b> 市场准入</span>
+            <span class="vocab-item"><b>reimbursement</b> 医保支付</span>
+            <span class="vocab-item"><b>class-1 drug</b> 1类新药</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>1类创新药指境内外均未上市、具有全新结构的药物，是药企研发实力的最高标尺。11款新靶点药全部国产，意味着中国药企已从"仿制跟随"进入"原始创新"阶段，类似从组装手机到自研芯片的跨越。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），国产创新药将通过医保谈判快速放量，肿瘤、自免领域率先受益；中长期（3-10年），中国有望成为全球创新药第二大来源地，出海授权（License-out）交易额或突破百亿美元级别。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若支付端改革同步推进，中国患者将用上价格仅为进口药几分之一的国产创新药，全球药价体系也可能因中国供给增加而被重塑。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://news.cctv.com/2026/07/13/ARTIwUOEGGZ9MpWcURFNLh8H260713.shtml" target="_blank">央视新闻</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Nature：年轻供体巨噬细胞外泌体可增强老年小鼠mRNA疫苗应答</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">Nature最新研究显示，来自年轻供体活化巨噬细胞的外泌体，可通过短暂调节免疫微环境，显著增强老年小鼠对mRNA疫苗的应答。这为"免疫衰老"干预提供了全新思路，老年疫苗佐剂开发或迎来突破。</p>
+      <div class="bilingual">
+        <p class="en-title">Young-Donor Macrophage Exosomes Enhance mRNA Vaccine Responses in Aged Mice</p>
+        <p class="en-summary">Extracellular vesicles from activated macrophages of young donors transiently modulate the immune microenvironment and boost mRNA vaccine immunogenicity in aged mice, according to a study published in Nature. The finding offers a new avenue for combating immunosenescence.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>extracellular vesicle</b> 细胞外囊泡</span>
+            <span class="vocab-item"><b>immunosenescence</b> 免疫衰老</span>
+            <span class="vocab-item"><b>immunogenicity</b> 免疫原性</span>
+            <span class="vocab-item"><b>adjuvant</b> 佐剂</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>外泌体是细胞分泌的纳米级"快递包裹"，携带蛋白质和RNA。研究发现，年轻免疫细胞的外泌体能"唤醒"衰老免疫系统，好比给老旧发动机注入新润滑油。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），有望开发为老年专用疫苗佐剂，提升流感、带状疱疹疫苗保护率；中长期（3-10年），或拓展至肿瘤免疫治疗和抗衰老干预领域。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若免疫衰老可被系统性延缓，老龄化社会的医疗负担将显著下降，疫苗对老年群体的保护空白有望被填补。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">我国自主研发多发性硬化症和渐冻症候选新药获批进入临床研究</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">中科院上海药物所柳红、蒋华良、吴蓓丽团队联合昆明动物所郑永唐团队研发的多发性硬化症与渐冻症（ALS）候选新药获批进入临床研究。这标志着中国在神经退行性疾病领域原创新药研发迈出关键一步。</p>
+      <div class="bilingual">
+        <p class="en-title">China-Developed Candidate Drugs for Multiple Sclerosis and ALS Approved for Clinical Trials</p>
+        <p class="en-summary">A candidate drug jointly developed by teams from the Shanghai Institute of Materia Medica and the Kunming Institute of Zoology has been approved for clinical trials targeting multiple sclerosis and amyotrophic lateral sclerosis (ALS).</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>multiple sclerosis</b> 多发性硬化症</span>
+            <span class="vocab-item"><b>ALS</b> 渐冻症</span>
+            <span class="vocab-item"><b>clinical trial</b> 临床试验</span>
+            <span class="vocab-item"><b>neurodegenerative</b> 神经退行性</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>多发性硬化症和渐冻症均属神经退行性疾病，现有疗法有限且价格昂贵。候选新药进入临床，意味着从实验室走向人体验证，是药物开发中最关键也最烧钱的阶段。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），完成I期安全性验证；中长期（3-10年），若II/III期顺利，有望填补国产神经退行性疾病创新药的空白，降低患者对进口高价药的依赖。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>渐冻症等"绝症"若被攻克，将是医学史上的里程碑，也将极大缓解患者家庭的经济与照护压力。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://simm.cas.cn/web/xwzx/ttxw/202602/t20260221_8145586.html" target="_blank">中科院上海药物所</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国创新药正从"数量爆发"走向"质量引领"，38个1类新药与11款国产新靶点药是标志性信号；与此同时，基础研究端（如Nature外泌体免疫研究）为下一代疫苗与疗法储备弹药。核心矛盾已从"能不能研发"转向"能不能支付"。</div>
+  </div>
+
+  <!-- ============ 板块2：经济/金融 ============ -->
+  <div class="section">
+    <div class="section-title">💰 经济 / 金融</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美联储12月会议加息25个基点至4%–4.25%，零反对票</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">美联储12月议息会议决定加息<span class="num-key">25个基点</span>，将短期利率目标区间上调至<span class="num-key">4%–4.25%</span>，且无一张反对票。这与IMF年初预测的"英美利率将继续下行"形成鲜明反差，全球流动性紧缩预期骤然升温。</p>
+      <div class="bilingual">
+        <p class="en-title">Fed Hikes Rates by 25 Basis Points to 4%–4.25% in December, Zero Dissents</p>
+        <p class="en-summary">The Federal Reserve raised its benchmark interest rate by a quarter percentage point to a target range of 4%–4.25% at its December meeting, with no dissenting votes. The move contradicts earlier IMF forecasts of declining US rates and signals tighter global financial conditions.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>basis point</b> 基点</span>
+            <span class="vocab-item"><b>target range</b> 目标区间</span>
+            <span class="vocab-item"><b>dissent</b> 反对票</span>
+            <span class="vocab-item"><b>financial conditions</b> 金融条件</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>加息意味着借钱更贵、存钱收益更高。美联储此次加息且零反对，说明决策层对通胀的担忧压倒了对增长的顾虑，相当于给过热经济"踩刹车"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3个月），美元走强、新兴市场资本外流压力加大，股市承压；中长期（1-3年），若通胀回落，利率或高位维持，全球债务成本上升，高杠杆经济体风险暴露。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若高利率长期化，"便宜钱"时代彻底终结，依赖低息融资的科技初创与房地产将经历深度洗牌，全球资产定价逻辑将被重写。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/" target="_blank">USA Today</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">IMF：全球增速由2024年3.3%放缓至2026年3.1%</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">IMF《世界经济展望》更新显示，全球增速预计从2024年的<span class="num-down">3.3%</span>放缓至2025年的<span class="num-down">3.2%</span>，2026年进一步降至<span class="num-down">3.1%</span>。发达经济体增速分化明显，英美利率路径预期与美联储实际动作出现显著偏离。</p>
+      <div class="bilingual">
+        <p class="en-title">IMF: Global Growth to Slow from 3.3% in 2024 to 3.1% in 2026</p>
+        <p class="en-summary">The IMF's World Economic Outlook Update projects global growth slowing from 3.3% in 2024 to 3.2% in 2025 and 3.1% in 2026. Advanced economies show diverging trajectories, with US and UK rate paths diverging from earlier forecasts.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>World Economic Outlook</b> 世界经济展望</span>
+            <span class="vocab-item"><b>advanced economy</b> 发达经济体</span>
+            <span class="vocab-item"><b>growth projection</b> 增长预测</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>IMF预测相当于全球经济的"体检报告"。增速连续三年下滑，说明全球经济处于低速巡航状态，缺乏强劲增长引擎。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），贸易保护主义与地缘冲突将持续拖累增长；中长期（3-10年），AI与绿色转型或成为新增长点，但需政策协同配合。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若全球增速长期低于3%，各国将陷入"存量博弈"，合作空间收窄，竞争加剧。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.imf.org/en/publications/weo/issues/2026/01/19/world-economic-outlook-update-january-2026" target="_blank">IMF</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">标普全球：2026年通胀预测上调、增长预测下调</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">标普全球3月展望几乎全面上调2026年通胀预测、下调增长预测，并指出油价下跌、央行加息与金融条件收紧将共同塑造通胀与增长路径。11月展望进一步确认这一"滞胀倾向"格局。</p>
+      <div class="bilingual">
+        <p class="en-title">S&amp;P Global Raises 2026 Inflation Forecasts, Cuts Growth Projections Across the Board</p>
+        <p class="en-summary">S&amp;P Global's March outlook raised 2026 inflation forecasts and lowered growth projections across most economies, citing falling oil prices, central bank rate hikes and tighter financial conditions. The November outlook confirmed a stagflationary tilt.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>stagflation</b> 滞胀</span>
+            <span class="vocab-item"><b>inflation forecast</b> 通胀预测</span>
+            <span class="vocab-item"><b>tightening</b> 收紧</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>"通胀升、增长降"的组合即滞胀倾向，是央行最棘手的局面——加息压通胀会伤增长，降息保增长会推通胀。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），央行政策空间受限，市场波动加大；中长期（3-10年），供应链重构与能源转型或使通胀中枢系统性抬升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若滞胀成为常态，普通家庭购买力将持续承压，"低通胀高增长"的黄金时代或成历史记忆。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/global-economic-outlook-march-2026" target="_blank">S&amp;P Global</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        IMF年初认为英美利率将继续下行，货币环境趋于宽松，全球增长有望企稳。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        美联储12月实际加息至4%–4.25%，标普全球上调通胀、下调增长，滞胀风险显性化。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：美联储加息与IMF、标普的"降息/低增长"预测形成正面冲突，说明官方预测已明显滞后于现实。全球金融条件收紧是当前最确定的宏观风险，新兴市场资本流动与汇率稳定将承受压力。</div>
+  </div>
+
+  <!-- ============ 板块3：人工智能 ============ -->
+  <div class="section">
+    <div class="section-title">🤖 人工智能</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">2026年AI并购交易显著回暖，算力与模型层整合提速</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">2026年AI相关并购（M&amp;A）在经历数年降温后强势反弹，交易呈现"两极分化"：头部平台加速收购模型与算力资产，中小AI公司则寻求被整合。AI与机器人领域的并购活跃度显著提升，行业集中度上升。</p>
+      <div class="bilingual">
+        <p class="en-title">AI M&amp;A Rebounds Strongly in 2026, Consolidation Accelerates in Compute and Model Layers</p>
+        <p class="en-summary">AI-related mergers and acquisitions rebounded sharply in 2026 after years of cooling, with a clear split between platform giants acquiring model and compute assets and smaller AI firms seeking integration. Deal activity in AI and robotics has risen markedly.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>merger and acquisition</b> 并购</span>
+            <span class="vocab-item"><b>consolidation</b> 整合</span>
+            <span class="vocab-item"><b>compute layer</b> 算力层</span>
+            <span class="vocab-item"><b>deal activity</b> 交易活跃度</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>AI并购回暖意味着行业从"百花齐放"进入"大鱼吃小鱼"阶段。算力和模型是AI的"发动机"和"大脑"，收购这两层等于抢占产业链制高点。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），头部平台通过并购快速补齐能力，中小公司融资难度加大；中长期（3-10年），AI行业或形成少数巨头主导的寡头格局，监管关注度上升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若AI能力高度集中于少数公司，技术红利分配不均的问题将凸显，反垄断与开源运动或成对冲力量。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://seekingalpha.com/article/4962467-whos-buying-future-of-ai-robotics-2026-mergers-and-acquisitions-report" target="_blank">Seeking Alpha</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek-V4-Pro API定价公布：缓存命中输入仅0.025元/百万tokens</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">DeepSeek开放平台显示，DeepSeek-V4-Pro百万tokens输入（缓存命中）定价<span class="num-key">0.025元</span>，缓存未命中输入<span class="num-key">3元</span>，输出<span class="num-key">6元</span>，并支持自动缓存、命中价格直降。极致性价比持续压缩大模型API价格带。</p>
+      <div class="bilingual">
+        <p class="en-title">DeepSeek-V4-Pro API Pricing: Cached Input at 0.025 Yuan per Million Tokens</p>
+        <p class="en-summary">DeepSeek's platform lists DeepSeek-V4-Pro API pricing at 0.025 yuan per million cached input tokens, 3 yuan for uncached input and 6 yuan for output, with automatic caching. The aggressive pricing continues to pressure the large-model API market.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>cached input</b> 缓存输入</span>
+            <span class="vocab-item"><b>token pricing</b> token定价</span>
+            <span class="vocab-item"><b>API platform</b> API平台</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>Token是AI处理文本的基本单位。缓存命中价极低，意味着重复性任务（如客服问答）成本可大幅下降，相当于"老顾客打折"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），低价API将加速AI应用普及，中小企业受益；中长期（3-10年），价格战或导致模型层利润压缩，竞争转向生态与服务。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若AI调用成本趋近于零，智能将像水电一样普及，每个应用都可能内置AI能力。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.deepseek.com/platform/" target="_blank">DeepSeek API 开放平台</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DataLearnerAI 12月大模型排行榜更新，覆盖ARC-AGI-2、SWE-bench等基准</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">DataLearnerAI发布2026年12月大模型实时评测排名，聚合ARC-AGI-2、HLE、AIME 2025、SWE-bench Verified、τ²-Bench等基准，覆盖综合、数学、编程与Agent分类榜单，为模型能力对比提供动态参考。</p>
+      <div class="bilingual">
+        <p class="en-title">DataLearnerAI December Leaderboard Tracks ARC-AGI-2, SWE-bench and More</p>
+        <p class="en-summary">DataLearnerAI released its December 2026 large-model leaderboard, aggregating benchmarks including ARC-AGI-2, HLE, AIME 2025, SWE-bench Verified and τ²-Bench across general, math, coding and agent categories.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>benchmark</b> 基准测试</span>
+            <span class="vocab-item"><b>leaderboard</b> 排行榜</span>
+            <span class="vocab-item"><b>agent</b> 智能体</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>基准测试是AI的"考试"，不同榜单考不同能力：数学、编程、推理等。排行榜帮助用户选择最适合的模型。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），榜单将更注重实际应用能力；中长期（3-10年），标准化评测或成行业准入参考。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若评测体系成熟，AI能力将像汽车油耗一样透明可比，用户选择更理性。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.datalearner.com/leaderboards" target="_blank">DataLearnerAI</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：AI行业正从"技术竞赛"转向"商业整合"，并购回暖与API价格战并存，说明头部玩家在抢占生态位的同时，也在用性价比挤压对手。中国模型（DeepSeek）以极致定价持续搅动全球市场。</div>
+  </div>
+
+  <!-- ============ 板块4：科技/硬科技 ============ -->
+  <div class="section">
+    <div class="section-title">💻 科技 / 硬科技</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">国家数据局明确算力基建四大方向，2026数字经济工作要点落地</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">国家数据局印发《2026年数字经济发展工作要点》，围绕数据要素市场化、算力基础设施建设、AI赋能实体经济等部署，并明确算力基建四大方向。中国数字经济规模已达<span class="num-up">7.5万亿美元</span>级别，算力布局进入系统化推进阶段。</p>
+      <div class="bilingual">
+        <p class="en-title">China's National Data Administration Sets Four Directions for Compute Infrastructure</p>
+        <p class="en-summary">China's National Data Administration issued its 2026 digital economy work priorities, focusing on data factor marketization, compute infrastructure and AI-empowered real economy, and clarified four major directions for compute infrastructure development.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>data factor</b> 数据要素</span>
+            <span class="vocab-item"><b>compute infrastructure</b> 算力基础设施</span>
+            <span class="vocab-item"><b>digital economy</b> 数字经济</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>算力是AI时代的"电力"，数据是"燃料"。国家层面明确方向，相当于规划全国电网布局，避免重复建设与资源浪费。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），智算中心、东数西算工程加速落地；中长期（3-10年），算力网络或像高铁网一样成为国家基础设施，支撑AI产业规模化。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若算力普惠化，中小企业也能低成本使用AI，创新活力将被极大释放。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nda.gov.cn/sjj/ywpd/szjj/0519/20260519194643007508935_pc.html" target="_blank">国家数据局</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">华为持续构建万物互联智能世界，终端与ICT基础设施双线推进</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">华为官网显示，公司持续聚焦ICT基础设施与智能终端，覆盖手机、PC、平板、穿戴、智慧屏及IoT产品线。在外部技术限制持续的背景下，华为以"全场景智慧生活"战略巩固国内高端市场地位。</p>
+      <div class="bilingual">
+        <p class="en-title">Huawei Advances ICT Infrastructure and Smart Devices Under "All-Scenario Intelligence" Strategy</p>
+        <p class="en-summary">Huawei continues to focus on ICT infrastructure and smart devices, spanning phones, PCs, tablets, wearables and IoT products. The company's all-scenario intelligence strategy consolidates its position in China's high-end market amid persistent external technology restrictions.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>ICT infrastructure</b> ICT基础设施</span>
+            <span class="vocab-item"><b>all-scenario</b> 全场景</span>
+            <span class="vocab-item"><b>smart device</b> 智能终端</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>华为的"全场景"战略指手机、汽车、家居等设备互联互通，形成生态闭环，类似苹果生态但更强调通信基础设施。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），鸿蒙生态设备数持续增长；中长期（3-10年），若芯片自主化突破，华为有望重返全球高端市场竞争。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若万物互联真正实现，家庭、办公、出行将无缝衔接，生活方式被重新定义。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.huawei.com/cn/" target="_blank">华为官网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">比亚迪横跨汽车、电子、新能源、轨道交通四大产业，全球化布局加速</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">比亚迪业务横跨汽车、电子、新能源、轨道交通四大产业，作为世界500强企业持续扩大全球布局。新能源汽车销量领先为其提供规模优势，垂直整合能力成为核心竞争力。</p>
+      <div class="bilingual">
+        <p class="en-title">BYD Expands Across Auto, Electronics, New Energy and Rail Transit</p>
+        <p class="en-summary">BYD operates across four major industries — automobiles, electronics, new energy and rail transit — as a Fortune Global 500 company. Its leading NEV sales provide scale advantages, with vertical integration as a core competency.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>vertical integration</b> 垂直整合</span>
+            <span class="vocab-item"><b>NEV</b> 新能源汽车</span>
+            <span class="vocab-item"><b>scale advantage</b> 规模优势</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>垂直整合指企业自研自产电池、电机、芯片等核心部件，像"从种菜到开餐厅全包"，成本控制力更强。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），海外工厂投产加速出海；中长期（3-10年），或成为全球新能源汽车头部玩家，带动中国供应链出海。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若中国新能源车全球份额持续提升，传统燃油车巨头将加速转型，全球汽车产业格局重塑。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.bydglobal.com/cn/index.html" target="_blank">比亚迪集团官网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">TikTok持续主导全球短视频生态，算法推荐重塑内容分发</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">TikTok作为全球领先的短视频平台，其算法驱动的内容分发持续重塑用户发现内容的方式，并拓展直播电商与本地生活服务。平台在全球年轻用户中的影响力持续扩大，监管关注同步上升。</p>
+      <div class="bilingual">
+        <p class="en-title">TikTok's Algorithm-Driven Feed Continues to Reshape Global Content Discovery</p>
+        <p class="en-summary">TikTok remains a leading global short-video platform, with its algorithm-driven feed reshaping how users discover content and expanding into live commerce. Its influence among younger users continues to grow alongside regulatory scrutiny.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>algorithm-driven</b> 算法驱动</span>
+            <span class="vocab-item"><b>content discovery</b> 内容发现</span>
+            <span class="vocab-item"><b>live commerce</b> 直播电商</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>算法推荐像"懂你的导购"，根据你的行为推送内容，让人越刷越上瘾，也改变了传统媒体的分发逻辑。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），电商与本地生活变现加速；中长期（3-10年），监管与数据安全议题将持续影响其全球扩张。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若算法透明度提升，内容生态将更健康，但平台增长或放缓。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.investopedia.com/what-is-tiktok-4588933" target="_blank">Investopedia</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技主线清晰——中国以算力基建和新能源车为两大抓手推进产业升级，华为、比亚迪代表"自主可控+全球化"双轮驱动；平台经济（TikTok）则在监管与增长间寻找平衡。</div>
+  </div>
+
+  <!-- ============ 板块5：材料科学 ============ -->
+  <div class="section">
+    <div class="section-title">🔬 材料科学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">清华大学材料学院聚焦全固态锂电池、热电材料与储能电容</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">清华大学材料学院新型功能材料团队在全固态锂离子电池电极与电解质材料、高性能热电材料、大容量电力电子电容器储能材料等领域取得系列成果，面向新能源、电动汽车与低空飞行器的规模化应用需求。</p>
+      <div class="bilingual">
+        <p class="en-title">Tsinghua Materials Team Advances All-Solid-State Batteries, Thermoelectrics and Energy Storage</p>
+        <p class="en-summary">Tsinghua University's advanced functional materials team has achieved progress in all-solid-state lithium battery electrodes and electrolytes, high-performance thermoelectric materials and large-capacity capacitors, targeting new energy, EVs and low-altitude aircraft.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>all-solid-state battery</b> 全固态电池</span>
+            <span class="vocab-item"><b>thermoelectric</b> 热电的</span>
+            <span class="vocab-item"><b>electrolyte</b> 电解质</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>全固态电池用固态电解质替代易燃液态电解液，更安全、能量密度更高，是下一代电池的"圣杯"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），半固态电池率先装车；中长期（3-10年），全固态电池有望量产，续航与安全性大幅提升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若全固态电池普及，电动车续航焦虑消失，储能成本下降，能源转型加速。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.mse.tsinghua.edu.cn/kxyj/kycg.htm" target="_blank">清华大学材料学院</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中科院发布《2026研究前沿》，展示123个科学研究前沿</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">12月9日，中科院科技战略咨询研究院、文献情报中心与科睿唯安联合发布《2026研究前沿》，展示<span class="num-key">123个</span>科学研究前沿。报告基于论文引用与数据分析，揭示全球科研热点与新兴方向，为材料、生命、信息等领域提供风向标。</p>
+      <div class="bilingual">
+        <p class="en-title">CAS Releases "2026 Research Frontiers," Highlighting 123 Scientific Fronts</p>
+        <p class="en-summary">The Chinese Academy of Sciences, together with Clarivate, released the "2026 Research Frontiers" report on December 9, identifying 123 scientific research fronts based on citation and publication analysis, offering a compass for materials, life sciences and information research.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>research frontier</b> 研究前沿</span>
+            <span class="vocab-item"><b>citation analysis</b> 引用分析</span>
+            <span class="vocab-item"><b>emerging field</b> 新兴领域</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>研究前沿报告像"科研天气预报"，通过分析高被引论文，预测哪些方向将成热点，帮助科研机构布局。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），指引科研基金投向；中长期（3-10年），前沿领域或催生颠覆性技术，如新型材料、量子计算。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若科研资源配置更精准，人类解决能源、疾病等重大挑战的速度将加快。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://news.sciencenet.cn/htmlnews/2026/12/576121.shtm" target="_blank">科学网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">2026全球前2%顶尖科学家榜单揭晓，清华浙大稳居前列</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">斯坦福大学联合爱思唯尔发布2026全球前<span class="num-key">2%</span>顶尖科学家榜单，覆盖20个学科领域，基于论文引用与综合指标。清华、浙大稳居前列，中国科研机构整体表现持续提升。</p>
+      <div class="bilingual">
+        <p class="en-title">2026 Top 2% Scientists List Released; Tsinghua and Zhejiang University Rank High</p>
+        <p class="en-summary">Stanford University and Elsevier released the 2026 list of the world's top 2% scientists, covering 20 disciplines based on citation metrics. Tsinghua and Zhejiang University remain among the leaders, reflecting China's rising research strength.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>top 2% scientists</b> 前2%科学家</span>
+            <span class="vocab-item"><b>citation metric</b> 引用指标</span>
+            <span class="vocab-item"><b>research strength</b> 科研实力</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>该榜单基于长期论文引用数据，相当于科研界的"名人堂"，反映学者的国际影响力。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），中国学者入选人数或继续增加；中长期（3-10年），中国基础研究影响力有望进一步提升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人才评价体系更重质量而非数量，原创性突破将更多涌现。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.sohu.com/a/1086023991_121956425" target="_blank">搜狐</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学呈现"基础研究+应用转化"双轮驱动——清华团队在固态电池等关键材料上攻坚，中科院研究前沿报告指引方向，人才榜单则反映中国科研整体实力稳步上升。材料突破是新能源与半导体产业的底层支撑。</div>
+  </div>
+
+  <!-- ============ 板块6：中国政策与监管 ============ -->
+  <div class="section">
+    <div class="section-title">🇨🇳 中国政策与监管</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">"十五五"规划开局，2026年两会释放科技与投资新信号</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">2026年两会标志着中国"十五五"规划（2026–2030）启动，政策信号聚焦科技自立自强、贸易与投资新框架。美国国务院报告指出，该规划标志着改革开放时期的重要转折，全球企业需重新评估在华运营策略。</p>
+      <div class="bilingual">
+        <p class="en-title">China's 15th Five-Year Plan Kicks Off, Two Sessions Signal Tech and Investment Shift</p>
+        <p class="en-summary">China's 2026 Two Sessions mark the start of the 15th Five-Year Plan (2026–2030), with policy signals emphasizing technological self-reliance and new trade and investment frameworks. Global firms are reassessing their China strategies.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>Five-Year Plan</b> 五年规划</span>
+            <span class="vocab-item"><b>self-reliance</b> 自立自强</span>
+            <span class="vocab-item"><b>Two Sessions</b> 两会</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>五年规划是中国经济社会发展的"路线图"，"十五五"开局意味着未来五年的政策重心确定，科技自主与内需驱动是核心。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），半导体、AI、新能源等领域获政策与资金倾斜；中长期（3-10年），中国产业链自主化程度提升，全球供应链格局或重组。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若科技自立目标实现，中国在全球科技竞争中的话语权将显著增强。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.wilmerhale.com/en/insights/client-alerts/20260326-chinas-2026-two-sessions-a-new-five-year-cycle-and-emerging-signals-on-trade-technology-and-investment" target="_blank">WilmerHale</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">国家数据局印发2026年数字经济发展工作要点</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">国家数据局正式印发《2026年数字经济发展工作要点》，围绕数据要素市场化、算力基础设施建设、AI赋能实体经济等部署。中国数字经济规模达<span class="num-up">7.5万亿美元</span>，政策推动数据流通与算力资源高效利用。</p>
+      <div class="bilingual">
+        <p class="en-title">China's NDA Issues 2026 Digital Economy Work Priorities</p>
+        <p class="en-summary">China's National Data Administration issued its 2026 digital economy work priorities, focusing on data factor marketization, compute infrastructure and AI-empowered real economy. China's digital economy is valued at roughly $7.5 trillion.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>data marketization</b> 数据市场化</span>
+            <span class="vocab-item"><b>digital economy</b> 数字经济</span>
+            <span class="vocab-item"><b>resource allocation</b> 资源配置</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>数据要素市场化指让数据像土地、劳动力一样可交易、可定价，释放其经济价值。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），数据交易所与算力调度平台加速建设；中长期（3-10年），数据资产入表或成企业新增长点。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若数据流通顺畅，AI训练成本下降，智能应用将更普惠。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nda.gov.cn/sjj/ywpd/szjj/0519/20260519194643007508935_pc.html" target="_blank">国家数据局</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国创新药支付端瓶颈凸显，行业呼吁支付体系改革</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">新华社报道指出，中国去年获批<span class="num-up">76个</span>创新药，今年获批数量仍在增长，但行业新瓶颈已从研发端转移至支付端。支付能力与医保覆盖成为创新药商业化的关键制约，行业呼吁多层次支付体系改革。</p>
+      <div class="bilingual">
+        <p class="en-title">China's Innovative Drug Sector Faces Reimbursement Bottleneck</p>
+        <p class="en-summary">China approved 76 innovative drugs last year with continued growth this year, but the industry's bottleneck has shifted from R&amp;D to reimbursement and payment capacity, prompting calls for multi-tier payment system reform.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>reimbursement bottleneck</b> 支付瓶颈</span>
+            <span class="vocab-item"><b>multi-tier payment</b> 多层次支付</span>
+            <span class="vocab-item"><b>commercialization</b> 商业化</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>创新药研发出来后，若医保不报销、患者买不起，就难以放量。支付端瓶颈好比"好车造出来了，但路没修好"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），医保谈判与商业保险补充机制或加速完善；中长期（3-10年），支付改革将决定中国创新药产业能否持续繁荣。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若支付体系多元高效，中国患者将更快用上新药，药企研发投入形成良性循环。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www2.xinhuanet.com/20260723/6f0dafc700c84c669a8623e4ff9d524f/c.html" target="_blank">新华网</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国政策呈现"顶层设计+落地执行"双线推进——十五五规划定调科技自立，数据局细化数字经济与算力布局，创新药则暴露支付端短板。政策红利与结构性问题并存，改革进入深水区。</div>
+  </div>
+
+  <!-- ============ 板块7：地缘政治与国际关系 ============ -->
+  <div class="section">
+    <div class="section-title">🌍 地缘政治与国际关系</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美方报告称中国"十五五"规划标志改革开放时期转折</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">美国国务院2026年中国投资环境报告指出，中国"十五五"规划（2026–2030）标志着邓小平时期开启的"改革开放"阶段的重要转折。该判断或影响外资对华投资预期，加剧中美在科技与投资领域的博弈。</p>
+      <div class="bilingual">
+        <p class="en-title">US Report Says China's 15th Five-Year Plan Marks a Turning Point</p>
+        <p class="en-summary">A US State Department report on China's investment climate states that the 15th Five-Year Plan (2026–2030) marks a significant turning point from the reform-and-opening era. The assessment may affect foreign investment expectations and intensify US-China tech and investment rivalry.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>investment climate</b> 投资环境</span>
+            <span class="vocab-item"><b>turning point</b> 转折点</span>
+            <span class="vocab-item"><b>rivalry</b> 竞争</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>美方将中国五年规划解读为政策转向，实质是中美战略互疑的体现，双方对"开放"定义存在分歧。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年），外资审查趋严，部分产业链加速外迁；中长期（3-10年），中美在科技、金融领域或形成"选择性脱钩"格局。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若互信持续下降，全球经济或分裂为两大体系，效率损失巨大。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.state.gov/wp-content/uploads/2026/08/701264_2026-China-Investment-Climate-Statement.pdf" target="_blank">US State Department</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">《经济学人》：日本首相强调韧性与安全将促进繁荣</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">《经济学人》地缘政治栏目报道，日本首相主张"更强的韧性与安全保障将带来繁荣"，日本正重新定位其在全球供应链与安全格局中的角色。此举或推动日本在半导体、防务等领域加大投入。</p>
+      <div class="bilingual">
+        <p class="en-title">Japan's PM Argues Resilience and
+</body>
+</html>
