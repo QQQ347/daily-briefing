@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-12-19</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f6f8; margin: 0; padding: 20px; color: #1a1a1a; line-height: 1.65; }
+  .container { max-width: 860px; margin: 0 auto; background: #ffffff; padding: 28px 30px; border: 1px solid #e2e6ea; }
+  h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px 0; color: #0f2b46; }
+  .subtitle { font-size: 13px; color: #7a8794; margin-bottom: 22px; }
+  .overview { background: #eef4fb; border-left: 5px solid #2f6fb0; padding: 16px 18px; margin-bottom: 26px; }
+  .overview h3 { margin: 0 0 8px 0; font-size: 17px; font-weight: 700; color: #16436b; }
+  .overview p { margin: 0 0 12px 0; font-size: 14px; color: #26384a; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #ffffff; border: 1px solid #b9d0e6; color: #1f5686; font-size: 12px; padding: 3px 9px; margin: 0 6px 6px 0; }
+  .section-title { font-size: 18px; font-weight: 700; color: #0f2b46; margin: 30px 0 14px 0; padding-bottom: 6px; border-bottom: 2px solid #d7e2ec; }
+  .item { border: 1px solid #e2e6ea; padding: 14px 16px; margin-bottom: 16px; background: #fcfdfe; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 15px; font-weight: 700; color: #12314f; }
+  .badge { font-size: 12px; margin-left: 6px; }
+  .impact { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; margin-left: 6px; }
+  .impact-high { background: #fde3e3; color: #b32020; border: 1px solid #f0b6b6; }
+  .impact-med { background: #fdf2dc; color: #9a6a10; border: 1px solid #e9d3a0; }
+  .impact-low { background: #e6f2e8; color: #2c6b3a; border: 1px solid #bcdcc3; }
+  .risk-red { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; margin-left: 6px; background: #fde3e3; color: #b32020; border: 1px solid #f0b6b6; }
+  .risk-yellow { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; margin-left: 6px; background: #fdf2dc; color: #9a6a10; border: 1px solid #e9d3a0; }
+  .item-summary { font-size: 14px; color: #2a3a49; margin: 6px 0 10px 0; }
+  .num-up { color: #1f7a3d; font-weight: 700; }
+  .num-down { color: #b32020; font-weight: 700; }
+  .num-key { color: #1f5686; font-weight: 700; }
+  .bilingual { background: #f3f7fb; border: 1px dashed #c3d6e8; padding: 10px 12px; margin: 10px 0; }
+  .en-title { font-size: 13px; font-weight: 700; color: #16436b; margin: 0 0 5px 0; }
+  .en-summary { font-size: 13px; color: #3a4d5f; margin: 0 0 8px 0; }
+  .vocab-card { background: #ffffff; border: 1px solid #dbe6f0; padding: 8px 10px; }
+  .vocab-title { font-size: 12px; font-weight: 700; color: #1f5686; margin-bottom: 5px; }
+  .vocab-item { display: inline-block; font-size: 12px; color: #34495e; background: #eef4fb; padding: 2px 8px; margin: 0 6px 5px 0; }
+  .compare-box { margin: 12px 0; }
+  .compare-side { display: inline-block; width: 47%; vertical-align: top; padding: 10px 12px; font-size: 13px; box-sizing: border-box; }
+  .compare-bull { background: #e8f5ec; border: 1px solid #b6dcc2; }
+  .compare-bear { background: #fdecec; border: 1px solid #f0bcbc; }
+  .compare-label { font-weight: 700; margin-bottom: 5px; font-size: 12px; }
+  .deepdive { margin: 10px 0 6px 0; border: 1px solid #e2e6ea; background: #ffffff; }
+  .deepdive summary { cursor: pointer; font-size: 13px; font-weight: 700; color: #1f5686; padding: 8px 12px; background: #f3f7fb; }
+  .deepdive-content { padding: 10px 14px; }
+  .dl { font-size: 13px; color: #33475b; margin: 0 0 8px 0; }
+  .dl-label { font-weight: 700; color: #16436b; }
+  .item-source { font-size: 12px; color: #7a8794; margin: 6px 0 0 0; }
+  .item-source a { color: #2f6fb0; text-decoration: none; }
+  .trend-comment { background: #f7f9fb; border-left: 4px solid #8ba9c4; padding: 10px 14px; font-size: 13px; color: #33475b; margin-bottom: 8px; }
+  .timeline { background: #fffaf0; border: 1px solid #ecdcb8; padding: 14px 16px; margin-top: 26px; }
+  .timeline h4 { margin: 0 0 10px 0; font-size: 15px; color: #8a6412; }
+  .timeline-item { font-size: 13px; color: #4a3f22; margin-bottom: 7px; }
+  .timeline-date { display: inline-block; background: #f3e3bd; color: #6d4f0c; font-weight: 700; font-size: 12px; padding: 2px 8px; margin-right: 8px; }
+  .footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid #e2e6ea; font-size: 12px; color: #8a97a4; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>🌐 全球动态每日简报</h1>
+  <div class="subtitle">2026年12月19日 · 周六 · 生命科学 / 经济金融 / 人工智能 / 硬科技 / 材料科学 / 中国政策 / 地缘政治</div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日主线清晰：AI 算力进入"推理专用化"与"参数军备"双轨竞速，AWS 推出 Trainium3SR 双芯片系统，国内厂商喊出 <span class="num-key">10T</span> 参数目标；与此同时，美国对华芯片管制从"禁售"转向"可控失效"的立法试探，技术民族主义再上台阶。经济端，人民币汇率与新能源车出口退税下调构成中国外需的双重压力测试。整体风向：科技端激进扩张，贸易端防御收紧，风险向供应链与合规层集中。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🤖 推理芯片专用化</span>
+      <span class="overview-tag">🔴 芯片管制升级</span>
+      <span class="overview-tag">🔬 10T参数竞赛</span>
+      <span class="overview-tag">🚗 新能源出口退税下调</span>
+      <span class="overview-tag">💱 人民币汇率波动</span>
+    </div>
+  </div>
+
+  <!-- ================= 生命科学 ================= -->
+  <div class="section-title">🧬 生命科学 / 医学</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">Nature 报道 Saskemycin：靶向全新核糖体位点的分枝杆菌选择性天然抗生素</span>
+      <span class="badge">⭐⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">《Nature》最新研究文章披露 Saskemycin 是一种对分枝杆菌具高度选择性的天然抗生素，作用于此前未被利用的核糖体结合位点，并破坏相关翻译过程。该机制绕开现有耐药通路，为耐多药结核病治疗提供全新化学骨架，临床前数据展现出较低的宿主毒性信号。</p>
+    <div class="bilingual">
+      <p class="en-title">Saskemycin: A Mycobacteria-Selective Natural Antibiotic Targeting an Unexploited Ribosomal Site</p>
+      <p class="en-summary">Nature reports Saskemycin, a natural antibiotic with high selectivity for mycobacteria that binds a previously unexploited ribosomal site and disrupts translation. By bypassing established resistance pathways, it offers a novel chemical scaffold for multidrug-resistant tuberculosis therapy.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>mycobacteria</b> 分枝杆菌</span>
+          <span class="vocab-item"><b>ribosomal site</b> 核糖体位点</span>
+          <span class="vocab-item"><b>multidrug-resistant</b> 耐多药的</span>
+          <span class="vocab-item"><b>chemical scaffold</b> 化学骨架</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>细菌的核糖体像一座"蛋白质装配车间"，传统抗生素大多攻击车间里已被摸透的几个工位，细菌因此进化出耐药。Saskemycin 找到的是一个从未被占用的新工位——相当于给车间加了一把没人配过钥匙的锁。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）可推进至 I 期临床，重点验证安全性而非疗效；中长期（3-10年）若成药，将进入耐多药结核二线方案，并可能扩展至非结核分枝杆菌感染与囊性纤维化合并感染等场景。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若"新位点发现"成为可规模化的方法学，抗生素研发将从"改造旧药"转向"系统性扫描核糖体地图"，全球每年因耐药感染死亡的数十万量级人口有望被显著压缩。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature · Research Articles</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">基因定义之争再起：非编码转录本是否应纳入"基因"范畴</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+    </div>
+    <p class="item-summary">围绕"基因"的经典定义（占据染色体固定位点的遗传信息单位）与功能定义（被转录的 DNA 序列）之间分歧持续扩大。随着非编码 RNA 功能证据累积，学界正推动将 <span class="num-key">非编码转录本</span> 正式纳入基因范畴，这将直接影响基因注释数据库、药物靶点筛选与临床变异解读的标准口径。</p>
+    <div class="bilingual">
+      <p class="en-title">Redefining the Gene: Should Non-Coding Transcripts Count?</p>
+      <p class="en-summary">The classical definition of a gene as a fixed chromosomal locus is increasingly challenged by a transcription-based definition. As functional evidence for non-coding RNAs accumulates, the field is pushing to include non-coding transcripts, which would reshape genome annotation and clinical variant interpretation.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>locus</b> 基因座</span>
+          <span class="vocab-item"><b>non-coding transcript</b> 非编码转录本</span>
+          <span class="vocab-item"><b>genome annotation</b> 基因组注释</span>
+          <span class="vocab-item"><b>variant interpretation</b> 变异解读</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去教科书说"基因=编码蛋白质的 DNA 片段"，但人类基因组中真正编码蛋白的部分不到 <span class="num-key">2%</span>。若把大量具有调控功能的非编码 RNA 也算作基因，"基因总数"的统计口径会被彻底重写。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，数据库注释版本迭代会带来研究复现成本；中长期看，非编码区靶点（如 lncRNA、miRNA）将成为小核酸药物的主战场，罕见病诊断中"意义未明变异"的判定率有望下降。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若定义统一，医学将不再只盯着"编码区找突变"，而是把整个基因组当作一张调控网络来读——这可能是精准医学从"找错字"升级为"读语法"的关键一步。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.britannica.com/science/gene" target="_blank">Britannica · Gene</a> / <a href="https://en.m.wikipedia.org/wiki/Gene" target="_blank">Wikipedia · Gene</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：生命科学今日呈现"机制创新优先于平台迭代"的特征。抗生素新位点的发现与基因定义的再讨论，共同指向一个信号——基础概念的边界正在被功能证据推动重划，这会滞后但确定地传导至药物研发与诊断标准。</div>
+
+  <!-- ================= 经济金融 ================= -->
+  <div class="section-title">💰 经济 / 金融</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">人民币中间价与离岸汇率双向波动加剧，市场押注短期偏强</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">国家外汇管理局公布的人民币汇率中间价显示，美元兑人民币维持在 <span class="num-key">6.70</span> 附近区间（<span class="num-key">100 USD ≈ 670.20 CNY</span>）。市场交易层面出现"日线看涨、不做空"的短线一致预期，反映出口结汇需求与美元走弱预期叠加，但单边押注仍受中间价调节机制约束。</p>
+    <div class="bilingual">
+      <p class="en-title">RMB Central Parity Holds Near 6.70 as Two-Way Volatility Intensifies</p>
+      <p class="en-summary">The PBOC central parity for USD/CNY remains anchored near 6.70, with 100 USD converting to roughly 670.20 CNY. Traders lean bullish on the daily chart amid exporter settlement demand and a softer dollar, though one-way bets remain constrained by the parity mechanism.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>central parity</b> 中间价</span>
+          <span class="vocab-item"><b>two-way volatility</b> 双向波动</span>
+          <span class="vocab-item"><b>settlement demand</b> 结汇需求</span>
+          <span class="vocab-item"><b>one-way bet</b> 单边押注</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中间价是央行每天给出的"参考基准价"，像超市的标价牌；市场汇率则像实际成交价，可以在标价牌上下浮动。标价牌稳、成交价波动，说明政策在给汇率"托底但不锁死"。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3个月）若美元指数继续走弱，人民币可能测试更强区间；中长期（1-3年）汇率弹性提升将倒逼出口企业使用远期锁汇等工具，跨境结算中人民币占比有望继续上行。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果人民币在贸易结算中的份额持续抬升，全球货币格局将从"美元单极+欧元次级"走向更分散的多极结构，企业财务部门的风险管理能力会比利润率更能决定生死。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.safe.gov.cn/safe/rmbhlzjj/" target="_blank">国家外汇管理局 · 人民币汇率中间价</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">摩通警告：中国乘用新能源车出口退税下调，车企 2027 年盈利再受冲击</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">摩根大通指出，中国乘用新能源车出口退税下调若落地，对高度依赖欧盟相关出口的车企构成严重打击，点名比亚迪、上汽，奇瑞受影响程度较轻。该行同时提示需密切关注欧盟侧政策联动，判断车企 <span class="num-key">2027</span> 年盈利将再度承压。</p>
+    <div class="bilingual">
+      <p class="en-title">JPMorgan Warns Export Tax Rebate Cut to Hit Chinese NEV Makers' 2027 Earnings</p>
+      <p class="en-summary">JPMorgan warns that a reduction in export tax rebates for Chinese passenger NEVs would severely hit automakers heavily exposed to EU-bound exports, naming BYD and SAIC while flagging Chery as less affected. The bank expects a further earnings squeeze in 2027 and is watching for EU policy responses.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>export tax rebate</b> 出口退税</span>
+          <span class="vocab-item"><b>earnings squeeze</b> 盈利承压</span>
+          <span class="vocab-item"><b>exposure</b> 风险敞口</span>
+          <span class="vocab-item"><b>policy linkage</b> 政策联动</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>出口退税相当于国家在车企出海时"报销一部分税"，让车在海外卖得更便宜。退税下调等于撤掉这块隐形补贴，车企要么自己吞下成本、要么涨价丢份额。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1年内）车企会加速在欧洲本地建厂以规避关税与退税变化；中长期（3-5年）出海模式将从"整车出口"转为"本地制造+本地供应链"，海外收入占比高的企业反而获得结构性优势（比亚迪 <span class="num-key">26H1</span> 海外收入已首超国内）。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若中国车企完成全球本地化，汽车产业将重演当年日系车的路径——从"便宜出口"变成"当地雇主"，产业博弈也会从关税战升级为就业与产业政策战。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://news.futunn.com/post/1000954793/major-banks-jpmorgan-reduction-in-export-tax-rebates-for-china" target="_blank">富途 · 摩通研报</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">比亚迪 26H1 海外收入首超国内，多品牌+出海双轮驱动</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+    </div>
+    <p class="item-summary">比亚迪 <span class="num-key">26Q2</span> 实现营业收入 <span class="num-key">1946 亿元</span>、归母净利润 <span class="num-key">82 亿元</span>，<span class="num-up">26H1 海外收入首次超过国内</span>。方程豹完成全家族产品焕新，<span class="num-key">2025</span> 年在欧销量已达 <span class="num-up">22.6 万辆</span>，闪充生态同步推进。但同期"钛7"卷入侵权风波，荷兰办公室据报遭搜查。</p>
+    <div class="bilingual">
+      <p class="en-title">BYD's Overseas Revenue Surpasses Domestic for the First Time in 1H 2026</p>
+      <p class="en-summary">BYD posted 2Q26 revenue of RMB 194.6 billion and net profit of RMB 8.2 billion, with first-half overseas revenue exceeding domestic for the first time. European sales reached 226,000 units in 2025, though the company now faces an infringement dispute over its Titanium 7 model.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>overseas revenue</b> 海外收入</span>
+          <span class="vocab-item"><b>multi-brand strategy</b> 多品牌战略</span>
+          <span class="vocab-item"><b>infringement dispute</b> 侵权纠纷</span>
+          <span class="vocab-item"><b>flash charging ecosystem</b> 闪充生态</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>海外收入超过国内，意味着比亚迪的身份从"中国销量冠军"变成"跨国制造商"。这既是增长故事，也意味着它要开始面对跨国公司的全部麻烦：专利诉讼、本地合规、汇率风险。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，侵权风波与退税下调会形成双重挤压；中长期看，若欧洲本地产能落地，海外毛利率有望高于国内，公司估值逻辑将从"周期制造"切换为"全球品牌"。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果中国车企真正完成全球化，未来全球汽车格局可能是"中美欧三足+本地化生产"，消费者买到的不再是"进口便宜车"，而是"本地制造的中国品牌车"。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://news.futunn.com/post/78800040/byd-002594-1h-2026-interim-report-review-overseas-revenue-surpasses" target="_blank">富途 · 比亚迪 2026 半年报点评</a></p>
+  </div>
+
+  <div class="compare-box">
+    <div class="compare-side compare-bull">
+      <div class="compare-label">📈 乐观方</div>
+      人民币日线看涨预期升温，出口结汇与美元走弱形成支撑；比亚迪海外收入首超国内，证明中国制造出海具备真实竞争力。
+    </div>
+    <div class="compare-side compare-bear">
+      <div class="compare-label">📉 悲观方</div>
+      摩根大通警告出口退税下调将重创车企 2027 年盈利；叠加欧盟政策联动，出海红利可能被合规成本与关税同步吞噬。
+    </div>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：中国外需正经历"汇率弹性上升 + 补贴退坡"的双重测试。短期看是盈利压力，中长期看是产业被迫升级为本地化制造——痛苦的过渡期，但方向不可逆。</div>
+
+  <!-- ================= 人工智能 ================= -->
+  <div class="section-title">🤖 人工智能</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">华为喊出国内大模型明年冲刺 10T（十万亿）参数级</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">在刚结束的 <span class="num-key">2026 昇腾开源软件大会</span> 上，华为副总裁、计算产品线负责人透露国内大模型明年将冲击 <span class="num-key">10T</span>（十万亿）参数级。同期中国电信大模型 Xing4.1-Preview 据称使用 <span class="num-key">8192 张昇腾 910</span> 训练，显示国产算力集群已具备万卡级组织能力。</p>
+    <div class="bilingual">
+      <p class="en-title">Huawei Signals Domestic Push Toward 10-Trillion-Parameter Models Next Year</p>
+      <p class="en-summary">At the 2026 Ascend Open Source Software Conference, Huawei's computing product line head indicated domestic large models will target the 10-trillion-parameter scale next year. Separately, China Telecom's Xing4.1-Preview was reportedly trained on 8,192 Ascend 910 chips, signaling mature domestic cluster orchestration.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>parameter scale</b> 参数规模</span>
+          <span class="vocab-item"><b>cluster orchestration</b> 集群编排</span>
+          <span class="vocab-item"><b>domestic compute</b> 国产算力</span>
+          <span class="vocab-item"><b>open-source stack</b> 开源软件栈</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>参数规模像"大脑的神经元数量"。10T 参数意味着模型体量是当前主流千亿级模型的 <span class="num-key">10 倍</span> 以上，但参数不是越大越好——关键瓶颈在于训练时的芯片互联与显存带宽。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1年）更多是"能力宣示"而非实际可用的产品；中长期（2-5年）若万卡集群稳定运行，国产算力将支撑长上下文、多模态与推理时扩展（test-time scaling）等更耗算力的范式。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若参数竞赛持续，算力将像电力一样成为国家基础设施，模型训练成本会重演"超级计算机"的路径——从国家级工程走向商业化分工。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/shirorakuki/status/2132089153638531367" target="_blank">X · 昇腾开源软件大会现场</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">模型天梯刷新：DeepSeek V4.1 Flash、GPT-6.3 Astra、MiniMax M4 同期发布</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+    </div>
+    <p class="item-summary">近期模型发布密集：DeepSeek V4.1 Flash（<span class="num-key">1214</span> 版）、GPT-6.3 Astra 与 MiniMax M4 三款模型同期登场，性能评分进入同一梯队。这标志着头部模型在"Flash/轻量高速"赛道形成正面竞争，推理成本与首字延迟成为新的排序维度而非单纯的基准分数。</p>
+    <div class="bilingual">
+      <p class="en-title">Model Ladder Refreshes: DeepSeek V4.1 Flash, GPT-6.3 Astra, MiniMax M4 Land Together</p>
+      <p class="en-summary">Three frontier models — DeepSeek V4.1 Flash (1214), GPT-6.3 Astra and MiniMax M4 — were released within days of each other and cluster in the same performance tier. The contest is shifting from raw benchmark scores toward inference cost and time-to-first-token.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>benchmark tier</b> 性能梯队</span>
+          <span class="vocab-item"><b>inference cost</b> 推理成本</span>
+          <span class="vocab-item"><b>time-to-first-token</b> 首字延迟</span>
+          <span class="vocab-item"><b>lightweight model</b> 轻量模型</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>"Flash"这类命名意味着模型被压缩成"快跑选手"——牺牲一点极限智商，换取更低的调用成本和更快的响应，适合高频、低容错的日常任务。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1年内）企业会采用"轻量模型打底 + 旗舰模型兜底"的混合路由架构；中长期（2-4年）模型层将高度商品化，价值向应用层与数据层迁移。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当推理成本降到近乎"水电价"，AI 将像搜索引擎一样嵌入所有软件，模型本身不再是卖点，"谁的场景数据更闭环"才是护城河。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/codersoar/status/2132631755152847053" target="_blank">X · 大模型天梯</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">OpenAI 披露研究人员 AI 使用量"指数级上升"，Agent 成主要形态</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+    </div>
+    <p class="item-summary">OpenAI 发布新数据称，其内部研究人员的 AI 使用量 <span class="num-up">持续指数级上升</span>，且使用形态明显向 Agent（智能体）迁移——即从"问答"转向"委托执行"。这一内部信号常被视为行业需求侧的风向标，意味着企业级 AI 采购正从工具订阅转向自动化流程替代。</p>
+    <div class="bilingual">
+      <p class="en-title">OpenAI Reports Exponential Growth in Researcher AI Usage, Shift Toward Agents</p>
+      <p class="en-summary">OpenAI shared new data showing its researchers' AI usage continues to rise exponentially, with adoption increasingly shifting from question-answering to agentic delegation. The internal signal is widely read as a demand-side bellwether for enterprise automation.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>exponential growth</b> 指数级增长</span>
+          <span class="vocab-item"><b>agentic delegation</b> 智能体委托</span>
+          <span class="vocab-item"><b>bellwether</b> 风向标</span>
+          <span class="vocab-item"><b>workflow automation</b> 工作流自动化</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>问答式 AI 像"顾问"，你问它答；Agent 像"实习生"，你给目标它自己跑流程、查资料、改文件。后者一旦可靠，价值就从"省时间"变成"省人力"。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-2年）Agent 将在代码、客服、数据整理等可验证场景大规模落地；中长期（3-5年）将出现"AI 员工编制"概念，企业组织架构与绩效考核方式被迫重构。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若 Agent 可靠性跨过某个阈值，公司的规模将不再由人数定义，而由"可调度的智能体数量"定义——这可能是自工业革命以来最剧烈的一次组织形态变化。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/OpenAI" target="_blank">OpenAI · 官方数据披露</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：AI 竞争正从"谁的模型更聪明"转向"谁的推理更便宜、谁的智能体能干活"。参数军备与轻量化路线并行，说明行业已进入分层竞争阶段，算力与场景数据成为真正的稀缺资源。</div>
+
+  <!-- ================= 硬科技 ================= -->
+  <div class="section-title">💻 科技 / 硬科技</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">AWS 亮出 Trainium3SR 双芯片系统，专攻大模型推理</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">亚马逊 AWS 发布专为大模型推理打造的 <span class="num-key">Trainium3SR</span> 双芯片系统，思路是"偏科但极聪明"——不再用单颗 GPU 硬扛全部推理负载，而是按推理阶段拆分任务、由两颗芯片协同。此举直接对标英伟达在推理市场的统治地位，并试图以架构专用化换取能效优势。</p>
+    <div class="bilingual">
+      <p class="en-title">AWS Unveils Trainium3SR Dual-Chip System Purpose-Built for LLM Inference</p>
+      <p class="en-summary">AWS has revealed Trainium3SR, a dual-chip system purpose-built for large-model inference. Rather than forcing a single GPU to handle all inference stages, the design splits workloads across two chips, aiming to trade architectural specialization for energy efficiency against Nvidia's dominance.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>purpose-built</b> 专用打造的</span>
+          <span class="vocab-item"><b>inference workload</b> 推理负载</span>
+          <span class="vocab-item"><b>energy efficiency</b> 能效</span>
+          <span class="vocab-item"><b>architectural specialization</b> 架构专用化</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>训练像"反复练功"，推理像"每天出场表演"。表演量大、动作固定，用通用大块头（GPU）来做其实很浪费。Trainium3SR 相当于为"表演"造了一台专用机器，分工更细、更省电。</p>
+        <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1年内）云厂商会用它降低自家推理服务成本；中长期（2-4年）推理芯片将占 AI 芯片出货量的绝大多数，英伟达的护城河会从"训练垄断"被迫退守到"生态与软件栈"。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果推理成本按每年数倍速度下降，AI 应用将出现"每家公司都养得起自己的模型"的局面，云厂商的定价权将从算力转向数据与分发。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/asuan_ai/status/2128544457251541281" target="_blank">X · AWS 芯片架构解析</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">美国商务部长称正起草规则：让出口中国的 AI 芯片"一到就变砖"</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">在 <span class="num-key">12月17日</span> 参议院听证会上，美国商务部长卢特尼克表示商务部正在制定规则，要求英伟达等厂商的芯片具备远程失效或位置验证能力。目前仍属"正在起草"阶段，但若落地，将使出口管制从"卖不卖"升级为"卖了也能远程关掉"，直接冲击全球算力供应链信任基础。</p>
+    <div class="bilingual">
+      <p class="en-title">US Commerce Secretary Says Rule Being Drafted to "Brick" AI Chips Exported to China</p>
+      <p class="en-summary">At a Senate hearing on December 17, Commerce Secretary Lutnick said his department is drafting a rule requiring exported AI chips to support remote-disable or location-verification capabilities. If enacted, export controls would shift from restricting sales to enabling post-sale remote shutdown.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>remote-disable</b> 远程失效</span>
+          <span class="vocab-item"><b>location verification</b> 位置验证</span>
+          <span class="vocab-item"><b>export control</b> 出口管制</span>
+          <span class="vocab-item"><b>supply chain trust</b> 供应链信任</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去管制是"不卖给你"；新思路是"卖给你，但我留一把钥匙"。这相当于在硬件里植入一个只有厂商和美国政府能用的开关，把商业产品变成带政治属性的资产。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1年内）规则能否落地存疑，但立法信号已足够推动中国客户加速去美化；中长期（2-5年）全球将出现"可信算力区"与"非可信算力区"的分裂，第三方国家被迫选边。</p>
+        <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果每块芯片都带"国籍开关"，全球技术贸易将退回"许可证时代"的隐喻——只不过这次许可证不是纸质文件，而是服务器里的一个远程指令。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/WWTLitee/status/2133835566282330330" target="_blank">X · 参议院听证会报道</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">美众议院公开中国科技公司申请采购 H200 的许可清单</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">美国众议院外交事务委员会公布了商务部 AI 芯片出口许可记录，包含中国科技公司申请采购 H200 的清单。此举罕见地把"谁在申请、申请多少"公开化，既是对出口管制执行透明度的施压，也可能被用于后续加严立法的证据链。</p>
+    <div class="bilingual">
+      <p class="en-title">US House Panel Publishes List of Chinese Firms Seeking H200 Export Licenses</p>
+      <p class="en-summary">The House Foreign Affairs Committee released Commerce Department records showing which Chinese tech firms applied for H200 AI chip export licenses. The disclosure pressures export-control enforcement transparency and may feed evidence for tighter legislation.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>export license</b> 出口许可</span>
+          <span class="vocab-item"><b>disclosure</b> 信息披露</span>
+          <span class="vocab-item"><b>legislative evidence</b> 立法证据</span>
+          <span class="vocab-item"><b>congressional oversight</b> 国会监督</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>审批清单本来是商务部内部文件，现在被国会直接摊在台面上——等于告诉公众"哪些中国公司在排队买高端芯片"，也让企业面临舆论与合规的双重压力。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期看，被点名的企业采购路径会更隐蔽、更依赖第三方转口；中长期看，公开化会加速美国国内对"许可是否过松"的辩论，管制阈值可能进一步下调。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>当芯片采购变成公开的政治事件，技术公司的供应链决策将不再只算成本账，还要算"政治曝光账"——这是全球化退潮最具体的表现。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/MaxForAI/status/2123671818183794725" target="_blank">X · 众议院外交事务委员会记录</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">英伟达走势引发市场猜想：AI 是否已能自主设计更强芯片</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-low">冲击：Low</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">市场对英伟达近期股价走势出现一种激进解读：认为 AI 公司可能已用 AI 自主研制出性能远超现有旗舰的芯片，从而削弱英伟达的护城河。该说法目前缺乏公开证据，属于情绪化推演，但反映出投资者对"AI 设计 AI 芯片"这一长期叙事的敏感度正在上升。</p>
+    <div class="bilingual">
+      <p class="en-title">Nvidia Stock Moves Spark Speculation That AI Can Now Design Superior Chips</p>
+      <p class="en-summary">Some market observers interpret Nvidia's recent price action as a sign that AI firms may have used AI to design chips far outperforming current flagships. The claim lacks public evidence but reveals rising investor sensitivity to the "AI designing AI chips" narrative.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>moat</b> 护城河</span>
+          <span class="vocab-item"><b>price action</b> 价格走势</span>
+          <span class="vocab-item"><b>narrative</b> 叙事</span>
+          <span class="vocab-item"><b>speculative</b> 投机性的</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>芯片设计本质是海量布局与验证的组合优化，正好是 AI 擅长的领域。理论上 AI 能提出人类工程师想不到的架构，但"能设计"与"能量产"之间隔着流片、良率、软件生态三道墙。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-2年）AI 主要辅助布线、验证与功耗优化；中长期（3-8年）若出现 AI 主导的架构突破，半导体设计周期可能从"数年"压缩到"数月"。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果 AI 真的开始设计芯片，人类工程师的角色将从"创造者"变成"验收者"，半导体行业的竞争节奏会被彻底改写——但也意味着验证与安全成为新的瓶颈。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://x.com/xiaomustock/status/2133234095446761880" target="_blank">X · 市场观点</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：硬科技今日的张力在于"专用化"与"政治化"同时加速。AWS 用架构创新抢推理市场，美国用规则创新锁死出口——技术竞争与管制竞争正在同一张棋盘上互相加码。</div>
+
+  <!-- ================= 材料科学 ================= -->
+  <div class="section-title">🔬 材料科学</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">CDP 气候披露：台积电、日月光等半导体巨头环境数据集中公开</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+    </div>
+    <p class="item-summary">CDP 平台集中公开了台积电（TSMC）、日月光（ASE）等半导体制造企业的气候与水安全问卷回应。对材料与制程高度依赖的晶圆厂而言，披露数据正成为客户（尤其是苹果、英伟达等下游）供应链准入的硬门槛，环境绩效正在被纳入采购评审。</p>
+    <div class="bilingual">
+      <p class="en-title">CDP Disclosures Put TSMC and ASE Environmental Data Under Public Scrutiny</p>
+      <p class="en-summary">CDP has published climate and water security questionnaire responses from TSMC, ASE and other semiconductor manufacturers. For materials-intensive fabs, such disclosures are becoming a hard gate for supply-chain qualification by downstream customers.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>climate disclosure</b> 气候信息披露</span>
+          <span class="vocab-item"><b>water security</b> 水安全</span>
+          <span class="vocab-item"><b>supply-chain qualification</b> 供应链准入</span>
+          <span class="vocab-item"><b>fab</b> 晶圆厂</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>晶圆制造是极端耗水耗电的工艺，一片晶圆要经过数百道工序、反复清洗。CDP 的作用相当于给企业的"环境成绩单"打分，分数直接影响大客户是否愿意下单。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期看，披露压力将推动再生水系统与绿电采购投资；中长期看，材料与制程的"低碳配方"会成为新的技术壁垒，掌握低能耗工艺的厂商获得议价权。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若环境数据像财报一样被强制审计，半导体行业的竞争维度会从"制程节点"扩展到"每瓦性能与每升水产出"，资源约束将成为摩尔定律之外的第二条曲线。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.cdp.net/en/responses/18280" target="_blank">CDP · 企业回应数据库</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">量子计算被定位为"确定的未来"：从先进半导体到量子算力的代际跃迁叙事</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">业界讨论将算力演进概括为三段式：先进半导体是"传奇的过去"，AI 是"浮躁的当下"，量子是"确定的未来"。量子计算利用量子力学特性处理经典计算机无法应对的问题，但在纠错与规模化上仍需跨越工程门槛，当前处于"确定性方向 + 不确定时间表"阶段。</p>
+    <div class="bilingual">
+      <p class="en-title">Quantum Computing Framed as the "Certain Future" of Compute</p>
+      <p class="en-summary">Industry commentary frames the compute trajectory in three eras: advanced semiconductors as the storied past, AI as the restless present, and quantum as the certain future. Quantum computing exploits quantum-mechanical properties to solve problems intractable for classical machines, yet error correction and scaling remain unresolved.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>quantum computing</b> 量子计算</span>
+          <span class="vocab-item"><b>error correction</b> 纠错</span>
+          <span class="vocab-item"><b>scaling</b> 规模化</span>
+          <span class="vocab-item"><b>intractable</b> 难以处理的</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>经典比特只能是 0 或 1，量子比特可以同时是 0 和 1 的叠加态。这让它在某些特定问题上（如大数分解、分子模拟、组合优化）能"一次走完所有岔路"。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3年）量子优势主要体现在科研与特定优化任务；中长期（5-10年）若容错量子计算机落地，将率先冲击密码学、药物分子筛选与电池材料设计。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若量子算力真正可用，材料科学的研发将从"试错实验"变为"计算预测"，新电池、新催化剂的出现周期可能从十年缩短到一年——同时，现有加密体系也将面临全面重构。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.ibm.com/cn-zh/think/topics/quantum-computing" target="_blank">IBM · 什么是量子计算</a> / <a href="https://zh.wikipedia.org/wiki/量子计算机" target="_blank">维基百科 · 量子计算机</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：材料科学今日的公共议题从"性能"转向"约束"——环境披露与算力代际同时施压。低碳工艺与量子模拟能力，正在成为下一代材料创新的两个前置条件。</div>
+
+  <!-- ================= 中国政策 ================= -->
+  <div class="section-title">🇨🇳 中国政策与监管</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">央行汇率中间价机制持续发挥"稳定器"作用</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+    </div>
+    <p class="item-summary">中国人民银行通过每日人民币汇率中间价调节机制，将美元兑人民币锚定在 <span class="num-key">6.70</span> 附近，同时允许市场汇率双向浮动。该机制在美元指数波动期起到抑制单边预期的效果，但也意味着政策需在"稳定预期"与"汇率弹性"之间持续微调。</p>
+    <div class="bilingual">
+      <p class="en-title">PBOC Central Parity Mechanism Continues to Anchor the Yuan Near 6.70</p>
+      <p class="en-summary">The People's Bank of China continues to anchor the USD/CNY central parity near 6.70 while permitting two-way market fluctuation. The mechanism dampens one-way expectations during dollar swings but requires continuous fine-tuning between stability and flexibility.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>central bank</b> 中央银行</span>
+          <span class="vocab-item"><b>monetary policy</b> 货币政策</span>
+          <span class="vocab-item"><b>exchange-rate flexibility</b> 汇率弹性</span>
+          <span class="vocab-item"><b>fine-tuning</b> 微调</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中间价机制像"限速器"：车可以快可以慢，但不能突然飙车或急刹。它既防止资本外流恐慌，也防止热钱涌入套利。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期看，机制将继续平滑波动；中长期看，随着跨境结算与资本项目开放推进，中间价的权重可能逐步下降，市场供需的作用上升。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果汇率最终由市场主导，中国企业的财务部门将必须具备"汇率对冲"这一新技能，而出口定价策略也会从"跟着政策走"变成"跟着市场走"。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.pbc.gov.cn/" target="_blank">中国人民银行</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">新能源车出口退税政策调整进入落地窗口，产业链重新定价</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">中国乘用新能源车出口退税下调的政策走向成为产业链焦点。机构测算显示，高度依赖欧盟出口的车企将首当其冲，比亚迪、上汽受影响最大，奇瑞相对较轻。政策意图在于抑制低价内卷式出海、推动企业转向本地化生产与品牌溢价，但短期必然带来利润表压力。</p>
+    <div class="bilingual">
+      <p class="en-title">NEV Export Rebate Adjustment Enters Implementation Window, Repricing the Chain</p>
+      <p class="en-summary">China's planned reduction in export tax rebates for passenger NEVs is entering an implementation window. Analysts expect firms heavily exposed to EU exports — notably BYD and SAIC — to bear the brunt, while Chery is less affected. The policy aims to curb price-war exports and push localized production.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>tax rebate cut</b> 退税下调</span>
+          <span class="vocab-item"><b>price war</b> 价格战</span>
+          <span class="vocab-item"><b>localized production</b> 本地化生产</span>
+          <span class="vocab-item"><b>repricing</b> 重新定价</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>政策在说：不要靠"国家报销税"去海外打价格战。这相当于从"补贴出海"转向"鼓励扎根"，短期疼，长期逼企业做品牌。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1年内）出口增速可能放缓、海外售价上调；中长期（3-5年）具备本地工厂与品牌溢价能力的企业将胜出，行业集中度进一步提升。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果中国车企完成从"性价比"到"品牌力"的跨越，全球消费者对中国车的认知将从"便宜"变成"值得"，这才是产业升级真正完成的标志。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://news.futunn.com/post/1000954793/major-banks-jpmorgan-reduction-in-export-tax-rebates-for-china" target="_blank">富途 · 政策与研报汇总</a></p>
+  </div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">字节跳动未上市路径再受关注：营收 1860 亿美元、净利 500 亿美元量级</span>
+      <span class="badge">⭐⭐⭐</span>
+      <span class="impact impact-med">冲击：Med</span>
+      <span class="risk-yellow">🟡 值得观察</span>
+    </div>
+    <p class="item-summary">围绕字节跳动长期不上市的讨论升温，公开讨论提及公司年营收约 <span class="num-key">1860 亿美元</span>、净利润约 <span class="num-key">500 亿美元</span> 量级。体量已达巨头级别却无公开资本市场定价，使其融资、员工股权激励与监管透明度问题持续成为关注焦点。</p>
+    <div class="bilingual">
+      <p class="en-title">ByteDance's Unlisted Path Draws Scrutiny at $186 Billion Revenue Scale</p>
+      <p class="en-summary">Discussion is intensifying over ByteDance's prolonged decision to stay private, with cited figures of roughly $186 billion in annual revenue and $50 billion in net profit. Its scale without public-market pricing raises questions about financing, employee equity liquidity and regulatory transparency.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>unlisted</b> 未上市的</span>
+          <span class="vocab-item"><b>equity liquidity</b> 股权流动性</span>
+          <span class="vocab-item"><b>public-market pricing</b> 公开市场定价</span>
+          <span class="vocab-item"><b>transparency</b> 透明度</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>不上市意味着不用向公众披露财报、不受二级市场季度考核，但代价是员工手里的股票难以变现，外部融资也只能靠私募。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期看，公司更可能通过回购或内部交易解决员工流动性；中长期看，若地缘环境与监管框架变化，上市地点与架构选择将成为核心议题。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果越来越多超级公司选择长期不上市，"公众公司"这一概念本身会被削弱——资本市场将失去对最重要企业的定价权，这可能是金融体系需要面对的新常态。</p>
+      </div>
+    </details>
+    <p class="item-source">来源：<a href="https://www.zhihu.com/question/2019014253441496377" target="_blank">知乎 · 字节跳动上市讨论</a></p>
+  </div>
+
+  <div class="trend-comment">📊 板块趋势：中国政策今日的核心逻辑是"从规模刺激转向质量约束"。汇率求稳、退税退坡、平台监管细化，三条线索共同指向同一方向——不再用补贴换增速，而用规则换结构。</div>
+
+  <!-- ================= 地缘政治 ================= -->
+  <div class="section-title">🌍 地缘政治与国际关系</div>
+
+  <div class="item">
+    <div class="item-header">
+      <span class="item-title">美对华芯片管制从"禁售"升级为"可控失效"，技术民族主义再进一步</span>
+      <span class="badge">⭐⭐⭐⭐</span>
+      <span class="impact impact-high">冲击：High</span>
+      <span class="risk-red">🔴 重大风险</span>
+    </div>
+    <p class="item-summary">美国商务部正起草要求出口芯片具备远程失效与位置验证能力的规则，叠加众议院公开中国公司 H200 采购申请清单，形成"立法施压 + 执行透明"的组合拳。此举将出口管制从交易环节延伸到使用环节，全球算力供应链的信任成本显著上升，第三方国家被迫在"可信算力"与"自主算力"之间选边。</p>
+    <div class="bilingual">
+      <p class="en-title">US Chip Controls Escalate from Sales Bans to Controllable Disablement</p>
+      <p class="en-summary">The Commerce Department is drafting rules requiring exported chips to support remote-disable and location-verification capabilities, while the House published Chinese firms' H200 license applications. Together they extend export controls from transaction to usage, raising trust costs across global compute supply chains.</p>
+      <div class="vocab-card">
+        <div class="vocab-title">📖 Key Vocabulary</div>
+        <div class="vocab-list">
+          <span class="vocab-item"><b>techno-nationalism</b> 技术民族主义</span>
+          <span class="vocab-item"><b>controllable disablement</b> 可控失效</span>
+          <span class="vocab-item"><b>trust cost</b> 信任成本</span>
+          <span class="vocab-item"><b>third-country alignment</b> 第三方国家选边</span>
+        </div>
+      </div>
+    </div>
+    <details class="deepdive">
+      <summary>📖 深度解读</summary>
+      <div class="deepdive-content">
+        <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去的管制是"关门"，现在是"装监控门禁"。一旦芯片带远程开关，买方买到的就不再是完整资产，而是"有条件的许可使用权"。</p>
+        <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1年内）规则落地仍有法律与产业阻力；中长期（2-5年）全球将形成两条算力供应链，第三方国家面临成本与政治的双重选择。</p>
+        <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>
+<footer><p>每日全球重要动态简报 · 由 DeepSeek AI 自动生成 · v2 深度解读版</p></footer>
+</body>
+</html>
