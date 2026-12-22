@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-12-22</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", Arial, sans-serif; background: #f4f5f7; color: #1f2328; margin: 0; padding: 0; line-height: 1.7; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 60px; }
+  .header { background: #14213d; color: #ffffff; padding: 24px 22px; border-radius: 10px; margin-bottom: 18px; }
+  .header h1 { margin: 0 0 6px; font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+  .header p { margin: 0; font-size: 13px; color: #c9d2e3; }
+  .overview { background: #ffffff; border-left: 6px solid #14213d; border-radius: 8px; padding: 18px 20px; margin-bottom: 22px; }
+  .overview h3 { margin: 0 0 10px; font-size: 17px; font-weight: 700; color: #14213d; }
+  .overview p { margin: 0 0 12px; font-size: 14px; color: #333b45; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #e8edf6; color: #14213d; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin: 0 6px 6px 0; }
+  .section { background: #ffffff; border-radius: 10px; padding: 18px 20px 8px; margin-bottom: 22px; }
+  .section-title { font-size: 18px; font-weight: 700; color: #14213d; border-bottom: 2px solid #e2e6ee; padding-bottom: 10px; margin-bottom: 16px; }
+  .item { border-bottom: 1px dashed #dfe4ec; padding-bottom: 16px; margin-bottom: 16px; }
+  .item:last-of-type { border-bottom: none; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 16px; font-weight: 700; color: #1f2328; display: inline; }
+  .stars { color: #d99a00; font-size: 13px; margin-left: 6px; }
+  .impact { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #b3261e; }
+  .impact-med { background: #fff3d6; color: #8a6100; }
+  .impact-low { background: #e6f2e9; color: #1f6b3a; }
+  .risk-red { display: inline-block; font-size: 11px; font-weight: 700; background: #fde2e1; color: #b3261e; padding: 2px 8px; border-radius: 10px; margin-left: 6px; vertical-align: middle; }
+  .risk-yellow { display: inline-block; font-size: 11px; font-weight: 700; background: #fff3d6; color: #8a6100; padding: 2px 8px; border-radius: 10px; margin-left: 6px; vertical-align: middle; }
+  .item-summary { font-size: 14px; color: #333b45; margin: 8px 0 12px; }
+  .num-up { color: #1f6b3a; font-weight: 700; }
+  .num-down { color: #b3261e; font-weight: 700; }
+  .num-key { color: #1d4e89; font-weight: 700; }
+  .bilingual { background: #f7f9fc; border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; }
+  .en-title { font-size: 14px; font-weight: 700; color: #14213d; margin: 0 0 6px; }
+  .en-summary { font-size: 13px; color: #46505c; margin: 0 0 10px; }
+  .vocab-card { background: #ffffff; border-radius: 6px; padding: 10px 12px; }
+  .vocab-title { font-size: 12px; font-weight: 700; color: #14213d; margin-bottom: 6px; }
+  .vocab-list { }
+  .vocab-item { display: inline-block; font-size: 12px; color: #46505c; background: #eef2f8; border-radius: 10px; padding: 3px 9px; margin: 0 6px 6px 0; }
+  .vocab-item b { color: #14213d; }
+  .compare-box { background: #fbfbfc; border: 1px solid #e2e6ee; border-radius: 8px; padding: 12px; margin: 12px 0 16px; }
+  .compare-side { display: inline-block; width: 48%; vertical-align: top; font-size: 13px; padding: 10px 12px; border-radius: 6px; box-sizing: border-box; }
+  .compare-bull { background: #e9f6ee; color: #1f6b3a; margin-right: 2%; }
+  .compare-bear { background: #fdeceb; color: #b3261e; }
+  .compare-label { font-weight: 700; font-size: 12px; margin-bottom: 6px; }
+  .deepdive { background: #f7f9fc; border-radius: 8px; padding: 10px 14px; margin-bottom: 10px; }
+  .deepdive summary { font-size: 13px; font-weight: 700; color: #14213d; cursor: pointer; }
+  .deepdive-content { margin-top: 10px; }
+  .dl { font-size: 13px; color: #333b45; margin: 0 0 8px; }
+  .dl-label { font-weight: 700; color: #14213d; }
+  .item-source { font-size: 12px; color: #7a8494; margin: 6px 0 0; }
+  .item-source a { color: #1d4e89; text-decoration: none; }
+  .trend-comment { background: #eef2f8; border-left: 4px solid #1d4e89; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #333b45; margin: 4px 0 14px; }
+  .timeline { background: #ffffff; border-radius: 10px; padding: 18px 20px; margin-bottom: 22px; border-top: 4px solid #d99a00; }
+  .timeline h4 { margin: 0 0 12px; font-size: 16px; font-weight: 700; color: #14213d; }
+  .timeline-item { font-size: 13px; color: #333b45; padding: 8px 0; border-bottom: 1px dashed #dfe4ec; }
+  .timeline-date { display: inline-block; font-weight: 700; color: #8a6100; background: #fff3d6; border-radius: 10px; padding: 2px 10px; margin-right: 10px; font-size: 12px; }
+  .footer { text-align: center; font-size: 12px; color: #7a8494; padding: 16px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <h1>🌐 全球动态每日简报</h1>
+    <p>2026年12月22日 · 覆盖生命科学、经济金融、人工智能、硬科技、材料科学、中国政策与地缘政治</p>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日信息面呈现“技术加速、监管收紧、地缘分化”三重叠加：基因疗法进入规模化商业应用拐点，CRISPR 与 AAV 疗法获国际顶奖背书；AI 侧 DeepSeek V4 系列开源生态持续外溢，算力与模型竞争向应用层下沉；金融端央行政策与债券发行节奏成为关注焦点；地缘方面中美关系在“竞争常态化”框架下继续博弈。整体风向：科研端乐观，金融端谨慎，政策与地缘风险持续积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🧬 基因疗法商业化</span>
+      <span class="overview-tag">🤖 DeepSeek V4</span>
+      <span class="overview-tag">⚛️ 量子计算争议</span>
+      <span class="overview-tag">🏦 央行政策窗口</span>
+      <span class="overview-tag">🇨🇳 中美竞合</span>
+    </div>
+  </div>
+
+  <!-- 1. 生命科学 -->
+  <div class="section">
+    <div class="section-title">🧬 生命科学 / 医学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">基因疗法从“概念验证”迈向规模化商业应用，全球市场加速扩容</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">行业研究显示，基因治疗正处在从概念验证向规模化商业应用转型的关键阶段。随着基因编辑技术与递送系统持续迭代，全球市场规模预计到 <span class="num-key">2026年</span> 将实现显著跃升，治疗范式由“症状控制”转向“病因干预”，产业链上游的递送载体与CDMO环节成为价值集中点。</p>
+      <div class="bilingual">
+        <p class="en-title">Gene Therapy Shifts from Proof-of-Concept to Scaled Commercial Deployment</p>
+        <p class="en-summary">The gene therapy sector is entering a pivotal transition from proof-of-concept validation to large-scale commercial application. Continued iteration in gene editing tools and delivery systems is expected to drive substantial market expansion through 2026, reframing treatment from symptom control toward etiology-level intervention.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>gene therapy</b> 基因治疗</span>
+            <span class="vocab-item"><b>delivery system</b> 递送系统</span>
+            <span class="vocab-item"><b>proof-of-concept</b> 概念验证</span>
+            <span class="vocab-item"><b>commercialization</b> 商业化</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去基因治疗像“一次性修好一台坏掉的机器”，但成本高、可复制性差。现在的突破在于把“修机器”变成“流水线作业”——递送载体标准化、编辑工具模块化，让同一套技术能反复用于不同疾病。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3年）：罕见病单基因疗法获批数量增加，血友病、遗传性视网膜病变率先放量。中长期（3-10年）：递送系统成本下降后，适应症向心血管、神经退行性疾病扩展，CDMO 产能成为稀缺资源。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若完全实现，医学将从“终身服药”转向“一次治愈”，医保支付结构被重构；但也会带来“基因鸿沟”——高价疗法可能只覆盖高收入人群，伦理与公平问题将成为监管核心议题。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://max.book118.com/html/2026/1002/5141113143013330.shtm" target="_blank">2026基因治疗技术突破与临床试验进展深度研究报告</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">2026科学突破奖揭晓：AAV 基因疗法、CRISPR 编辑疗法与渐冻症致病机制研究获奖</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">2026年科学突破奖生命科学奖授予 <span class="num-key">7位</span> 学者，表彰其在 AAV 基因疗法开发、CRISPR 基因编辑疗法临床转化，以及渐冻症（ALS）与额颞叶痴呆致病原因发现上的贡献。奖项指向清晰：递送载体与基因编辑两大技术路线已获国际顶级认可，神经退行性疾病靶点发现进入收获期。</p>
+      <div class="bilingual">
+        <p class="en-title">2026 Breakthrough Prize Honors AAV Gene Therapy, CRISPR Editing and ALS Discovery</p>
+        <p class="en-summary">Seven researchers received the 2026 Breakthrough Prize in Life Sciences for developing AAV-based gene therapies, advancing CRISPR gene editing into clinical use, and identifying the genetic causes of ALS and frontotemporal dementia. The awards signal top-tier validation for both delivery-vector and editing-platform routes.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>AAV vector</b> 腺相关病毒载体</span>
+            <span class="vocab-item"><b>CRISPR editing</b> CRISPR基因编辑</span>
+            <span class="vocab-item"><b>neurodegenerative</b> 神经退行性的</span>
+            <span class="vocab-item"><b>pathogenic cause</b> 致病原因</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>AAV 像“快递车”，把正常基因送进细胞；CRISPR 像“文字编辑器的查找替换”，直接改掉错误碱基。两者结合，意味着“送得进去”和“改得准确”两个卡点同时被攻克。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：ALS 等神经退行性疾病将迎来基因靶点药物早期临床；中长期：AAV 载体的免疫原性问题若解决，可支持重复给药，适应症范围大幅扩张。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果神经退行性疾病能被基因层面干预，老龄化社会的照护成本结构将被重写；但“编辑人类基因”的边界讨论会同步升级，社会需要新的伦理共识。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://news.qq.com/rain/a/20260419A066S000" target="_blank">2026科学突破奖公布（腾讯新闻）</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">SABCS 2026：AI、基因组学与生物技术交汇，肿瘤诊疗转向“预测—预防—精准”</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">圣安东尼奥乳腺癌研讨会（SABCS 2026）主题演讲指出，肿瘤诊疗正从“反应式治疗”走向“预测、预防与精准”路径。AI 辅助影像与基因组学数据融合成为核心方向，精准医疗与转化医学的临床落地节奏明显加快。</p>
+      <div class="bilingual">
+        <p class="en-title">SABCS 2026: AI and Genomics Push Oncology Toward Predictive and Preventive Care</p>
+        <p class="en-summary">The SABCS 2026 keynote framed oncology's shift from reactive treatment to predictive, preventive and precision pathways. Convergence of AI-assisted imaging with genomic data is emerging as the central technical direction, accelerating translational medicine into clinical practice.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>precision oncology</b> 精准肿瘤学</span>
+            <span class="vocab-item"><b>translational medicine</b> 转化医学</span>
+            <span class="vocab-item"><b>predictive model</b> 预测模型</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去是“等肿瘤长出来再治”，现在是用 AI 读影像、读基因，提前判断谁有风险、哪种药有效，相当于把“事后灭火”变成“事前排查隐患”。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：AI 辅助筛查在乳腺癌早筛场景商业化；中长期：多组学数据 + 大模型形成“数字孪生患者”，用于用药方案预演。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果预测模型足够可靠，体检将从“年度一次”变成“持续监测”，医疗支出重心从治疗前移到预防；但数据隐私与算法偏见将成为新的社会争议点。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://wenku.baidu.com/view/6bd910210429bd64783e0912a216147917117edf.html" target="_blank">临床医学进展全景解读：2026年肿瘤、AI医疗与基因治疗前沿突破</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：生命科学今日三条主线高度一致——技术路线获权威背书、商业化拐点临近、AI 与基因组学融合加速。资本将从“讲故事”转向“看交付”，递送载体与 CDMO 产能或成下一轮竞争焦点。</div>
+  </div>
+
+  <!-- 2. 经济金融 -->
+  <div class="section">
+    <div class="section-title">💰 经济 / 金融</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国人民银行就《人民币存贷款利率管理规定》公开征求意见</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">中国人民银行发布《人民币存贷款利率管理规定（征求意见稿）》，拟对存贷款利率定价机制作出系统性规范。此举指向利率市场化改革的深化，涉及银行净息差管理与实体融资成本传导，市场关注其对 <span class="num-key">LPR</span> 报价机制与存款利率自律上限的后续影响。</p>
+      <div class="bilingual">
+        <p class="en-title">PBOC Seeks Public Comment on RMB Deposit and Lending Rate Rules</p>
+        <p class="en-summary">The People's Bank of China issued a draft regulation governing RMB deposit and lending rate pricing for public consultation. The move signals deeper interest-rate liberalization and will be closely watched for its impact on bank net interest margins and the transmission of financing costs to the real economy.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>interest-rate liberalization</b> 利率市场化</span>
+            <span class="vocab-item"><b>net interest margin</b> 净息差</span>
+            <span class="vocab-item"><b>public consultation</b> 公开征求意见</span>
+            <span class="vocab-item"><b>LPR</b> 贷款市场报价利率</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>存贷款利率规定相当于“银行定价的交通规则”。过去规则分散、窗口指导多；现在要把它写成统一规章，意味着定价更透明、更市场化，也意味着银行“躺着吃息差”的空间进一步收窄。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：存款利率自律上限与 LPR 报价的联动更清晰，居民存款搬家现象或延续；中长期：银行分化加剧，中小银行负债成本管理压力上升，财富管理业务成为转型出口。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若利率完全市场化，储蓄将更像“投资选择”而非“默认选项”，居民资产配置从存款向理财、债券、权益迁移，金融体系的风险定价能力被真正考验。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行官网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">台湾央行受财政部委托，将于12月7日标售10年期增额公债</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">台湾中央银行公告，受财政部委托订于 <span class="num-key">115年12月7日</span> 标售 <span class="num-key">10年期</span> 115年度甲类第9期增额公债。该标售反映区域内公债供给节奏与机构配置需求，对利率曲线短端影响有限，但可作为观察保险与银行资金久期偏好的窗口。</p>
+      <div class="bilingual">
+        <p class="en-title">Taiwan's Central Bank to Auction 10-Year Reopened Government Bonds</p>
+        <p class="en-summary">Taiwan's central bank, entrusted by the Ministry of Finance, will auction a reopened 10-year government bond issue. The sale offers a read on institutional duration appetite among insurers and banks, though its near-term impact on the short end of the yield curve is limited.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>bond auction</b> 债券标售</span>
+            <span class="vocab-item"><b>reopened issue</b> 增额发行</span>
+            <span class="vocab-item"><b>yield curve</b> 收益率曲线</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>“增额公债”是在已发行债券基础上追加额度，像“同一款产品补货”。标售结果能反映机构愿不愿意用当前利率锁定长期收益。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：标售倍数与得标利率是市场情绪温度计；中长期：若长端需求疲弱，将倒逼发债节奏与期限结构调整。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若长债需求持续走弱，区域融资成本抬升，将影响基础设施与产业投资节奏，财政与货币的配合难度上升。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.cbc.gov.tw/" target="_blank">台湾中央银行</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">全球市场数据平台竞争加剧，实时行情与投资分析工具需求上行</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">StockAnalysis 等平台已覆盖超过 <span class="num-key">150,000</span> 只全球股票与基金，提供价格、财务数据与图表分析；Yahoo Finance、Google Finance 持续强化实时报价与组合管理功能。个人投资者对低成本、高时效数据工具的需求持续上升，金融信息服务的“工具化”趋势明确。</p>
+      <div class="bilingual">
+        <p class="en-title">Retail Investor Demand Drives Competition in Real-Time Market Data Tools</p>
+        <p class="en-summary">Platforms such as StockAnalysis now cover more than 150,000 global stocks and funds with pricing, financials and charting. Yahoo Finance and Google Finance continue to deepen real-time quotes and portfolio management features, reflecting rising retail demand for low-cost, high-frequency financial information.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>real-time quote</b> 实时报价</span>
+            <span class="vocab-item"><b>portfolio management</b> 组合管理</span>
+            <span class="vocab-item"><b>retail investor</b> 个人投资者</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去行情数据是“专业机构特权”，现在免费平台就能看到全球十几万只标的，信息差被压缩，竞争从“有没有数据”变成“数据怎么解读”。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：AI 摘要与财报解读功能成为平台差异化卖点；中长期：数据平台向“投顾入口”演进，与券商、基金销售形成新的渠道竞争。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若人人都能获得机构级数据，超额收益将更多来自判断力而非信息优势，市场有效性提升，但也可能加剧散户的过度交易行为。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://stockanalysis.com/" target="_blank">StockAnalysis</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：金融端今日信号偏“制度性”而非“行情性”——利率定价规则征求意见是长期变量，公债标售是短期温度计。整体看，监管在推动定价透明化，市场在等待政策落地的传导效果。</div>
+  </div>
+
+  <!-- 3. 人工智能 -->
+  <div class="section">
+    <div class="section-title">🤖 人工智能</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek V4 系列 API 平台上线，开源模型生态持续外溢</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">DeepSeek 推出面向开发者的 API 平台，支持 <span class="num-key">deepseek-v4-pro</span> 等 V4 系列模型调用，并持续开源模型与工具链（GitHub 已公开 <span class="num-key">47</span> 个仓库）。其定位为“世界领先的通用人工智能”，开源策略正在把推理能力下沉到中小开发者，压缩闭源模型的定价空间。</p>
+      <div class="bilingual">
+        <p class="en-title">DeepSeek Launches V4 API Platform, Extending Open-Source Model Ecosystem</p>
+        <p class="en-summary">DeepSeek has launched a developer-facing API platform supporting the deepseek-v4-pro model alongside its V4 series. With 47 repositories published on GitHub, the company continues to push open-source distribution, lowering inference costs for smaller developers and pressuring closed-model pricing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>open-source</b> 开源的</span>
+            <span class="vocab-item"><b>inference cost</b> 推理成本</span>
+            <span class="vocab-item"><b>API platform</b> API平台</span>
+            <span class="vocab-item"><b>general artificial intelligence</b> 通用人工智能</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>API 平台相当于“AI 能力的自来水管道”——开发者不用自己造模型，拧开水龙头就能调用。开源则相当于把“水厂图纸”公开，让更多人能自建小水厂。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：中小 SaaS 与行业应用大量接入，推理调用量快速增长；中长期：开源模型逼近闭源性能，行业利润从“模型层”向“数据层与应用层”迁移。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若开源模型成为默认基础设施，AI 能力将像电力一样廉价普及，竞争焦点转向谁掌握独家数据与场景；模型厂商的护城河需要重新定义。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.deepseek.com/en/platform/" target="_blank">DeepSeek API Platform</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">OpenAI 学术影响力量化：OpenAlex 收录其 <span class="num-key">1,040</span> 项研究成果</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">开放学术数据库 OpenAlex 显示，OpenAI 机构条目下已收录 <span class="num-key">1,040</span> 项研究成果。这一数字反映头部 AI 实验室正从“产品公司”向“研究机构”双重身份演进，学术产出成为其人才吸引与技术叙事的重要资产。</p>
+      <div class="bilingual">
+        <p class="en-title">OpenAlex Indexes 1,040 Research Works Attributed to OpenAI</p>
+        <p class="en-summary">The open scholarly catalog OpenAlex lists 1,040 research works under OpenAI's institutional entry. The figure underscores how leading AI labs are evolving into hybrid product-and-research organizations, with academic output serving as a talent magnet and technical narrative asset.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>scholarly catalog</b> 学术目录</span>
+            <span class="vocab-item"><b>institutional entry</b> 机构条目</span>
+            <span class="vocab-item"><b>research output</b> 科研产出</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>OpenAlex 是“学术界的公开电话簿”，把论文、作者、机构关联起来。AI 公司被收录上千项成果，说明其研发已深度嵌入学术体系。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：企业实验室与高校联合发表增加；中长期：学术评价体系将纳入产业界成果，人才流动更双向。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若产业实验室成为基础研究主力，论文发表的开放性与商业机密的边界需要新规则，“公开到什么程度”将成为行业标准之争。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://openalex.org/institutions/i4210161460" target="_blank">OpenAlex · OpenAI</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">机器之心数据服务上线，AI 行业信息获取走向“结构化”</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">机器之心推出数据服务，主打“直接获取数据、高效稳定”，面向需要批量 AI 行业资讯的机构用户。这反映 AI 媒体正在从“内容分发”向“数据基础设施”延伸，行业情报的采集与清洗成为新的付费场景。</p>
+      <div class="bilingual">
+        <p class="en-title">Jiqizhixin Launches Structured Data Service for AI Industry Intelligence</p>
+        <p class="en-summary">AI media outlet Jiqizhixin has launched a data service offering direct, stable access to industry information for institutional users. The move reflects a shift from content distribution toward data infrastructure, with collection and cleaning of industry intelligence emerging as a paid scenario.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>data infrastructure</b> 数据基础设施</span>
+            <span class="vocab-item"><b>industry intelligence</b> 行业情报</span>
+            <span class="vocab-item"><b>content distribution</b> 内容分发</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去读新闻是“人找信息”，数据服务是“信息找人”——把散落的报道变成可检索、可统计的结构化数据，供投研与战略部门直接使用。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：投研机构与咨询公司成为主要买单方；中长期：行业情报与模型训练数据形成闭环，媒体角色向“数据供应商”转型。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若行业情报全面结构化，企业决策将更依赖实时数据流，但也带来信息同质化风险——大家都看同一份数据，判断趋同。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.jiqizhixin.com/articles/2026-12-18-4" target="_blank">机器之心·数据服务</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：AI 竞争正从“模型参数”转向“分发与数据”。DeepSeek 以开源+API 抢占开发者，OpenAI 以学术影响力巩固人才与叙事，媒体平台则切入数据基础设施。三方共同指向一个判断：模型能力趋于同质化，场景与数据才是差异化来源。</div>
+  </div>
+
+  <!-- 4. 硬科技 -->
+  <div class="section">
+    <div class="section-title">💻 科技 / 硬科技</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子计算“泡沫论”升温：AI 系统宣称证明阿伦森问题，行业分歧加剧</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">有观点称 Physical Superintelligence（PSI）通过 AI 系统证明了困扰量子计算领域近 <span class="num-key">20年</span> 的阿伦森问题，引发“量子计算泡沫是否破灭”的讨论。与此同时，多家机构指出量子计算消息更像是加密市场下跌的“导火索”而非根本原因，行业对技术路线与商业化节奏的分歧明显扩大。</p>
+      <div class="bilingual">
+        <p class="en-title">Quantum Computing Bubble Debate Intensifies After AI-Assisted Proof Claim</p>
+        <p class="en-summary">Claims that an AI system at Physical Superintelligence proved the Aaronson problem — an open question in quantum computing for nearly two decades — have reignited debate over whether the sector is overhyped. Analysts argue quantum-related headlines are a trigger rather than a root cause of recent crypto market declines.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>quantum advantage</b> 量子优势</span>
+            <span class="vocab-item"><b>overhyped</b> 被过度炒作的</span>
+            <span class="vocab-item"><b>open problem</b> 未解问题</span>
+            <span class="vocab-item"><b>root cause</b> 根本原因</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>阿伦森问题是量子计算理论中的一块“硬骨头”，长期未解。若真被 AI 辅助证明，一方面说明 AI 在数学推理上进步很快，另一方面也让人质疑：量子计算的某些理论优势是否被高估。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：量子概念股与加密市场情绪波动加大，融资环境趋紧；中长期：真正有工程进展的纠错与硬件路线将获得集中资源，泡沫出清后行业更健康。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若量子计算商业化时间表被证伪，全球对“下一代算力”的押注将转向 AI 芯片与光子计算；科研经费的分配逻辑也会被重新审视。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://x.com/Gorden_Sun/status/2119029485207162997" target="_blank">Gorden Sun on X</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">摩根士丹利量子计算供应链图谱引发热议：最先变现的不是整机厂商</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">摩根士丹利发布的全球量子计算供应链图谱在社交平台广泛传播，核心结论是：最先赚到真金白银的并非造量子计算机的整机公司，而是上游关键材料、低温设备与测控环节。这一判断与“泡沫论”形成鲜明对照，指向产业链价值分配的现实逻辑。</p>
+      <div class="bilingual">
+        <p class="en-title">Morgan Stanley Quantum Supply-Chain Map: Upstream Enablers Monetize First</p>
+        <p class="en-summary">A Morgan Stanley map of the global quantum computing supply chain has circulated widely, concluding that upstream suppliers of cryogenic equipment, control electronics and specialty materials will monetize before full-system vendors. The view contrasts sharply with bubble concerns, highlighting where value accrues in practice.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>supply chain</b> 供应链</span>
+            <span class="vocab-item"><b>cryogenic equipment</b> 低温设备</span>
+            <span class="vocab-item"><b>value accrual</b> 价值归属</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>就像淘金热里最赚钱的是卖铲子的——量子计算机还没普及，但造它需要的低温制冷机、精密测控仪器已经在卖货了。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：低温与测控设备订单可见度提升；中长期：若量子纠错取得突破，整机厂商才会迎来真正的收入拐点。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若上游设备商成为最大赢家，产业政策应更关注“卡脖子”环节而非整机补贴，投资逻辑从“押注冠军”转向“押注基础设施”。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://x.com/TigerTide1024/status/2128679938920497631" target="_blank">TigerTide · AI on X</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子计算成为加密行业“最重要变量之一”，交易所呼吁理性应对</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">OKX 中文指出，量子计算正成为加密行业面临的最重要变量之一，但强调行业在过去十几年中历经多次危机仍持续前进。HTX Research 则认为，量子相关消息更像是本轮下跌的导火索，而非根本原因。加密社区对“量子破解私钥”的担忧与实际技术进展之间存在明显时间差。</p>
+      <div class="bilingual">
+        <p class="en-title">Exchanges Frame Quantum Computing as Key Variable for Crypto, Urge Calm</p>
+        <p class="en-summary">OKX described quantum computing as one of the most important variables facing the crypto industry while stressing the sector's resilience through past crises. HTX Research argued quantum headlines are a trigger rather than a fundamental driver of the recent selloff, pointing to a gap between fear and actual technical progress.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>private key</b> 私钥</span>
+            <span class="vocab-item"><b>selloff</b> 抛售</span>
+            <span class="vocab-item"><b>resilience</b> 韧性</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>加密资产的私钥依赖数学难题保护，理论上量子计算机能更快破解。但“理论上能”与“工程上做到”之间还隔着巨大的算力与纠错门槛。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：抗量子签名算法的迁移讨论升温；中长期：若量子进展超预期，链上资产将面临“先迁移者安全”的集体行动难题。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若抗量子密码成为标准配置，加密行业将经历一次“全网换锁”，这既是风险事件，也是技术升级的强制窗口。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://x.com/okxchinese/status/2129152406009311316" target="_blank">OKX中文 on X</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">华为、比亚迪等中国硬科技龙头持续强化全栈布局</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">华为定位全球领先的 ICT 基础设施与智能终端提供商，业务覆盖手机、PC、平板、穿戴、智慧屏与全屋智能；比亚迪横跨汽车、电子、新能源，构建电池、电机、电控全产业链核心技术。两家龙头均以“全栈自研+生态互联”为主线，反映中国硬科技企业在外部约束下强化供应链自主的路径选择。</p>
+      <div class="bilingual">
+        <p class="en-title">Huawei and BYD Deepen Full-Stack Capabilities Across ICT and New Energy</p>
+        <p class="en-summary">Huawei positions itself as a leading global ICT infrastructure and smart device provider spanning phones, PCs, wearables and whole-home intelligence. BYD integrates automotive, electronics and new energy businesses with in-house battery, motor and electronic control technologies, reflecting a push toward supply-chain autonomy.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>full-stack</b> 全栈的</span>
+            <span class="vocab-item"><b>supply-chain autonomy</b> 供应链自主</span>
+            <span class="vocab-item"><b>smart device</b> 智能终端</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>“全栈”就是自己把从芯片、系统到终端、生态都做了，像既种粮又开餐馆——外部断供时，至少自己还有饭吃。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：终端生态互联带来用户黏性；中长期：车规与工业级芯片的自研能力决定其在全球供应链中的议价权。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若中国硬科技形成完整闭环生态，全球科技产业可能演化为“两套并行标准”，开发者与消费者都要面对兼容成本。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.huawei.com/cn/" target="_blank">华为官网</a> / <a href="https://www.byd.com/cn" target="_blank">比亚迪官网</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技今日呈现“量子争议 + 中国全栈”双线。量子计算在理论突破与泡沫质疑间摇摆，价值正向产业链上游迁移；中国企业则以全栈自研对冲外部不确定性。短期看情绪，中长期看工程交付。</div>
+  </div>
+
+  <!-- 5. 材料科学 -->
+  <div class="section">
+    <div class="section-title">🔬 材料科学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">清华大学聚焦全固态锂离子电池与高性能热电材料，攻关新能源关键材料</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">清华大学材料学院新型功能材料团队主攻新型全固态锂离子电池的电极与电解质材料、高效废热发电的高性能热电材料，以及大容量电池相关材料。面向新能源、电动汽车与低空飞行器的规模化应用需求，聚焦能量存储与转化中的重大科学问题。</p>
+      <div class="bilingual">
+        <p class="en-title">Tsinghua Team Targets All-Solid-State Batteries and High-Performance Thermoelectrics</p>
+        <p class="en-summary">A Tsinghua University materials team is focusing on electrodes and electrolytes for all-solid-state lithium-ion batteries, high-performance thermoelectric materials for waste-heat recovery, and high-capacity battery materials. The work addresses major scientific challenges in energy storage and conversion for EVs and low-altitude aircraft.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>all-solid-state battery</b> 全固态电池</span>
+            <span class="vocab-item"><b>electrolyte</b> 电解质</span>
+            <span class="vocab-item"><b>thermoelectric material</b> 热电材料</span>
+            <span class="vocab-item"><b>energy conversion</b> 能量转化</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>全固态电池把液态电解质换成固体，相当于把“易漏的液体油箱”换成“固体燃料块”——更安全、能量密度更高，但界面接触与循环寿命是难点。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：半固态电池先上车，全固态在低空飞行器等对安全敏感场景先行验证；中长期：若界面工程突破，电动车续航与充电速度将再上一个台阶。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若全固态电池量产，储能成本下降将推动电网级储能普及，能源结构转型的“最后一公里”被打通。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.mse.tsinghua.edu.cn/info/1035/1017.htm" target="_blank">清华大学材料学院科研团队</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">低维材料与液态金属复合分散体系成研究难点，《自然·通讯》发表相关进展</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">同济大学材料科学与工程学院指出，如何将非化学改性的低维材料与液态金属（LM）结合形成稳定均匀的分散体，仍是巨大挑战。相关研究发表于《自然·通讯》，指向柔性电子、可拉伸导体与热管理材料的应用前景。</p>
+      <div class="bilingual">
+        <p class="en-title">Low-Dimensional Materials and Liquid Metal Dispersion Emerge as Key Challenge</p>
+        <p class="en-summary">Tongji University researchers highlight the difficulty of combining chemically unmodified low-dimensional materials with liquid metals into stable, uniform dispersions. Work published in Nature Communications points toward applications in flexible electronics, stretchable conductors and thermal management.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>low-dimensional material</b> 低维材料</span>
+            <span class="vocab-item"><b>liquid metal</b> 液态金属</span>
+            <span class="vocab-item"><b>dispersion</b> 分散体</span>
+            <span class="vocab-item"><b>stretchable conductor</b> 可拉伸导体</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把纳米级材料混进液态金属里，就像把面粉均匀撒进蜂蜜——容易结块、分层。谁能解决均匀分散，谁就掌握了柔性电子的关键材料。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：可穿戴设备的柔性导线与散热膜；中长期：软体机器人与可拉伸电池的导电网络。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若柔性导体成熟，电子产品将像“创可贴”一样贴附身体，人机交互从屏幕走向皮肤。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://smse.tongji.edu.cn/" target="_blank">同济大学材料科学与工程学院</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">氢能燃料电池与二次电池关键材料成为核能与新能源交叉研究重点</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">清华大学核能与新能源技术研究院新型能源及材料化工研究室，围绕氢能燃料电池与二次电池领域的关键材料与关键技术开展前沿创新。该方向体现“核能—新能源—材料化工”交叉融合，面向长时储能与交通动力两条主线。</p>
+      <div class="bilingual">
+        <p class="en-title">Hydrogen Fuel Cells and Secondary Batteries Anchor Cross-Disciplinary Materials Research</p>
+        <p class="en-summary">A research division at Tsinghua's Institute of Nuclear and New Energy Technology is pursuing frontier innovation in key materials and technologies for hydrogen fuel cells and secondary batteries. The work bridges nuclear energy, new energy and materials chemistry, targeting long-duration storage and transport powertrains.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>fuel cell</b> 燃料电池</span>
+            <span class="vocab-item"><b>secondary battery</b> 二次电池</span>
+            <span class="vocab-item"><b>long-duration storage</b> 长时储能</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>氢燃料电池像“加氢的发电机”，二次电池像“可充电的水桶”。两者互补：一个适合长距离重载，一个适合短途高频。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：燃料电池在重卡与船舶试点；中长期：绿氢成本下降后，工业脱碳场景打开。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若氢能链条成熟，能源将从“集中发电+电网输送”转向“就地制氢+分布式使用”，能源地缘格局被重塑。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.inet.tsinghua.edu.cn/info/1651/2813.htm" target="_blank">清华大学核能与新能源技术研究院</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学今日聚焦“储能与柔性”两条线——全固态电池解决安全与能量密度，液态金属复合解决可拉伸与散热。中国高校在基础材料环节持续投入，成果转化节奏将决定其在全球新能源供应链中的位置。</div>
+  </div>
+
+  <!-- 6. 中国政策 -->
+  <div class="section">
+    <div class="section-title">🇨🇳 中国政策与监管</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">央行利率管理规定征求意见，利率市场化改革再进一步</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">中国人民银行就《人民币存贷款利率管理规定》公开征求意见，拟统一规范存贷款利率定价行为。政策指向提升利率传导效率、约束非理性竞争，同时兼顾银行体系稳健性。市场关注其对存款利率自律机制与贷款定价下限的细化安排。</p>
+      <div class="bilingual">
+        <p class="en-title">PBOC Drafts Unified Rules for RMB Deposit and Lending Rate Pricing</p>
+        <p class="en-summary">The PBOC has opened public consultation on unified rules governing RMB deposit and lending rate pricing. The draft aims to improve rate transmission and curb irrational competition while safeguarding banking-sector stability, with markets watching details on deposit self-discipline mechanisms and lending rate floors.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>rate transmission</b> 利率传导</span>
+            <span class="vocab-item"><b>self-discipline mechanism</b> 自律机制</span>
+            <span class="vocab-item"><b>regulatory draft</b> 监管征求意见稿</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>这是给银行“定价行为”立规矩：不能为了抢存款乱抬价，也不能为了抢贷款乱压价，目的是让利率真正反映资金成本。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：中小银行负债端压力显现；中长期：利率走廊更清晰，货币政策传导更顺畅。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若定价完全市场化，银行将靠服务与风控能力竞争，而非靠牌照吃息差，金融供给侧改革进入深水区。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">“一带一路”倡议持续扩容，成为参与全球开放合作的重要平台</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">中国一带一路网显示，自 <span class="num-key">2013年</span> 提出共建“一带一路”倡议以来，响应国家持续增加，已成为中国参与全球开放合作、推动双边与多边联动的重要平台。项目推进强调政策沟通、战略对接与市场运作相结合。</p>
+      <div class="bilingual">
+        <p class="en-title">Belt and Road Initiative Expands as Platform for Global Open Cooperation</p>
+        <p class="en-summary">Since its launch in 2013, the Belt and Road Initiative has drawn growing participation and now serves as a key platform for China's global open cooperation. Project delivery emphasizes policy communication, strategic alignment and market-based operation across bilateral and multilateral frameworks.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>Belt and Road Initiative</b> 一带一路倡议</span>
+            <span class="vocab-item"><b>policy communication</b> 政策沟通</span>
+            <span class="vocab-item"><b>multilateral framework</b> 多边框架</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>“一带一路”本质是基础设施与贸易网络的跨国连接，像把分散的港口、铁路、园区用一条线串起来，降低跨境交易成本。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：绿色能源与数字基础设施项目占比提升；中长期：从“建设期”转向“运营期”，本地化运营与债务可持续性成为关键。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若运营期管理成熟，沿线国家将形成新的贸易走廊，全球供应链从“单中心”走向“多节点网络”。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.yidaiyilu.gov.cn/" target="_blank">中国一带一路网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国硬科技企业以生态互联强化自主可控，政策与产业形成合力</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">华为以“构建万物互联的智能世界”为战略，覆盖 ICT 基础设施与全场景智能终端；比亚迪以新能源汽车全产业链核心技术为支撑。产业层面“自主可控+生态互联”的路径，与政策端推动科技自立自强的方向形成呼应，供应链安全成为企业战略核心变量。</p>
+      <div class="bilingual">
+        <p class="en-title">Chinese Tech Firms Align Ecosystem Strategy with Self-Reliance Policy Goals</p>
+        <p class="en-summary">Huawei's strategy of building a fully connected intelligent world spans ICT infrastructure and smart devices, while BYD anchors on full-chain new energy vehicle technologies. This "self-reliance plus ecosystem" approach aligns with policy priorities on technological independence, making supply-chain security a core strategic variable.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>self-reliance</b> 自主可控</span>
+            <span class="vocab-item"><b>ecosystem strategy</b> 生态战略</span>
+            <span class="vocab-item"><b>supply-chain security</b> 供应链安全</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>企业不再只卖单品，而是卖“一套能互相连的体系”——手机连车、车连家居、家居连云端，形成用户迁移成本。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：生态产品带动复购；中长期：标准话语权决定其在全球市场能否被接受。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若生态壁垒形成，科技竞争从“产品比拼”升级为“体系比拼”，全球市场可能出现兼容性割裂。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.huawei.com/cn/" target="_blank">华为官网</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国政策今日呈现“金融制度深化 + 产业自主强化”双轮。利率市场化规则细化是长期制度红利，硬科技生态建设是对外部约束的回应。政策与产业正在形成“制度供给—技术突破”的闭环。</div>
+  </div>
+
+  <!-- 7. 地缘政治 -->
+  <div class="section">
+    <div class="section-title">🌍 地缘政治与国际关系</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中美关系在“竞争常态化”框架下继续博弈，高层互动与分歧并存</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">中美关系被普遍视为当代世界最重要、最复杂的双边关系之一。近期双方在青少年交流等方向释放友好信号，同时美国国会层面仍在讨论对华政策工具。整体呈现“竞争常态化、合作选择性、分歧长期化”的特征，科技与供应链仍是博弈焦点。</p>
+      <div class="bilingual">
+        <p class="en-title">US-China Relations: Normalized Competition with Selective Cooperation</p>
+        <p class="en-summary">The US-China relationship remains one of the most consequential and complex bilateral ties. Recent signals include friendly gestures on youth exchanges, while US congressional debate continues over policy tools toward China. The dynamic is characterized by normalized competition, selective cooperation and persistent divergence, with technology and supply chains as the core arena.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>bilateral ties</b> 双边关系</span>
+            <span class="vocab-item"><b>normalized competition</b> 竞争常态化</span>
+            <span class="vocab-item"><b>policy tool</b> 政策工具</span>
+            <span class="vocab-item"><b>divergence</b> 分歧</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中美关系像“同一条船上两个方向划桨的水手”——既不能翻船，又都想让对方跟着自己的方向走，所以合作与摩擦会同时存在。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：科技出口管制与投资审查仍是高频摩擦点；中长期：气候、公共卫生等全球议题可能成为稳定器。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>
+<footer><p>每日全球重要动态简报 · 由 DeepSeek AI 自动生成 · v2 深度解读版</p></footer>
+</body>
+</html>
