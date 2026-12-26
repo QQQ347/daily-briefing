@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-12-26</title>
+<style>
+  body { margin: 0; padding: 0; background: #f4f6f8; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: #1f2933; line-height: 1.7; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 60px; }
+  .header { background: #14213d; color: #ffffff; padding: 26px 22px; border-radius: 10px; margin-bottom: 20px; }
+  .header h1 { margin: 0 0 6px; font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+  .header .sub { font-size: 13px; color: #b8c4d9; font-weight: 400; }
+  .overview { background: #ffffff; border-left: 6px solid #2f6fed; border-radius: 8px; padding: 18px 20px; margin-bottom: 24px; }
+  .overview h3 { margin: 0 0 10px; font-size: 17px; font-weight: 700; color: #14213d; }
+  .overview p { margin: 0 0 14px; font-size: 14.5px; color: #374151; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #e8f0fe; color: #1d4ed8; font-size: 12.5px; padding: 4px 10px; border-radius: 14px; margin: 0 6px 6px 0; font-weight: 600; }
+  .section { background: #ffffff; border-radius: 10px; padding: 20px 20px 8px; margin-bottom: 22px; }
+  .section-title { font-size: 18px; font-weight: 700; color: #14213d; margin: 0 0 16px; padding-bottom: 10px; border-bottom: 2px solid #eef1f5; }
+  .item { border: 1px solid #e6eaf0; border-radius: 8px; padding: 16px 16px 12px; margin-bottom: 16px; background: #fcfdfe; }
+  .item-header { margin-bottom: 10px; }
+  .item-title { font-size: 15.5px; font-weight: 700; color: #0f172a; display: inline; }
+  .star { font-size: 12.5px; color: #f59e0b; margin-left: 6px; white-space: nowrap; }
+  .impact { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 6px; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #b91c1c; }
+  .impact-med { background: #fef3c7; color: #b45309; }
+  .impact-low { background: #e0f2e9; color: #047857; }
+  .risk-red { display: inline-block; font-size: 11.5px; font-weight: 700; background: #fee2e2; color: #991b1b; padding: 2px 8px; border-radius: 4px; margin-left: 6px; }
+  .risk-yellow { display: inline-block; font-size: 11.5px; font-weight: 700; background: #fef9c3; color: #854d0e; padding: 2px 8px; border-radius: 4px; margin-left: 6px; }
+  .item-summary { font-size: 14.5px; color: #374151; margin: 0 0 12px; }
+  .num-up { color: #047857; font-weight: 700; }
+  .num-down { color: #b91c1c; font-weight: 700; }
+  .num-key { color: #1d4ed8; font-weight: 700; }
+  .bilingual { background: #f6f8fb; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; }
+  .en-title { font-size: 14px; font-weight: 700; color: #14213d; margin: 0 0 6px; }
+  .en-summary { font-size: 13.5px; color: #475569; margin: 0 0 10px; }
+  .vocab-card { background: #ffffff; border-radius: 6px; padding: 10px 12px; border: 1px solid #e2e8f0; }
+  .vocab-title { font-size: 12.5px; font-weight: 700; color: #1d4ed8; margin-bottom: 8px; }
+  .vocab-item { display: inline-block; font-size: 12.5px; color: #334155; background: #eef2f7; border-radius: 4px; padding: 3px 8px; margin: 0 6px 6px 0; }
+  .vocab-item b { color: #0f172a; font-weight: 700; }
+  .compare-box { margin: 0 0 16px; }
+  .compare-side { display: inline-block; width: 48%; vertical-align: top; box-sizing: border-box; padding: 12px 14px; border-radius: 8px; font-size: 13.5px; margin-right: 3%; }
+  .compare-bull { background: #e7f6ee; color: #14532d; border-left: 4px solid #16a34a; }
+  .compare-bear { background: #fdecec; color: #7f1d1d; border-left: 4px solid #dc2626; margin-right: 0; }
+  .compare-label { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+  .deepdive { background: #ffffff; border: 1px solid #dbe3ec; border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; }
+  .deepdive summary { font-size: 13.5px; font-weight: 700; color: #1d4ed8; cursor: pointer; }
+  .deepdive-content { padding-top: 10px; }
+  .dl { font-size: 13.5px; color: #374151; margin: 0 0 10px; }
+  .dl-label { font-weight: 700; color: #0f172a; }
+  .item-source { font-size: 12px; color: #6b7280; margin: 0; }
+  .item-source a { color: #2f6fed; text-decoration: none; }
+  .trend-comment { background: #f0f5ff; border-left: 4px solid #2f6fed; border-radius: 6px; padding: 10px 14px; font-size: 13.5px; color: #1e3a8a; margin: 4px 0 14px; }
+  .timeline { background: #ffffff; border-radius: 10px; padding: 18px 20px; margin-bottom: 22px; border-left: 6px solid #f59e0b; }
+  .timeline h4 { margin: 0 0 12px; font-size: 16px; font-weight: 700; color: #14213d; }
+  .timeline-item { font-size: 13.5px; color: #374151; padding: 7px 0; border-bottom: 1px dashed #e5e7eb; }
+  .timeline-date { display: inline-block; font-weight: 700; color: #b45309; background: #fef3c7; border-radius: 4px; padding: 1px 8px; margin-right: 10px; font-size: 12.5px; }
+  .footer { text-align: center; font-size: 12px; color: #6b7280; padding: 18px 0; }
+  .note { background: #fff8e1; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 16px; font-size: 13px; color: #78350f; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <h1>全球动态每日简报</h1>
+    <div class="sub">2026年12月26日 · 星期六 · 精选 21 条 · 7 大板块</div>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>今日信号清晰：AI 正从"对话"走向"代操作"，OpenAI 的 Skydive 与 GPT-Ada 把竞争焦点推向电脑与机器人实操层；量子计算在 2026 年密集突破后进入"商业临界点"讨论，资本叙事由实验室转向工程化。中国侧，DeepSeek-V4-Pro 以超低缓存价重塑 API 定价，央行利率管理规定征求意见释放货币框架微调信号；地缘上中美贸易休战延期半年，但新表态增添变数。整体风向：科技端加速乐观，金融端审慎，地缘风险仍在积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🤖 AI 代操作竞赛</span>
+      <span class="overview-tag">⚛️ 量子商业化临界</span>
+      <span class="overview-tag">🇨🇳 大模型价格战</span>
+      <span class="overview-tag">🏦 央行框架微调</span>
+      <span class="overview-tag">🌍 中美休战变数</span>
+    </div>
+  </div>
+
+  <div class="note">⚠️ 说明：今日原始抓取结果中，生命科学、材料科学、经济金融等板块的有效新闻密度偏低（大量为百科词条与无关站点）。本简报按"可核实、可判断"原则筛选，对信息不足的板块已做压缩处理，并在趋势评论中标注信号强度。</div>
+
+  <!-- 板块一 -->
+  <div class="section">
+    <div class="section-title">🧬 生命科学 / 医学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Nature 最新研究：Ni(I)-甲基辅酶 M 还原酶结构解析，揭示产甲烷关键水介导机制</span>
+        <span class="star">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">《自然》近日刊出的结构生物学研究，首次以原子级分辨率呈现 Ni(I) 态甲基辅酶 M 还原酶（MCR）的活性中心，发现<span class="num-key">水分子介导</span>的辅因子配位方式。该酶是产甲烷古菌的核心催化机器，也是甲烷循环的关键节点。对理解全球甲烷排放与设计<span class="num-key">甲烷抑制剂</span>具有直接意义。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Structural Study of Ni(I)-Methyl-Coenzyme M Reductase Reveals Water-Mediated Cofactor Coordination</p>
+        <p class="en-summary">New structural work published in Nature resolves the Ni(I) state of methyl-coenzyme M reductase at atomic resolution, revealing a water-mediated coordination geometry at the active site. The enzyme sits at the heart of methanogenesis and the global methane cycle, making this a potential blueprint for methane-mitigation strategies.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>atomic resolution</b> 原子级分辨率</span>
+            <span class="vocab-item"><b>cofactor coordination</b> 辅因子配位</span>
+            <span class="vocab-item"><b>methanogenesis</b> 产甲烷作用</span>
+            <span class="vocab-item"><b>active site</b> 活性中心</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把 MCR 想成"甲烷工厂"里最核心的那台机器，负责把二氧化碳/乙酸变成甲烷。过去我们只知道它长什么样，但不知道镍原子在催化瞬间被水分子"托住"的方式。这次是在原子尺度看清了这台机器的"手"，属于结构生物学的教科书级补全。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1–3年）：为甲烷抑制剂（如反刍动物饲料添加剂）提供精确靶点，可能加速奶牛场减排方案落地；中期（3–10年）：指导人工甲烷合成与碳捕集转化路径设计；更长期：影响全球甲烷预算模型的参数精度。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若能精确"关掉"部分产甲烷通路，全球农业排放有望下降可观比例，气候谈判中的农业议题将从道德劝说转向工程手段。但伦理上需警惕：甲烷循环是人类与地球共演化的产物，人为干预需谨慎评估生态连锁效应。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature · Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">基因定义之争回潮：分子基因 vs 孟德尔基因，教科书框架面临修订压力</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">《大英百科全书》与克利夫兰诊所近期更新的词条再次强调，"基因"存在<span class="num-key">两套并行定义</span>：孟德尔式遗传单位与分子序列。随着<span class="num-key">非编码区</span>调控、可变剪接与表观遗传学证据累积，传统"一个基因一个蛋白"模型已难以覆盖现实，教学与临床注释体系均面临统一口径的压力。</p>
+
+      <div class="bilingual">
+        <p class="en-title">The Gene Definition Debate Returns: Molecular vs. Mendelian Framing Under Revision Pressure</p>
+        <p class="en-summary">Reference works are re-emphasizing that "gene" carries two parallel meanings — the Mendelian unit of heredity and the molecular sequence. Accumulating evidence from non-coding regulation, alternative splicing, and epigenetics is straining the classic one-gene-one-protein model, pressuring both curricula and clinical annotation standards.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>non-coding region</b> 非编码区</span>
+            <span class="vocab-item"><b>alternative splicing</b> 可变剪接</span>
+            <span class="vocab-item"><b>epigenetics</b> 表观遗传学</span>
+            <span class="vocab-item"><b>clinical annotation</b> 临床注释</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>就像"公司"这个词，既可以指工商登记的主体，也可以指实际干活的那群人。基因也一样：遗传学上它是个"传递单位"，分子生物学上它是一段"序列"。两套语言在基因组测序时代频繁打架，导致变异解读、基因计数和教学口径都不统一。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：临床基因检测报告将更强调"转录本级"注释，减少误判；中期：新一代基因组数据库会引入条件化基因模型；长期：或推动国际命名委员会出台统一的概念框架。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果基因不再是一个固定边界，那么"编辑一个基因"的伦理讨论也要重写——因为靶点本身变得流动。这会迫使监管从"产品审批"转向"过程监管"。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/gene" target="_blank">Britannica · Gene</a> ｜ <a href="https://my.clevelandclinic.org/health/body/gene" target="_blank">Cleveland Clinic</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：本板块今日信号偏"基础科学补全"而非"临床突破"。结构生物学与概念框架修订是两条主线，均属长周期价值。真正值得跟踪的是甲烷抑制路径——它把分子机制研究直接连到气候政策，是少见的"科学—产业—政策"三重接口。</div>
+  </div>
+
+  <!-- 板块二 -->
+  <div class="section">
+    <div class="section-title">💰 经济 / 金融</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国人民银行就《人民币存贷款利率管理规定》公开征求意见</span>
+        <span class="star">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">央行官网挂出《人民币存贷款利率管理规定（征求意见稿）》，意味着利率市场化框架进入新一轮规则整合。此举指向存贷款利率定价机制、自律机制与传导效率的再平衡，对银行<span class="num-key">净息差</span>、居民存款收益与实体融资成本均有直接影响。征求意见窗口期内市场将高度敏感。</p>
+
+      <div class="bilingual">
+        <p class="en-title">PBOC Solicits Public Comments on New RMB Deposit and Lending Rate Rules</p>
+        <p class="en-summary">The People's Bank of China has published a draft regulation on RMB deposit and lending rate management for public consultation. The move signals a fresh round of rule consolidation in interest-rate liberalization, with direct implications for bank net interest margins, household deposit yields, and corporate funding costs.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>public consultation</b> 公开征求意见</span>
+            <span class="vocab-item"><b>net interest margin</b> 净息差</span>
+            <span class="vocab-item"><b>interest-rate liberalization</b> 利率市场化</span>
+            <span class="vocab-item"><b>monetary transmission</b> 货币传导</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去中国的存贷款利率有"基准+浮动"和"自律上限"多层规则，像一套老式水管系统，阀门多、调节慢。这次征求意见稿相当于把整套管路重新画图纸：哪些利率由市场定、哪些由自律机制约束、哪些要报备，一次性讲清楚。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1–3个月）：银行股与债市波动加大，存款利率下调预期升温；中期（1–3年）：中小银行定价能力分化，存款向理财与货币基金迁移加速；长期：利率走廊机制更清晰，货币政策传导效率提升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若利率真正市场化，居民的"存款=安全"心智会被重塑，资产配置从"存钱"转向"配置"，这对资本市场深度是长期利好，但也意味着普通家庭要承担更多利率与波动风险，金融素养教育将成为公共议题。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行官网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">台湾央行标售 10 年期增额公债，年末资金面成观察窗口</span>
+        <span class="star">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">台湾中央银行受财政部门委托，订于 <span class="num-key">12月7日</span>标售 <span class="num-key">10年期</span> 第 9 期增额公债。年末标售结果将反映机构对 <span class="num-key">2027 年利率路径</span>的定价预期，也是观察亚洲债市风险偏好的边际指标。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Taiwan's Central Bank to Auction 10-Year Reopened Government Bonds</p>
+        <p class="en-summary">Taiwan's central bank, acting on behalf of the finance ministry, will auction a reopened 10-year government bond issue. The year-end auction outcome will serve as a marginal gauge of institutional expectations for the 2027 rate path and Asian bond market risk appetite.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>reopened bond</b> 增额公债</span>
+            <span class="vocab-item"><b>auction</b> 标售</span>
+            <span class="vocab-item"><b>risk appetite</b> 风险偏好</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>"增额公债"是在已发行债券基础上追加发行，像同一本书加印。标售就是让机构投资者竞价认购，出价高低直接反映他们对未来利率的判断。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：若认购倍数偏低，说明机构对长端利率上行有预期；中期：影响保险与养老金的长久期资产配置；长期：反映亚洲利率正常化节奏。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>债券市场是宏观的"心电图"。一次标售的冷热，往往比一堆经济数据更早暴露资金的真实焦虑。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.cbc.gov.tw/" target="_blank">台湾中央银行</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        利率市场化规则落地将提升定价效率，长期利好银行资产质量与资本市场深度，资金从存款向理财迁移带来增量配置需求。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        规则切换期叠加年末流动性偏紧，中小银行净息差承压，存款搬家可能加剧负债端不稳定，短期波动风险上升。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：金融板块今日的核心不是数据，而是"规则"。央行征求意见稿属于制度层面的高冲击事件，其影响会以季度为单位释放。年末债市标售则提供短期温度计。整体判断：政策端在做长期框架校准，市场端短期偏谨慎。</div>
+  </div>
+
+  <!-- 板块三 -->
+  <div class="section">
+    <div class="section-title">🤖 人工智能</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">OpenAI 推出 Skydive：让 AI 直接"操作你的电脑"</span>
+        <span class="star">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">OpenAI 发布 ChatGPT 内的 <span class="num-key">Skydive</span>，主打"你说，它做"——用户口述指令，AI 直接操控电脑完成任务，官方称其为"AI 操作电脑最快的方式"。这标志着竞争焦点从"生成内容"转向<span class="num-key">代执行</span>，也把权限、审计与误操作风险推到台前。</p>
+
+      <div class="bilingual">
+        <p class="en-title">OpenAI Launches Skydive, Letting ChatGPT Operate Your Computer Directly</p>
+        <p class="en-summary">OpenAI has introduced Skydive inside ChatGPT, a capability that lets the model operate a user's computer directly from spoken instructions. Positioned as the fastest way for AI to act on a machine, it shifts competition from content generation to task execution — and raises fresh questions about permissions, auditability, and error containment.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>computer-use agent</b> 电脑操作型智能体</span>
+            <span class="vocab-item"><b>task execution</b> 任务执行</span>
+            <span class="vocab-item"><b>auditability</b> 可审计性</span>
+            <span class="vocab-item"><b>error containment</b> 错误隔离</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去的 AI 是"顾问"，告诉你该点哪里；Skydive 是"代驾"，直接替你点。技术上依赖屏幕理解、坐标定位与多步动作规划，难点不在单步准确，而在连续动作不跑偏。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1年）：办公自动化、数据录入、跨系统流程率先落地；中期（1–3年）：企业级 RPA 市场被重构，软件厂商必须开放 API 或被迫接受"被操作"；长期：个人助理从"建议"变成"代办"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当 AI 能操作你的电脑，它就同时握有你的邮箱、银行和身份。真正的瓶颈不再是能力，而是"谁授权、谁负责、如何回滚"。未来可能出现"AI 操作保险"和"智能体行为审计"新行业。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://x.com/OpenAI/status/2132557293476823050" target="_blank">OpenAI on X · Skydive 发布</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">GPT-Ada 通过全套安全评估：两天从零写出 JavaScript 引擎原型，并操控机器人完成家务与制造任务</span>
+        <span class="star">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">OpenAI 披露 GPT-Ada 已通过完整安全测试套件。展示案例包括：一名工程师用其在 <span class="num-key">2天</span>内从零构建可运行的 JavaScript 引擎原型；模型控制机器人完成<span class="num-key">家务与制造</span>任务，官方称表现"超出预期"。这显示其能力已从代码生成延伸到<span class="num-key">具身执行</span>。</p>
+
+      <div class="bilingual">
+        <p class="en-title">GPT-Ada Clears Full Safety Suite, Builds a JavaScript Engine in Two Days and Drives Robots</p>
+        <p class="en-summary">OpenAI says GPT-Ada has passed its complete safety evaluation suite. Demonstrated cases include an engineer using it to build a working JavaScript engine prototype from scratch in two days, and the model controlling a robot across household and manufacturing tasks with results described as better than expected.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>safety evaluation suite</b> 安全评估套件</span>
+            <span class="vocab-item"><b>from scratch</b> 从零开始</span>
+            <span class="vocab-item"><b>embodied execution</b> 具身执行</span>
+            <span class="vocab-item"><b>prototype</b> 原型</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>写一个 JavaScript 引擎，相当于从头造一台能读懂指令的机器——这通常是一个资深团队数月的工程。两天完成原型，说明模型已具备长链条工程规划能力。操控机器人则意味着它能把"语言计划"翻译成"物理动作"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：中小团队开发效率跃升，软件外包定价体系受冲击；中期：工厂柔性产线的编程门槛大幅下降；长期：软件工程岗位结构从"写代码"转向"审代码、定规格"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当"造东西"的成本趋近于零，稀缺的就变成"知道该造什么"。人类的角色将从执行者转为定义者与验收者——这既是解放，也是身份危机。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://x.com/openai/status/2135014462595944703" target="_blank">OpenAI on X · GPT-Ada 安全评估</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek-V4-Pro 定价公布：百万 tokens 缓存命中输入 0.025 元，输出 6 元</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">DeepSeek 开放平台显示，DeepSeek-V4-Pro 支持 <span class="num-key">1M tokens</span> 上下文，缓存命中输入价 <span class="num-up">0.025元</span>/百万 tokens，未命中 <span class="num-key">3元</span>，输出 <span class="num-key">6元</span>，并自动启用缓存。缓存价格"直降"策略将显著压低长上下文应用的边际成本，进一步挤压同行定价空间。</p>
+
+      <div class="bilingual">
+        <p class="en-title">DeepSeek-V4-Pro Pricing Revealed: ¥0.025 per Million Cached Input Tokens</p>
+        <p class="en-summary">DeepSeek's platform lists DeepSeek-V4-Pro with a one-million-token context window, priced at ¥0.025 per million cached input tokens, ¥3 for uncached input, and ¥6 for output, with automatic caching enabled. The aggressive cache discount sharply lowers the marginal cost of long-context applications and intensifies price competition.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>context window</b> 上下文窗口</span>
+            <span class="vocab-item"><b>cache hit</b> 缓存命中</span>
+            <span class="vocab-item"><b>marginal cost</b> 边际成本</span>
+            <span class="vocab-item"><b>price competition</b> 价格竞争</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>缓存命中就像"同一道题昨天算过，今天直接抄答案"。对反复处理同一批文档、代码库的应用，成本可以降到原来的百分之一级别。这是把"长上下文"从奢侈品变成日常品的价格杠杆。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期：企业知识库、代码助手、客服场景大规模迁移；中期：长上下文推理成为默认配置，模型厂商比拼"缓存命中率"；长期：AI 应用的成本结构从"按次付费"转向"按知识存量付费"。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当"记住全部历史"几乎免费，个人化的长期 AI 记忆将成为标配——每个人都有一个记得你十年对话的助手。隐私与"被遗忘权"的立法压力会随之急剧上升。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.deepseek.com/platform/" target="_blank">DeepSeek 开放平台</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        OpenAI 与 DeepSeek 同步推进"能干活 + 便宜用"，AI 从工具走向代理，应用层爆发条件正在成熟，2027 年将是智能体落地大年。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        能力越强、权限越大。代操作电脑与机器人带来不可逆误操作风险，而安全评估仍是厂商自评，行业缺乏第三方审计标准。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：今日 AI 板块呈现"能力—成本—风险"三线并进。OpenAI 推高能力上限，DeepSeek 压低使用成本，学术综述（软件学报多篇）则集中讨论大模型能力边界与幻觉问题。判断：产业加速与治理滞后之间的剪刀差正在扩大，这是未来 12 个月最值得警惕的结构性风险。</div>
+  </div>
+
+  <!-- 板块四 -->
+  <div class="section">
+    <div class="section-title">💻 科技 / 硬科技</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">微软 Windows 引入 RDMA over USB4：多台 PC 联合运行超出单机容量的本地 AI 模型</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">微软在开发者预览中推出 <span class="num-key">RDMA over USB4</span>，允许通过 USB4 连接的 Windows PC 共享显存与算力，运行单机装不下的本地 AI 模型。这相当于把"多台电脑"变成一台<span class="num-key">分布式推理主机</span>，绕开了对高价单卡与云端的依赖。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Microsoft Brings RDMA over USB4 to Windows for Multi-PC Local AI Inference</p>
+        <p class="en-summary">In a developer preview, Microsoft introduced RDMA over USB4 on Windows, letting USB4-connected PCs pool memory and compute to run local AI models too large for any single machine. The approach effectively turns multiple consumer PCs into a distributed inference cluster, reducing reliance on expensive single GPUs or cloud services.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>developer preview</b> 开发者预览</span>
+            <span class="vocab-item"><b>pool memory and compute</b> 池化内存与算力</span>
+            <span class="vocab-item"><b>distributed inference</b> 分布式推理</span>
+            <span class="vocab-item"><b>single point of failure</b> 单点故障</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去想让两台电脑"合体"跑大模型，需要昂贵的专用互联（如 NVLink）。RDMA over USB4 相当于用一根普通高速线缆实现"内存直接对话"，让家用设备也能拼成小集群。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：极客与开发者率先尝鲜，本地大模型门槛下降；中期：中小企业办公室内网可自建推理集群，隐私敏感行业受益；长期：边缘算力从"单机"走向"近场集群"。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果算力可以像共享单车一样临时拼凑，那么"算力拥有权"就不再是门槛。数据中心的部分垄断地位会被侵蚀，但也会带来新的组网安全与责任归属难题。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4®-on-windows-run-larger-local-ai-models-across-pcs/4574602" target="_blank">Microsoft USB Blog</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">2026 量子计算七大突破盘点：实时纠错与真实分子模拟成亮点</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">行业盘点显示，2026 年量子计算的关键进展集中在<span class="num-key">实时纠错</span>与<span class="num-key">真实分子模拟</span>。IBM 与芝加哥大学曾在 7 月展示使用 <span class="num-key">70</span> 比特量级的计算成果。技术叙事正从"比特数竞赛"转向"容错与可用性"。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Seven Quantum Computing Breakthroughs That Defined 2026</p>
+        <p class="en-summary">A year-end review highlights real-time error correction and simulations of real molecules as 2026's most consequential quantum advances, including an IBM–University of Chicago computation demonstrated in July. The narrative is shifting from qubit-count races toward fault tolerance and practical usability.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>real-time error correction</b> 实时纠错</span>
+            <span class="vocab-item"><b>fault tolerance</b> 容错</span>
+            <span class="vocab-item"><b>qubit count race</b> 比特数竞赛</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>量子比特极不稳定，像一群随时会跑偏的舞者。实时纠错就是"边跳边扶"，在错误扩散前纠正它。这是从"能演示"到"能计算"的分水岭。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：化学与材料模拟率先受益；中期：金融组合优化、物流调度进入试点；长期：密码学迁移压力上升，后量子加密成为必选项。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若容错量子计算成熟，新药与新材料研发周期可能缩短数倍。但同一技术也能破解现有加密体系，"谁先拥有"将直接改写国家间技术权力格局。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026" target="_blank">Interesting Engineering</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">麦肯锡《2026 量子技术监测》：量子计算已跨过"商业临界点"</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">麦肯锡报告判断量子计算"不再只是新兴技术"，已进入<span class="num-key">商业临界点</span>。MIT IDE 与埃森哲的《2026 量子指数》同步给出全景评估。两份报告共同指向：投资逻辑从科研补贴转向<span class="num-key">工程化交付</span>与垂直行业试点。</p>
+
+      <div class="bilingual">
+        <p class="en-title">McKinsey Quantum Technology Monitor 2026: A Commercial Tipping Point</p>
+        <p class="en-summary">McKinsey's 2026 monitor argues quantum computing is no longer merely an emerging technology but has reached a commercial tipping point. The MIT IDE and Accenture Quantum Index offers a complementary panorama, with both pointing to a shift from research subsidies toward engineering delivery and vertical pilots.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>commercial tipping point</b> 商业临界点</span>
+            <span class="vocab-item"><b>vertical pilot</b> 垂直行业试点</span>
+            <span class="vocab-item"><b>engineering delivery</b> 工程化交付</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>"临界点"意味着企业开始认真算 ROI，而不再只是做技术储备。咨询机构的判断往往是资本流向的先行指标。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：量子初创融资结构变化，收入端开始出现可验证合同；中期：制药、化工、能源三行业最可能产生付费场景；长期：量子与 AI 融合成为新的计算范式。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>当咨询巨头开始卖"量子转型路线图"，说明技术已进入企业董事会而非实验室议程。这既是成熟信号，也可能是泡沫前奏——分辨二者需要看真实付费客户数。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point" target="_blank">McKinsey</a> ｜ <a href="https://ide.mit.edu/insights/2026-quantum-index-report/" target="_blank">MIT IDE</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">微软推出 Copilot for Legal：法律业务成为 AI 代理的首个"试验田"</span>
+        <span class="star">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">微软发布面向法律业务的 Copilot 体验，微软法务部门作为早期验证场。法律场景文档密集、规则明确、容错率低，是检验 <span class="num-key">AI 代理可靠性</span>的理想压力测试环境，也预示专业服务业的自动化路径。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Microsoft Introduces Copilot for Legal, Testing AI Agents in a High-Stakes Domain</p>
+        <p class="en-summary">Microsoft has launched Copilot experiences for legal work, using its own legal organization as an early proving ground. Document-heavy, rule-bound, and low-tolerance for error, legal work is an ideal stress test for agent reliability and a preview of automation in professional services.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>proving ground</b> 试验场</span>
+            <span class="vocab-item"><b>professional services</b> 专业服务</span>
+            <span class="vocab-item"><b>reliability</b> 可靠性</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>法律工作像"在极厚的合同里找一句关键的话"，AI 擅长检索与比对，但一旦引用错条文后果严重。所以微软先拿自己法务部试，属于"自己先吃自己做的饭"。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：合同审阅与合规检索效率提升；中期：律所初级岗位结构变化；长期：法律服务的定价从"按小时"转向"按结果"。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果法律服务成本下降一个数量级，普通人也能负担得起合同审查，法律资源的分配不平等可能被部分缓解——但前提是 AI 的错误可被追责。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246" target="_blank">Microsoft Copilot Blog</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技今日主线是"算力去中心化"与"量子工程化"。微软用 USB4 把家用设备拼成集群，量子领域则从比特数竞赛转向容错与商业交付。两者共同指向一个判断：2027 年的技术竞争，胜负手在"工程落地"而非"实验室参数"。</div>
+  </div>
+
+  <!-- 板块五 -->
+  <div class="section">
+    <div class="section-title">🔬 材料科学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">《自然》结构研究为甲烷减排材料与催化剂设计提供原子级蓝图</span>
+        <span class="star">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">前述 Ni(I)-MCR 结构解析不仅是生物学进展，也为<span class="num-key">仿生催化剂</span>设计提供模板：水分子介导的配位方式可被移植到人工催化体系，用于甲烷活化与转化。这为材料科学开辟了"以酶为师"的设计路径，有望降低甲烷转化能耗。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Atomic-Level Blueprint for Methane Mitigation Materials from Enzyme Structure</p>
+        <p class="en-summary">The Ni(I)-MCR structure offers more than a biological insight: its water-mediated coordination geometry can be transplanted into biomimetic catalytic systems for methane activation and conversion. This opens an enzyme-inspired design route that could lower the energy cost of methane valorization.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>biomimetic catalyst</b> 仿生催化剂</span>
+            <span class="vocab-item"><b>methane activation</b> 甲烷活化</span>
+            <span class="vocab-item"><b>coordination geometry</b> 配位构型</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>甲烷分子极其稳定，C–H 键难打断，工业上转化它需要高温高压。自然界里的酶却能在常温常压下做到——这就是"抄作业"的价值：把酶的活性中心结构搬到人工催化剂上。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：实验室验证仿生配位结构可行性；中期：天然气制化学品、沼气提纯的低能耗路线；长期：与碳捕集耦合，形成"甲烷—甲醇"闭环。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果常温常压转化甲烷成为现实，废弃油气井与农业沼气都将变成资源，能源地理格局会被重新绘制——偏远地区可能因"就地转化"而获得新的产业机会。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature · Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子模拟真实分子：材料研发的"计算实验"范式加速</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">2026 年量子计算突破中，<span class="num-key">真实分子模拟</span>被列为标志性成果。相比经典超算，量子方法在电子结构计算上具备潜在指数级优势，可缩短新材料筛选周期。对电池电解质、催化剂与超导材料的研发流程构成实质影响。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Quantum Simulation of Real Molecules Accelerates the Materials Discovery Pipeline</p>
+        <p class="en-summary">Simulating real molecules stands out among 2026's quantum milestones. Quantum approaches promise potential exponential advantage in electronic-structure calculations, shortening screening cycles for battery electrolytes, catalysts, and superconducting materials.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>electronic structure</b> 电子结构</span>
+            <span class="vocab-item"><b>screening cycle</b> 筛选周期</span>
+            <span class="vocab-item"><b>exponential advantage</b> 指数级优势</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>经典计算机模拟复杂分子时，变量数量随电子数指数爆炸，像"用算盘算天气预报"。量子计算机本身遵循量子规律，天然适合模拟量子体系。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：小分子精度验证；中期：锂电电解液与固氮催化剂筛选；长期：室温超导材料探索获得新工具。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若材料研发从"试错十年"变成"计算数周"，能源转型的时间表可能被整体压缩——这或许是量子计算对气候议题最直接的贡献。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://quantumzeitgeist.com/" target="_blank">Quantum Zeitgeist</a> ｜ <a href="https://www.forbes.com/sites/chuckbrooks/2026/08/28/quantum-progress-from-the-lab-to-the-real-world/" target="_blank">Forbes</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学今日信号较弱但方向明确——"计算驱动"正在取代"试错驱动"。生物酶结构为催化剂设计提供模板，量子模拟为材料筛选提供算力，两条路径都指向同一个结论：未来材料突破的速度，取决于我们能否把实验搬进计算。</div>
+  </div>
+
+  <!-- 板块六 -->
+  <div class="section">
+    <div class="section-title">🇨🇳 中国政策与监管</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">央行利率新规征求意见：存贷款利率管理框架迎来系统性整合</span>
+        <span class="star">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">《人民币存贷款利率管理规定（征求意见稿）》公开征求意见，覆盖存款与贷款两端定价规则。核心指向<span class="num-key">利率自律机制</span>与<span class="num-key">市场化定价</span>的边界厘清。对银行负债成本、居民存款收益与企业融资价格均构成中期影响，属年度级别制度事件。</p>
+
+      <div class="bilingual">
+        <p class="en-title">PBOC Draft Rules Consolidate Deposit and Lending Rate Management Framework</p>
+        <p class="en-summary">China's central bank has opened public consultation on draft rules governing RMB deposit and lending rates, covering pricing on both sides of the balance sheet. The draft clarifies the boundary between self-regulatory mechanisms and market-based pricing, with medium-term implications for bank funding costs, household yields, and corporate borrowing prices.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>draft rules</b> 征求意见稿</span>
+            <span class="vocab-item"><b>self-regulatory mechanism</b> 自律机制</span>
+            <span class="vocab-item"><b>funding cost</b> 负债成本</span>
+            <span class="vocab-item"><b>market-based pricing</b> 市场化定价</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把利率规则想成交通规则：谁可以超车、限速多少、违规怎么罚。过去规则分散在多份文件里，这次是"汇编成一部法典"，减少执行中的灰色地带。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：银行股与债券市场波动；中期：存款向理财迁移、中小银行分化；长期：货币政策传导更顺畅，利率走廊更清晰。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>规则透明化后，金融体系的"隐性补贴"会减少，储户与借款人的价格信号更真实——但这也要求公众具备基本的利率风险认知，否则容易在波动中受损。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">数字政府建设征求意见：政务服务优化与行政效能提升成焦点</span>
+        <span class="star">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">中国政府网就<span class="num-key">法治政府建设</span>、依法行政与行政效能提升公开征集建议，同时征求对<span class="num-key">持续优化政务服务</span>、加快数字政府建设的意见。这反映政务数字化正从"上线系统"进入"以用户体验为中心"的深水区。</p>
+
+      <div class="bilingual">
+        <p class="en-title">China Solicits Public Input on Digital Government and Administrative Efficiency</p>
+        <p class="en-summary">The Chinese government portal is collecting public suggestions on rule-of-law administration, streamlined government services, and accelerated digital government development. The consultation signals a shift from merely launching systems toward user-centric public service design.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>digital government</b> 数字政府</span>
+            <span class="vocab-item"><b>administrative efficiency</b> 行政效能</span>
+            <span class="vocab-item"><b>public consultation</b> 公开征求意见</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>政务数字化第一阶段的成果是"网上能办"，第二阶段是"办得快、办得懂"。这次征求意见针对的正是第二阶段——流程再造而非系统堆叠。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：高频事项（社保、公积金、企业开办）办理时长压缩；中期：跨部门数据共享机制固化；长期：政府服务与 AI 助手结合，形成"主动服务"。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果政务系统能主动提醒"你该办什么"，公民与政府的互动就从"跑腿"变成"接收"。效率提升的同时，也需要明确数据使用的边界与救济渠道。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek 以超低缓存价重塑国内大模型 API 定价基准</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">DeepSeek-V4-Pro 公布 <span class="num-key">1M tokens</span> 上下文与 <span class="num-up">0.025元</span>/百万 tokens 的缓存命中价，输出 <span class="num-key">6元</span>。作为国内开源与 API 生态的重要玩家，其定价将迫使同行在长上下文场景上跟进降价，加速国内 AI 应用的规模化。</p>
+
+      <div class="bilingual">
+        <p class="en-title">DeepSeek Resets China's LLM API Pricing Benchmark with Ultra-Low Cache Rates</p>
+        <p class="en-summary">DeepSeek-V4-Pro pairs a one-million-token context window with ¥0.025 per million cached input tokens and ¥6 for output. As a major player in China's open-source and API ecosystem, its pricing pressures rivals to follow on long-context workloads, accelerating domestic AI application scale-up.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>pricing benchmark</b> 定价基准</span>
+            <span class="vocab-item"><b>open-source ecosystem</b> 开源生态</span>
+            <span class="vocab-item"><b>scale-up</b> 规模化</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>API 定价是 AI 应用的"水电费"。电价降一个数量级，能开的新工厂就多一个数量级。缓存价极低，等于让"长期记忆"变得几乎免费。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：国内 AI 应用创业成本下降；中期：模型厂商竞争转向缓存效率与推理优化；长期：AI 基础设施国产化与成本优势形成出口竞争力。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>当智能的边际成本趋近于零，价值会转移到"数据"与"场景"上。拥有真实业务数据的传统企业，可能比模型公司更值钱。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.deepseek.com/platform/" target="_blank">DeepSeek 开放平台</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国政策面今日呈现"金融规则 + 政务效率 + 技术定价"三条线。央行新规属制度性高冲击，数字政府属流程优化，DeepSeek 定价属市场自发调节。值得注意的是，技术侧的价格战正在成为产业政策的"隐形推手"——它比补贴更快地改变行业成本结构。</div>
+  </div>
+
+  <!-- 板块七 -->
+  <div class="section">
+    <div class="section-title">🌍 地缘政治与国际关系</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中美贸易休战延期半年，新表态为关系增添变数</span>
+        <span class="star">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">中美贸易休战已延期<span class="num-key">半年</span>，双边关系暂时趋稳，但最新表态可能为这一脆弱平衡增添变数。同时出现中国公民自日本被引渡至美国受审的个案，显示司法与执法层面的摩擦正在上升。经贸缓和与安全摩擦并行，是当前中美关系的典型结构。</p>
+
+      <div class="bilingual">
+        <p class="en-title">US-China Trade Truce Extended by Six Months, but New Statements Add Uncertainty</p>
+        <p class="en-summary">The US-China trade truce has been extended by six months, offering a fragile stabilization, yet recent statements could unsettle the balance. A separate case involving a Chinese national extradited from Japan to face trial in the United States highlights rising friction in judicial and law-enforcement channels.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>trade truce</b> 贸易休战</span>
+            <span class="vocab-item"><b>fragile stabilization</b> 脆弱稳定</span>
+            <span class="vocab-item"><b>extradition</b> 引渡</span>
+            <span class="vocab-item"><b>law-enforcement friction</b> 执法摩擦</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>休战延期像两家公司在谈合同时"暂停加税"，但谈判桌上的分歧并未解决。经贸层面暂时止血，司法、出口管制、技术标准等领域的摩擦仍在继续。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期：关税敏感行业（消费电子、农产品）获得缓冲期；中期：企业继续"双供应链"布局，投资决策以"可切换"为原则；长期：竞争从关税转向规则与标准之争。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果两个最大经济体长期处于"休战—摩擦—再休战"的循环，全球企业将习惯一种"永久的不确定性溢价"。这会推高所有跨境交易成本，也催生专门做"合规缓冲"的新产业。</p>
+        </div>
+      </details>
+
+      <p class="item-source">来源：<a href="https://www.voachinese.com/z/1776" target="_blank">美国之音中文网 · 美中关系</a> ｜ <a href="https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/bmz_679954/1206_680528/sbgx_680532/" target="_blank">中国外交部 · 双边关系</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">"一带一路"进入项目精细化阶段：从规模扩张转向落地质量</span>
+        <span class="star">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">中国一带一路网持续更新国别合作项目与投资数据，官方表述强调"政策沟通、战略对接与市场运作"并举。这反映倡议正从<span class="num-key">规模扩张</span>转向<span class="num-key">项目精细化</span>与风险管控，重点从"签协议"变为"保交付"。</p>
+<footer><p>每日全球重要动态简报 · 由 DeepSeek AI 自动生成 · v2 深度解读版</p></footer>
+</body>
+</html>
