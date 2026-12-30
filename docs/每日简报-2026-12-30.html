@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-12-30</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f5f7; margin: 0; padding: 16px; color: #222; line-height: 1.7; }
+  .container { max-width: 860px; margin: 0 auto; }
+  .header { background: #1a2a44; color: #fff; padding: 22px 20px; border-radius: 10px; margin-bottom: 18px; }
+  .header h1 { margin: 0 0 6px 0; font-size: 24px; font-weight: 700; }
+  .header p { margin: 0; font-size: 13px; color: #b8c6dd; }
+  .overview { background: #eef4ff; border-left: 5px solid #2f6fd0; padding: 18px 20px; border-radius: 8px; margin-bottom: 22px; }
+  .overview h3 { margin: 0 0 10px 0; font-size: 18px; font-weight: 700; color: #1a3f7a; }
+  .overview p { margin: 0 0 12px 0; font-size: 14.5px; }
+  .overview-tags { margin-top: 8px; }
+  .overview-tag { display: inline-block; background: #2f6fd0; color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 12px; margin: 0 6px 6px 0; font-weight: 600; }
+  .section { background: #fff; border-radius: 10px; padding: 18px 20px; margin-bottom: 20px; }
+  .section-title { font-size: 19px; font-weight: 700; color: #1a2a44; border-bottom: 2px solid #e3e8f0; padding-bottom: 8px; margin: 0 0 16px 0; }
+  .item { border: 1px solid #e6eaf1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; background: #fbfcfe; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 16px; font-weight: 700; color: #16233a; display: inline; }
+  .stars { color: #e8a33d; font-size: 13px; margin-left: 6px; }
+  .impact { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; vertical-align: middle; }
+  .impact-high { background: #fde2e1; color: #b3261e; }
+  .impact-med { background: #fdf1d6; color: #8a6100; }
+  .impact-low { background: #e3f1e6; color: #1f6b33; }
+  .risk-red { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; background: #fde2e1; color: #b3261e; margin-left: 6px; }
+  .risk-yellow { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; background: #fdf1d6; color: #8a6100; margin-left: 6px; }
+  .item-summary { font-size: 14.5px; margin: 8px 0 10px 0; }
+  .num-up { color: #1f6b33; font-weight: 700; }
+  .num-down { color: #b3261e; font-weight: 700; }
+  .num-key { color: #2f6fd0; font-weight: 700; }
+  .bilingual { background: #f3f6fb; border-radius: 6px; padding: 10px 12px; margin: 10px 0; }
+  .en-title { font-weight: 700; font-size: 14px; color: #1a3f7a; margin: 0 0 6px 0; }
+  .en-summary { font-size: 13.5px; color: #333; margin: 0 0 8px 0; }
+  .vocab-card { background: #fff; border: 1px dashed #c3d2e8; border-radius: 6px; padding: 8px 10px; }
+  .vocab-title { font-size: 12.5px; font-weight: 700; color: #2f6fd0; margin-bottom: 6px; }
+  .vocab-list { font-size: 12.5px; }
+  .vocab-item { display: inline-block; background: #eef4ff; border-radius: 4px; padding: 3px 8px; margin: 0 6px 6px 0; }
+  .vocab-item b { color: #1a3f7a; }
+  .deepdive { margin: 10px 0; border: 1px solid #e0e7f1; border-radius: 6px; background: #fff; }
+  .deepdive summary { cursor: pointer; padding: 9px 12px; font-size: 13.5px; font-weight: 700; color: #2f6fd0; background: #f3f6fb; border-radius: 6px; }
+  .deepdive-content { padding: 10px 12px; }
+  .dl { font-size: 13.5px; margin: 0 0 8px 0; }
+  .dl-label { font-weight: 700; color: #1a3f7a; }
+  .item-source { font-size: 12px; color: #7a869a; margin: 8px 0 0 0; }
+  .item-source a { color: #2f6fd0; text-decoration: none; }
+  .compare-box { background: #fbfcfe; border: 1px solid #e6eaf1; border-radius: 8px; padding: 12px; margin: 14px 0; }
+  .compare-side { display: inline-block; width: 48%; vertical-align: top; padding: 10px; border-radius: 6px; font-size: 13.5px; box-sizing: border-box; }
+  .compare-bull { background: #e9f6ec; border-left: 4px solid #1f6b33; }
+  .compare-bear { background: #fdecea; border-left: 4px solid #b3261e; }
+  .compare-label { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+  .trend-comment { background: #f0f4fa; border-left: 4px solid #2f6fd0; padding: 10px 14px; border-radius: 6px; font-size: 13.5px; color: #2a3a55; }
+  .timeline { background: #fff; border-radius: 10px; padding: 18px 20px; margin-bottom: 20px; }
+  .timeline h4 { margin: 0 0 14px 0; font-size: 18px; font-weight: 700; color: #1a2a44; border-bottom: 2px solid #e3e8f0; padding-bottom: 8px; }
+  .timeline-item { padding: 8px 0; border-bottom: 1px dashed #e0e7f1; font-size: 14px; }
+  .timeline-date { display: inline-block; background: #2f6fd0; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 10px; margin-right: 10px; }
+  .footer { text-align: center; font-size: 12px; color: #8a94a6; padding: 16px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🌍 全球动态每日简报</h1>
+    <p>2026 年 12 月 30 日 · 覆盖生命科学 / 经济金融 / 人工智能 / 硬科技 / 材料科学 / 中国政策 / 地缘政治</p>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>年末收官，三条主线清晰：AI 竞争从“模型能力”转向“生态与算力”，Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6、OpenAI 推出 Voyager 企业计划，而中美算力与数据蒸馏摩擦持续升温；宏观端 IMF 与标普均指向“增长分化 + 通胀黏性”，标普 500 全年约 <span class="num-up">+8%</span> 但降息空间收窄；材料与能源端钙钛矿效率突破 <span class="num-key">33%</span> 并出现“打破太阳能基本规则”的新材料。整体风向：科技偏乐观，宏观保守，地缘与合规风险继续积累。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🤖 AI生态战</span>
+      <span class="overview-tag">⚡ 算力与蒸馏争议</span>
+      <span class="overview-tag">📉 增长分化</span>
+      <span class="overview-tag">🔬 钙钛矿突破</span>
+      <span class="overview-tag">🔴 制裁与合规升级</span>
+    </div>
+  </div>
+
+  <!-- 1. 生命科学 -->
+  <div class="section">
+    <h2 class="section-title">🧬 生命科学 / 医学</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Nature 12 月刊：Ni(I)-甲基辅酶 M 还原酶结构研究揭示水介导辅因子重排</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">《Nature》最新研究解析 Ni(I) 态甲基辅酶 M 还原酶（MCR）结构，发现水分子介导的辅因子重排触发催化。该酶是产甲烷古菌代谢核心、也是全球碳循环的关键节点，结构解析为抑制甲烷排放与生物催化设计提供新靶点，涉及 <span class="num-key">Ni(I)</span> 这一长期难以捕获的活性态。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Structural Studies of Ni(I)-Methyl-Coenzyme M Reductase Reveal Water-Mediated Cofactor Rearrangements</p>
+        <p class="en-summary">Structural analysis of the Ni(I) state of methyl-coenzyme M reductase reveals water-mediated cofactor rearrangements that trigger catalysis. The enzyme sits at the heart of methanogenesis and the global carbon cycle, offering a new target for methane mitigation and biocatalysis design.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>cofactor</b> 辅因子</span>
+            <span class="vocab-item"><b>methanogenesis</b> 产甲烷作用</span>
+            <span class="vocab-item"><b>rearrangement</b> 重排</span>
+            <span class="vocab-item"><b>biocatalysis</b> 生物催化</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把 MCR 想成“甲烷生产线的最后一台机器”，它的镍活性中心平时极难“抓拍”。这次用结构生物学手段拍到 Ni(I) 态，并发现水分子像“润滑剂”一样推动辅因子换位，从而点火催化。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）用于甲烷抑制剂筛选与厌氧生物技术；中长期（3-10 年）可支撑低甲烷排放的养殖/废弃物处理方案，以及以甲烷为原料的生物制造路线。落地时间线取决于抑制剂在真实厌氧环境中的稳定性验证。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若能把“甲烷排放开关”精确关小，农业与垃圾填埋场的温室气体贡献将显著下降；同时也可能催生以甲烷为碳源的生物材料产业，重塑碳循环的经济账。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature · Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Nature 12 月刊：Saskemycin 靶向全新核糖体位点，选择性对抗分枝杆菌</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">《Nature》报道天然抗生素 Saskemycin，可选择性作用于分枝杆菌核糖体上一个此前未被利用的位点，破坏其翻译过程。面对结核病耐药株扩散，这一“新位点”意味着全新作用机制，有望绕开现有耐药机制，早期数据指向 <span class="num-key">选择性杀菌</span> 而非广谱杀伤。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Saskemycin: A Mycobacteria-Selective Natural Antibiotic Targeting a Previously Unexploited Ribosomal Site</p>
+        <p class="en-summary">Saskemycin is a natural antibiotic that selectively targets mycobacteria by binding a previously unexploited ribosomal site, disrupting translation. Its novel mechanism of action may bypass existing resistance pathways in drug-resistant tuberculosis.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>ribosomal site</b> 核糖体位点</span>
+            <span class="vocab-item"><b>selective antibiotic</b> 选择性抗生素</span>
+            <span class="vocab-item"><b>drug resistance</b> 耐药性</span>
+            <span class="vocab-item"><b>translation</b> 翻译</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>抗生素像“钥匙”，核糖体上的位点像“锁孔”。过去几十年大家反复用同一批锁孔，细菌就把锁孔改形了。Saskemycin 找到了一把全新的锁孔，细菌还没学会怎么改。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）完成体外与动物模型验证、优化成药性；中长期（3-10 年）可能进入耐药结核联合治疗方案，并衍生出一类新骨架抗生素。关键变量是人体毒性与耐药突变出现速度。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果新位点路线成立，抗生素研发将从“改侧链”转向“找新锁孔”，耐药周期被重新拉长，全球每年因耐药感染死亡的人数有望被压下来。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature · Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">基因定义之争再度升温：转录即基因，非编码基因纳入主流框架</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">年末多份权威科普与教科书条目重申“基因 = 被转录的 DNA 序列”这一定义，明确把不编码蛋白质的 <span class="num-key">非编码基因</span> 纳入范畴。这一定义扩展直接影响罕见病基因检测、RNA 疗法与基因编辑的靶点认定，也解释了为何全基因组测序中“功能未知区域”占比仍高。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Redefining the Gene: Transcribed Sequences Beyond Protein Coding</p>
+        <p class="en-summary">Authoritative references are reaffirming a definition of the gene as any transcribed DNA sequence, explicitly including non-coding genes. This broadened framing shapes how rare-disease diagnostics, RNA therapeutics, and gene editing targets are identified.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>non-coding gene</b> 非编码基因</span>
+            <span class="vocab-item"><b>transcription</b> 转录</span>
+            <span class="vocab-item"><b>locus</b> 基因座</span>
+            <span class="vocab-item"><b>hereditary information</b> 遗传信息</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去教科书把基因等同于“编码蛋白质的片段”。现在主流定义放宽为“只要被转录出来就算基因”，于是大量调控性 RNA 也成了“基因”，地图变大了。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）推动罕见病诊断从“外显子”扩展到“全转录组”；中长期（3-10 年）RNA 靶向药物与调控元件编辑会获得更多合法靶点，但也带来“意义未明变异”判读负担。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当“基因”不再只等于蛋白，医学将从“修补零件”走向“调节表达”，很多无药可治的调控类疾病第一次有了可干预的把手。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/gene" target="_blank">Britannica · Gene</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：生命科学今日呈现“结构生物学 + 新靶点”双轮驱动——从甲烷代谢酶到核糖体新位点，研究重心正从“发现分子”转向“精确定位作用机制”。这意味着未来 5 年新药与新生物技术的护城河将更多来自机制专利而非化合物专利。</div>
+  </div>
+
+  <!-- 2. 经济金融 -->
+  <div class="section">
+    <h2 class="section-title">💰 经济 / 金融</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">IMF 10 月《世界经济展望》：韧性承压，增长分化与通胀压力重现</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">IMF 最新一期《世界经济展望》以“Resilience Under Strain”为题，指出全球增长分化扩大、通胀压力重新抬头。政策空间被压缩，财政与货币的“双紧”组合在部分经济体已现端倪，新兴市场资本流动波动加剧，全年增长预期较年初版本下修。</p>
+
+      <div class="bilingual">
+        <p class="en-title">IMF World Economic Outlook: Resilience Under Strain</p>
+        <p class="en-summary">The IMF's latest World Economic Outlook highlights widening growth divergences and renewed inflation pressures. With policy space narrowing, several economies face a tighter fiscal-monetary mix, raising volatility in emerging-market capital flows.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>growth divergence</b> 增长分化</span>
+            <span class="vocab-item"><b>inflationary pressure</b> 通胀压力</span>
+            <span class="vocab-item"><b>policy space</b> 政策空间</span>
+            <span class="vocab-item"><b>capital flow</b> 资本流动</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>“韧性承压”意思是：全球经济还没倒，但支撑它的弹簧已经被压得很紧。增长靠少数引擎（AI 投资、部分服务业）拉着，通胀却因为能源与关税成本不肯退场。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）降息节奏可能慢于市场预期，债券收益率维持高位；中长期（3-10 年）若 AI 生产率红利兑现，可部分对冲人口与债务拖累，但分化会固化。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果“高利率 + 低增长”成为常态，资产定价逻辑将回归现金流质量，靠估值扩张驱动的市场风格会退潮，财政可持续性重新成为政治焦点。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026" target="_blank">IMF · World Economic Outlook, October 2026</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">标普全球 11 月展望：油价下行、央行加息与金融条件收紧三重夹击</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">标普全球《全球经济展望》指出，油价回落正在压低整体通胀，但部分央行仍在加息以压制服务价格，金融条件进一步收紧。能源出口国财政承压，进口国则获得成本红利，全球增长呈现明显的“能源再分配”特征。</p>
+
+      <div class="bilingual">
+        <p class="en-title">S&amp;P Global Economic Outlook: Falling Oil Prices, Rate Hikes and Tighter Financial Conditions</p>
+        <p class="en-summary">S&amp;P Global's November outlook examines how falling oil prices, central bank rate hikes, and tighter financial conditions will shape inflation and growth. Energy exporters face fiscal strain while importers gain a cost advantage.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>financial conditions</b> 金融条件</span>
+            <span class="vocab-item"><b>rate hike</b> 加息</span>
+            <span class="vocab-item"><b>fiscal strain</b> 财政压力</span>
+            <span class="vocab-item"><b>cost advantage</b> 成本优势</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>油价跌了，按理说通胀该降、央行该松。但这次不一样：服务价格黏性太强，央行不敢松，于是出现“能源通缩 + 服务通胀”的错位组合。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）航空、物流、化工等用能行业毛利改善；中长期（3-10 年）能源价格波动将更多由地缘与产能周期决定，财政依赖油气的国家面临结构性转型压力。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若低油价与高利率并存成为常态，全球资本会重新偏好“轻资产、高现金流”行业，重资产能源投资则需更长回报周期才能启动。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/global-economic-outlook-november-2026" target="_blank">S&amp;P Global · Global Economic Outlook, November 2026</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">世界经济论坛年度回顾：2026 金融三大主题——AI、冲突与资金成本</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">WEF 年末盘点指出，标普 500 全年上涨约 <span class="num-up">+8%</span>，IMF 预期全球增长回升，但驱动力高度集中于 AI 相关投资。与此同时地缘冲突推高避险需求，“资金成本”成为贯穿全年的定价主线，估值扩张与盈利兑现之间的张力在年末放大。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Top Finance Stories of 2026: AI, Conflict and the Cost of Money</p>
+        <p class="en-summary">The World Economic Forum's year-end review notes the S&amp;P 500 gained roughly 8% in 2026, with global growth supported largely by AI-related investment. Geopolitical conflict and the cost of capital remained the dominant pricing themes throughout the year.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>cost of money</b> 资金成本</span>
+            <span class="vocab-item"><b>valuation expansion</b> 估值扩张</span>
+            <span class="vocab-item"><b>safe-haven demand</b> 避险需求</span>
+            <span class="vocab-item"><b>earnings delivery</b> 盈利兑现</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>一句话概括 2026：市场涨了，但涨的理由很窄——主要靠 AI 叙事。资金成本高企意味着“讲故事”越来越贵，投资者开始要求看到真金白银。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）AI 资本开支能否转化为利润是核心分水岭；中长期（3-10 年）若生产率提升落地，市场集中度可能下降、盈利面扩大。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>如果 AI 红利只落在少数巨头手里，财富与就业分化会被放大；若扩散到中小企业，则可能带来一轮更广泛的盈利上行周期。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.weforum.org/stories/financial-and-monetary-systems/finance-stories-2026-ai-war-cost-money" target="_blank">World Economic Forum · Top finance stories of 2026</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        IMF 与 WEF 均认为 AI 相关投资将成为 2026-2027 年全球增长的主要引擎，标普 500 全年 <span class="num-up">+8%</span>，企业盈利仍有支撑，全球增长有望回升。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        标普全球警告金融条件持续收紧、部分央行仍在加息，服务通胀黏性超预期，政策空间被压缩，新兴市场资本流动波动加剧。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：宏观叙事正在从“能否软着陆”转向“在何种利率水平下软着陆”。AI 投资是增长的唯一亮点，但也让市场对单一主题过度依赖，一旦资本开支节奏放缓，估值回撤风险将被放大。</div>
+  </div>
+
+  <!-- 3. 人工智能 -->
+  <div class="section">
+    <h2 class="section-title">🤖 人工智能</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">Anthropic 于 12 月 21 日推出 Claude Opus 5.6 与 Claude Sonnet 5.6，形成“旗舰 + 高性价比”双线布局。Opus 面向复杂推理与长任务代理，Sonnet 主打成本效率，直接对标企业级部署需求，进一步压缩竞品在 <span class="num-key">agent</span> 场景的价格空间。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Anthropic Introduces Claude Opus 5.6 and Claude Sonnet 5.6</p>
+        <p class="en-summary">Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, pairing a flagship reasoning model with a cost-efficient tier. The dual-lineup targets enterprise agentic workloads and intensifies price competition in long-horizon task automation.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>flagship model</b> 旗舰模型</span>
+            <span class="vocab-item"><b>agentic workload</b> 智能体任务负载</span>
+            <span class="vocab-item"><b>cost efficiency</b> 成本效率</span>
+            <span class="vocab-item"><b>long-horizon task</b> 长程任务</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>“旗舰 + 轻量”双线就像同一家餐厅推出主厨菜单和商务套餐：一个拼上限，一个拼性价比。企业可以按任务难度分流，把贵模型只用在关键环节。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）企业 agent 部署成本下降，客服、代码、合规审查最先规模化；中长期（3-10 年）模型分层会成为标准架构，推理算力需求向“混合调度”演进。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当智能体像水电一样按需调用，企业内部的组织结构会围绕“人机编排”重写，中间管理层被压缩，决策链条显著变短。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.anthropic.com/news" target="_blank">Anthropic · Newsroom</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">OpenAI 推出 Voyager 计划，向企业与研究者开放前沿模型访问</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">OpenAI 宣布新项目 OpenAI Voyager，向企业与研究者开放前沿模型访问权限，将能力边界“带出实验室”。此举意在把前沿能力转化为可控的企业级产品，同时回应市场对“AI 使用加速、企业间差距拉大”的担忧。</p>
+
+      <div class="bilingual">
+        <p class="en-title">OpenAI Launches Voyager Program for Enterprises and Researchers</p>
+        <p class="en-summary">OpenAI introduced Voyager, a program granting companies and researchers access to frontier models beyond the lab. The initiative aims to convert frontier capability into governed enterprise products amid widening adoption gaps between firms.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>frontier model</b> 前沿模型</span>
+            <span class="vocab-item"><b>governed access</b> 受控访问</span>
+            <span class="vocab-item"><b>adoption gap</b> 采用差距</span>
+            <span class="vocab-item"><b>deployment</b> 部署</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>相当于给企业开了一条“通往实验室的专线”：不是公开 API，而是有门槛、有治理的前沿能力通道，重点是让大客户敢用、能用。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）金融、医药、制造业研发环节最先受益；中长期（3-10 年）前沿模型访问权可能成为企业竞争力的一部分，类似当年的“云优先”。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果前沿能力只对少数机构开放，AI 可能强化而非缩小企业差距——这是监管与产业政策必须直面的分配问题。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://openai.com/" target="_blank">OpenAI · Research &amp; Deployment</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Anthropic 指控中国 AI 实验室“挖掘”Claude：2.4 万虚假账户与蒸馏争议</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">Anthropic 指控 DeepSeek、Moonshot 与 MiniMax 利用约 <span class="num-key">24,000</span> 个虚假账户蒸馏 Claude 能力，事件发生在美方讨论 AI 芯片出口政策之际。该指控把“模型蒸馏”从技术问题推向合规与国家安全议题，可能影响后续出口管制与平台访问条款。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Anthropic Accuses Chinese AI Labs of Mining Claude as US Debates AI Chip Exports</p>
+        <p class="en-summary">Anthropic accused DeepSeek, Moonshot and MiniMax of using roughly 24,000 fake accounts to distill Claude's capabilities. The allegation lands as Washington debates AI chip export rules, pushing model distillation into compliance and national-security territory.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>model distillation</b> 模型蒸馏</span>
+            <span class="vocab-item"><b>fake account</b> 虚假账户</span>
+            <span class="vocab-item"><b>export control</b> 出口管制</span>
+            <span class="vocab-item"><b>terms of service</b> 服务条款</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>蒸馏就像“偷师”：用大量提问套取强模型的回答，再拿来训练自己的模型。用 <span class="num-key">24,000</span> 个假账号批量套取，性质就从“学习”变成了“违规采集”。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）平台会强化账号风控、水印与调用行为审计；中长期（3-10 年）可能出现模型输出溯源与授权许可制度，蒸馏合法性边界被立法明确。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若模型能力可被“溯源确权”，AI 产业会像音乐版权一样出现授权市场；反之若无法确权，头部实验室将更倾向闭源与本地部署。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://techcrunch.com/2026/02/23/anthropic-accuses-chinese-ai-labs-of-mining-claude-as-us-debates-ai-chip-exports/" target="_blank">TechCrunch · Anthropic accuses Chinese AI labs</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">国产大模型竞速：DeepSeek V5 传将冲击 10T 参数级，昇腾生态同步推进</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">业内传出 DeepSeek V5 或成为国产首个 <span class="num-key">10T</span> 参数级大模型，消息与 12 月 12 日昇腾开源软件大会上的华为表态相呼应。若属实，意味着国产模型在超大规模训练与国产算力协同上迈出关键一步，但参数规模与真实能力之间仍需基准验证。</p>
+
+      <div class="bilingual">
+        <p class="en-title">China's Model Race: DeepSeek V5 Rumored to Target 10-Trillion-Parameter Scale</p>
+        <p class="en-summary">Industry chatter suggests DeepSeek V5 could become China's first 10-trillion-parameter model, echoing Huawei statements at an Ascend open-source conference. If confirmed, it would mark progress in large-scale training on domestic compute, though capability still requires benchmark validation.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>parameter scale</b> 参数规模</span>
+            <span class="vocab-item"><b>domestic compute</b> 国产算力</span>
+            <span class="vocab-item"><b>benchmark validation</b> 基准验证</span>
+            <span class="vocab-item"><b>open-source ecosystem</b> 开源生态</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>参数量像“脑容量”，但脑容量大不等于聪明。真正要看的是训练效率、数据质量与推理成本，尤其是能否在国产芯片上稳定跑起来。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）国产算力与模型的协同优化是主线；中长期（3-10 年）若形成“芯片—框架—模型”闭环，中国 AI 产业链的抗外部冲击能力将显著提升。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果超大模型能在受限算力下高效训练，全球 AI 竞争将从“堆卡”转向“堆工程能力”，这对算力受限地区是结构性利好。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://x.com/AI_Parliament/status/2132028611654042001" target="_blank">X · AI议会</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        Anthropic 与 OpenAI 双线推进，模型能力与成本效率同步提升，企业级 agent 部署加速，AI 正从“演示”走向“生产”。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        蒸馏指控与出口管制争议升温，模型能力确权与跨境访问面临合规风险，中国实验室的外部技术路径可能被进一步收紧。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：AI 竞争正从“谁的模型更强”转向“谁能把模型安全地交付到企业”。能力、成本、合规三要素同时成为门槛，蒸馏争议则预示下一阶段的竞争焦点将是模型输出的确权与访问治理。</div>
+  </div>
+
+  <!-- 4. 硬科技 -->
+  <div class="section">
+    <h2 class="section-title">💻 科技 / 硬科技</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">半导体产业年末观察：AI 需求拉动与供应链重组并行</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">麦肯锡 12 月全球贸易更新指出，美国贸易进一步从中国转移，而 AI 需求持续攀升，美国贸易逆差在前 <span class="num-key">8</span> 个月收窄。半导体作为 AI 算力的物理载体，正同时承受需求扩张与地缘重组两股力量，产能布局向“友岸”扩散。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Semiconductor Outlook: AI Demand Meets Supply-Chain Realignment</p>
+        <p class="en-summary">McKinsey's December trade update shows US trade pivoting further from China while AI demand keeps climbing, with the US trade deficit narrowing in the first eight months. Semiconductors sit at the intersection of surging compute demand and geopolitical supply-chain realignment.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>trade deficit</b> 贸易逆差</span>
+            <span class="vocab-item"><b>supply-chain realignment</b> 供应链重组</span>
+            <span class="vocab-item"><b>friend-shoring</b> 友岸外包</span>
+            <span class="vocab-item"><b>compute demand</b> 算力需求</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>芯片是 AI 的“粮食”，但现在粮食要按政治地图重新分仓。需求端在涨，供给端却被迫分散建厂，短期效率下降、成本上升。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）先进封装与 HBM 等环节维持紧缺；中长期（3-10 年）多区域产能格局成型，芯片价格与交期波动性上升，本地化补贴成为常态。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若供应链彻底区域化，全球科技产品的成本结构会被永久改写，消费者最终为“安全溢价”买单。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates" target="_blank">McKinsey Global Institute · Geopolitics and the geometry of global trade</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子计算年末热度不减：基础定义与产业预期同步升温</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">年末权威条目与机构科普集中更新量子力学与量子信息基础内容，反映产业界对量子计算人才与概念普及的需求上升。当前阶段仍以纠错与比特稳定性为核心瓶颈，距离通用容错量子计算尚需多个技术代际。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Quantum Computing: Foundation Building Meets Rising Industry Expectations</p>
+        <p class="en-summary">Year-end updates to authoritative references on quantum mechanics and quantum information reflect growing industry demand for talent and conceptual literacy. Error correction and qubit stability remain the core bottlenecks before fault-tolerant quantum computing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>qubit</b> 量子比特</span>
+            <span class="vocab-item"><b>error correction</b> 纠错</span>
+            <span class="vocab-item"><b>fault tolerance</b> 容错</span>
+            <span class="vocab-item"><b>quantum advantage</b> 量子优势</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>量子比特像“极敏感的陀螺”，一碰就倒。纠错就是给它加一堆“备用陀螺”互相校验，代价是需要的比特数成倍增加。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）专用量子模拟在材料与药物筛选取得局部优势；中长期（3-10 年）容错量子计算若突破，将冲击密码学与优化类问题。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>一旦容错实现，现有加密体系需全面迁移，全球将迎来一轮“后量子密码”基础设施改造，规模堪比当年互联网协议升级。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/quantum" target="_blank">Britannica · Quantum</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">华为生态持续推进：ICT 基础设施与终端双线布局</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">华为年末继续围绕 ICT 基础设施与智能终端推进生态建设，Mate 系列支持北斗卫星消息等能力，强调“万物互联”。在算力与操作系统自主化背景下，华为生态的扩张节奏是观察中国硬科技自主可控程度的重要窗口。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Huawei Ecosystem: ICT Infrastructure and Smart Devices in Parallel</p>
+        <p class="en-summary">Huawei continues to expand its ICT infrastructure and smart-device ecosystem, with Mate-series satellite messaging capabilities highlighting connectivity ambitions. The pace of this ecosystem buildout is a key gauge of China's hardware and software self-reliance.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>ICT infrastructure</b> ICT 基础设施</span>
+            <span class="vocab-item"><b>satellite messaging</b> 卫星消息</span>
+            <span class="vocab-item"><b>self-reliance</b> 自主可控</span>
+            <span class="vocab-item"><b>ecosystem</b> 生态</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>华为在做的不只是卖设备，而是把“连接 + 算力 + 终端 + 系统”串成一套闭环，让开发者与用户都留在自己的生态里。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）国产算力集群与鸿蒙生态适配加速；中长期（3-10 年）若形成完整替代链条，中国在 ICT 领域的外部依赖将显著下降。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若全球形成两套并行技术标准，开发者将面临“一次开发、双栈适配”的成本，全球数字市场可能出现结构性分裂。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.huawei.com/cn/" target="_blank">华为官网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Starlink 被南非勒令停止运营：跨境卫星互联网合规趋严</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">SpaceX 收到南非正式不合规通知，此前南非用户以非法方式获取 Starlink 互联网服务。事件凸显卫星互联网在频谱许可与本地牌照上的合规摩擦，也预示各国对跨境通信服务的监管将更趋严格。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Starlink Ordered to Cease Operations in South Africa Over Licensing Compliance</p>
+        <p class="en-summary">SpaceX received a formal notice of non-compliance from South African authorities after residents obtained Starlink service illegally. The case highlights licensing and spectrum friction facing cross-border satellite internet providers.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>notice of non-compliance</b> 不合规通知</span>
+            <span class="vocab-item"><b>spectrum licensing</b> 频谱许可</span>
+            <span class="vocab-item"><b>cross-border service</b> 跨境服务</span>
+            <span class="vocab-item"><b>regulatory friction</b> 监管摩擦</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>卫星信号能“飞过国界”，但牌照不能。用户自己买设备接入，等于绕过了本地电信许可体系，监管自然要叫停。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）更多国家将出台卫星互联网本地落地要求；中长期（3-10 年）卫星与地面网络融合运营的牌照框架会逐步成型。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>如果卫星互联网实现全球合规覆盖，偏远地区的数字鸿沟有望大幅收窄，但数据主权与通信安全的博弈也会同步升级。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://mybroadband.co.za/news/broadband/677999-elon-musks-starlink-ordered-to-cease-operations-in-south-africa.html" target="_blank">MyBroadband · Starlink ordered to cease operations</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技的主线是“算力 + 连接 + 合规”。需求端由 AI 拉动，供给端被地缘重组，而卫星互联网等新形态则撞上各国牌照壁垒——技术可行性与监管许可之间的落差，将成为未来几年的主要摩擦点。</div>
+  </div>
+
+  <!-- 5. 材料科学 -->
+  <div class="section">
+    <h2 class="section-title">🔬 材料科学</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">牛津大学发现“打破太阳能基本规则”的新材料</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">牛津大学研究团队发现一种可突破太阳能转换基本限制的材料，相关成果于 12 月 2 日发布。若该机制可放大并稳定复现，将改变单结太阳能电池的效率天花板，为光伏与光电转换器件提供全新设计空间。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Oxford Scientists Discover a Material That Breaks a Fundamental Rule of Solar Energy</p>
+        <p class="en-summary">Researchers at the University of Oxford report a material that breaks a fundamental rule of solar energy conversion. If the mechanism can be scaled and stabilized, it could reset the efficiency ceiling for single-junction photovoltaics.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>efficiency ceiling</b> 效率天花板</span>
+            <span class="vocab-item"><b>photovoltaic</b> 光伏</span>
+            <span class="vocab-item"><b>single-junction</b> 单结</span>
+            <span class="vocab-item"><b>scale-up</b> 放大生产</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>传统太阳能电池有个“物理天花板”：一个光子最多产一个电子。这类新材料试图突破这个一对一限制，等于让每束光“多榨出一点电”。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）处于机理验证与器件演示阶段；中长期（3-10 年）若稳定性与成本过关，可用于叠层电池、建筑光伏与空间电源。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若光伏效率再上一个台阶，度电成本继续下降，能源转型的经济临界点会更早到来，化石能源的边际竞争力被进一步削弱。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.sciencedaily.com/releases/2026/12/261202080901.htm" target="_blank">ScienceDaily · University of Oxford</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">钙钛矿光伏 2026：效率突破 33%，稳定性成新主战场</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">2026 年钙钛矿太阳能电池效率纪录达 <span class="num-up">33%</span>，行业关注点从“冲效率”转向“保稳定”。《Nature》系列研究聚焦钙钛矿—有机叠层电池的反向偏压稳定性与深能级陷阱态调控，直指商业化最痛的衰减问题。</p>
+
+      <div class="bilingual">
+        <p class="en-title">Perovskite Photovoltaics 2026: 33% Efficiency and the Stability Turn</p>
+        <p class="en-summary">Perovskite solar cells reached a 33% efficiency record in 2026, shifting industry focus from efficiency gains to operational stability. Nature studies address reverse-bias stability and deep trap states in perovskite-organic tandem cells.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>perovskite</b> 钙钛矿</span>
+            <span class="vocab-item"><b>tandem cell</b> 叠层电池</span>
+            <span class="vocab-item"><b>trap state</b> 陷阱态</span>
+            <span class="vocab-item"><b>reverse bias</b> 反向偏压</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>钙钛矿像“天才少年”，效率冲得很快，但怕晒怕潮、容易退化。叠层电池就是把钙钛矿和有机材料叠起来，让不同波段的光各司其职。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）中试线与封装工艺是竞争焦点；中长期（3-10 年）若寿命达到 20 年以上，钙钛矿叠层有望进入主流电站市场。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>钙钛矿可做成柔性、半透明器件，未来建筑玻璃、车顶甚至背包都可能成为发电面，能源获取将“无处不在”。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/articles/s41578-026-00917-3" target="_blank">Nature Reviews Materials · The stability turn in perovskite photovoltaics</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">中国“十五五”新材料规划：高性能复合材料与碳纤维为重点方向</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">中国推进“十五五”新材料产业发展规划，聚焦高性能复合材料、高性能碳纤维与轻量化材料，配套《新材料中试平台建设指南（2024—2027 年）》推进成果转化。政策重点从“实验室突破”转向“中试放大与产业链配套”。</p>
+
+      <div class="bilingual">
+        <p class="en-title">China's 15th Five-Year Plan for New Materials: Composites and Carbon Fiber in Focus</p>
+        <p class="en-summary">China's new-materials plan for the 15th Five-Year period prioritizes high-performance composites, carbon fiber, and lightweight materials. Pilot-scale platform guidelines for 2024-2027 aim to bridge lab breakthroughs and industrial deployment.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>pilot-scale platform</b> 中试平台</span>
+            <span class="vocab-item"><b>carbon fiber</b> 碳纤维</span>
+            <span class="vocab-item"><b>lightweight material</b> 轻量化材料</span>
+            <span class="vocab-item"><b>industrial chain</b> 产业链</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中试平台是“从实验室到工厂”的中间站。很多新材料卡在放大环节：小样很好，批量就废。中试就是解决这个“放大失真”问题。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）航空航天、风电叶片、新能源汽车轻量化受益；中长期（3-10 年）若国产碳纤维成本继续下降，将在民用市场大规模替代金属结构件。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>当轻量化材料普及，交通工具能耗显著下降，物流与出行成本被重塑，材料成为碳中和的隐形基础设施。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://finance.sina.com.cn/roll/2025-11-14/doc-infxkany4486356.shtml" target="_blank">新浪财经 · “十五五”新材料产业发展规划</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学正从“追效率纪录”转向“解决稳定性与放大生产”。钙钛矿的 33% 效率与牛津的新机理是上限突破，中国的中试平台政策是下限保障——真正的产业胜负，取决于谁能把实验室数字变成十年后仍在发电的产品。</div>
+  </div>
+
+  <!-- 6. 中国政策与监管 -->
+  <div class="section">
+    <h2 class="section-title">🇨🇳 中国政策与监管</h2>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">国务院推进法治政府建设与数字政府：政务服务事项持续扩容</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">中国政府网就法治政府建设、依法行政与提升行政效能公开征求意见，同时国家政务服务平台已直通 <span class="num-key">43</span> 个部门、<span class="num-key">1391</span> 项政务服务事项，并覆盖 <span class="num-key">31</span> 个省级行政区与新疆生产建设兵团。数字政府建设进入“事项整合 + 效能考核”阶段。</p>
+
+      <div class="bilingual">
+        <p class="en-title">China Advances Rule-of-Law and Digital Government with Expanded Service Coverage</p>
+        <p class="en-summary">China's central government is soliciting public input on law-based administration and administrative efficiency. The national government service platform now links 43 departments and 1,391 service items across 31 provincial-level regions.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>rule-of-law government</b> 法治政府</span>
+            <span class="vocab-item"><b>administrative efficiency</b> 行政效能</span>
+            <span class="vocab-item"><b>digital government</b> 数字政府</span>
+            <span class="vocab-item"><b>public consultation</b> 公开征求意见</span>
+          </div>
+        </div>
+      </div>
+
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>把原来分散在各部门的办事入口，收进一个“总前台”。<span class="num-key">1391</span> 项事项集中上网，本质是让数据和流程跨部门流动，而不是让群众来回跑。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期（1-3 年）跨省通办与电子证照互认加速；中长期（3-10 年）政务数据与企业数据打通后，可支撑更精准的产业政策与信用监管。</p>
+          <p class="dl dl-vision"><span class="dl dl-label">🔮 畅想：</span>若政务数字化彻底打通，企业合规成本大幅下降，创业者面对的“制度摩擦”显著减少，营商环境的改善会直接体现在新设企业数量上。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">工信部推动新材料中试平台建设（2024—2027 年）落地</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">工信部围绕《新材料中试平台建设指南（2024—2027 年）》组织专家解读，推进重点领域新材料中试能力建设。政策指向明确：补齐“实验室到量产”之间的验证环节，降低新材料企业的试错成本与产业化风险。</p>
+
+      <div class="bilingual">
+        <p class="en-title">MIIT Advances New-Material Pilot Platforms for 2024-2027</p>
+        <p class="en-summary">China's Ministry of Industry and Information Technology is promoting pilot-scale platforms for new materials under its 2024-2027 guidelines. The policy targets the validation gap between laboratory results and mass production.</p>
+<footer><p>每日全球重要动态简报 · 由 DeepSeek AI 自动生成 · v2 深度解读版</p></footer>
+</body>
+</html>
