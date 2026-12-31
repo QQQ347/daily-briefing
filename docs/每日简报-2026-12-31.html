@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球动态每日简报 · 2026-12-31</title>
+<style>
+  body { margin: 0; padding: 0; background: #eceff3; font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif; color: #22262b; line-height: 1.7; }
+  .wrap { max-width: 860px; margin: 0 auto; background: #ffffff; padding: 0 0 30px 0; }
+  .header { background: #16233a; color: #ffffff; padding: 26px 28px; }
+  .header h1 { margin: 0 0 6px 0; font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+  .header .sub { font-size: 13px; color: #a9bcd6; font-weight: 400; }
+  .overview { margin: 22px 20px; padding: 18px 20px; background: #f2f6fb; border-left: 5px solid #2b5fa8; }
+  .overview h3 { margin: 0 0 10px 0; font-size: 17px; font-weight: 700; color: #1d3f70; }
+  .overview p { margin: 0 0 12px 0; font-size: 14px; color: #2c3947; }
+  .overview-tags { }
+  .overview-tag { display: inline-block; background: #ffffff; border: 1px solid #b9cbe3; color: #1d3f70; font-size: 12px; padding: 3px 9px; margin: 0 6px 6px 0; border-radius: 3px; font-weight: 600; }
+  .section { margin: 0 20px 26px 20px; }
+  .section-title { font-size: 18px; font-weight: 700; color: #16233a; padding: 8px 0 8px 0; border-bottom: 2px solid #16233a; margin-bottom: 16px; }
+  .item { border: 1px solid #dfe4ea; padding: 14px 16px; margin-bottom: 16px; background: #ffffff; }
+  .item-header { margin-bottom: 8px; }
+  .item-title { font-size: 16px; font-weight: 700; color: #16233a; display: inline; }
+  .stars { color: #e0a800; font-size: 13px; margin-left: 6px; }
+  .impact { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 3px; margin-left: 6px; vertical-align: middle; }
+  .impact-high { background: #fde2e2; color: #b01c1c; border: 1px solid #f0b3b3; }
+  .impact-med { background: #fff3d6; color: #946200; border: 1px solid #efd59a; }
+  .impact-low { background: #e6f0e6; color: #2c6b2c; border: 1px solid #b6d5b6; }
+  .risk-red { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; margin-left: 6px; background: #fde2e2; color: #b01c1c; border-radius: 3px; }
+  .risk-yellow { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; margin-left: 6px; background: #fff3d6; color: #946200; border-radius: 3px; }
+  .item-summary { font-size: 14px; color: #2c3947; margin: 0 0 12px 0; }
+  .num-up { color: #1c7a3c; font-weight: 700; }
+  .num-down { color: #b01c1c; font-weight: 700; }
+  .num-key { color: #1d3f70; font-weight: 700; }
+  .bilingual { background: #f7f9fc; border: 1px dashed #c3d2e5; padding: 12px 14px; margin-bottom: 12px; }
+  .en-title { font-size: 14px; font-weight: 700; color: #1d3f70; margin: 0 0 6px 0; }
+  .en-summary { font-size: 13px; color: #3a4757; margin: 0 0 10px 0; }
+  .vocab-card { background: #ffffff; border: 1px solid #dbe3ee; padding: 9px 11px; }
+  .vocab-title { font-size: 12px; font-weight: 700; color: #1d3f70; margin-bottom: 6px; }
+  .vocab-item { display: inline-block; font-size: 12px; color: #3a4757; background: #f2f6fb; border: 1px solid #dbe3ee; padding: 2px 7px; margin: 0 5px 5px 0; border-radius: 3px; }
+  .vocab-item b { color: #16233a; }
+  .compare-box { margin: 0 0 14px 0; }
+  .compare-side { display: inline-block; width: 47%; vertical-align: top; padding: 10px 12px; font-size: 13px; box-sizing: border-box; }
+  .compare-bull { background: #eef7ee; border-left: 4px solid #1c7a3c; margin-right: 2%; }
+  .compare-bear { background: #fbeeee; border-left: 4px solid #b01c1c; }
+  .compare-label { font-size: 12px; font-weight: 700; margin-bottom: 5px; color: #16233a; }
+  .deepdive { border: 1px solid #dfe4ea; background: #fafbfd; padding: 9px 12px; margin-bottom: 10px; }
+  .deepdive summary { font-size: 13px; font-weight: 700; color: #1d3f70; cursor: pointer; }
+  .deepdive-content { margin-top: 10px; }
+  .dl { font-size: 13px; color: #2c3947; margin: 0 0 9px 0; }
+  .dl-label { font-weight: 700; color: #16233a; }
+  .item-source { font-size: 12px; color: #6b7684; margin: 0; }
+  .item-source a { color: #2b5fa8; text-decoration: none; }
+  .trend-comment { background: #fffaf0; border-left: 4px solid #e0a800; padding: 10px 14px; font-size: 13px; color: #4a3c1a; margin-bottom: 6px; }
+  .timeline { margin: 0 20px 24px 20px; padding: 16px 18px; background: #f2f6fb; border: 1px solid #c3d2e5; }
+  .timeline h4 { margin: 0 0 12px 0; font-size: 15px; font-weight: 700; color: #1d3f70; }
+  .timeline-item { font-size: 13px; color: #2c3947; padding: 6px 0; border-bottom: 1px dotted #c3d2e5; }
+  .timeline-date { display: inline-block; font-weight: 700; color: #b01c1c; background: #ffffff; border: 1px solid #efd59a; padding: 1px 8px; margin-right: 10px; border-radius: 3px; font-size: 12px; }
+  .footer { margin: 0 20px; padding: 14px 0 0 0; border-top: 1px solid #dfe4ea; font-size: 12px; color: #8a94a2; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <h1>全球动态每日简报</h1>
+    <div class="sub">2026 年 12 月 31 日 · 年末收官版 · 生命科学 / 经济金融 / AI / 硬科技 / 材料 / 中国政策 / 地缘</div>
+  </div>
+
+  <div class="overview">
+    <h3>🧠 今日综述</h3>
+    <p>年末收官日，信息面呈现"结构分化"：AI 叙事从模型竞赛转向企业级渗透，OpenAI 推出 OpenAI Voyager 向外输出前沿能力，而 DeepSeek 以开源路线持续压低成本曲线；金融端美元走强、人民币中间价承压，市场对美联储未来一年升息的预期正在重塑汇率与资本流向；硬科技与材料领域仍以基础研究蓄势为主，中国在车规半导体与新能源车产业链的垂直整合加速。整体风向：技术端积极，货币端偏紧，地缘与出口管制风险持续累积。</p>
+    <div class="overview-tags">
+      <span class="overview-tag">🤖 AI企业化渗透</span>
+      <span class="overview-tag">💱 美元走强</span>
+      <span class="overview-tag">🔴 芯片出口管制</span>
+      <span class="overview-tag">🚗 中国车规半导体</span>
+      <span class="overview-tag">🧬 基因与队列研究</span>
+    </div>
+  </div>
+
+  <!-- 板块 1 生命科学 -->
+  <div class="section">
+    <div class="section-title">🧬 生命科学 / 医学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Nature 刊发超 <span class="num-key">8 万</span> 名儿童全国性前瞻出生队列研究</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">《Nature》最新研究文章披露一项覆盖 <span class="num-key">80,000</span> 名以上儿童的全国性前瞻性出生队列，样本规模与随访时长均属国际罕见。此类队列是解析基因—环境交互、儿童期疾病起源的核心基础设施，将为未来 <span class="num-key">10 年</span> 的儿科与慢病研究提供底层数据资产。</p>
+      <div class="bilingual">
+        <p class="en-title">Nationwide Prospective Birth Cohort of Over 80,000 Children Published in Nature</p>
+        <p class="en-summary">Nature has published a nationwide prospective birth cohort tracking more than 80,000 children, a scale rarely matched in pediatric epidemiology. Such cohorts are foundational infrastructure for disentangling gene-environment interactions and the developmental origins of disease.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>prospective cohort</b> 前瞻性队列</span>
+            <span class="vocab-item"><b>birth cohort</b> 出生队列</span>
+            <span class="vocab-item"><b>gene-environment interaction</b> 基因—环境交互</span>
+            <span class="vocab-item"><b>longitudinal follow-up</b> 纵向随访</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>出生队列就像给一整代孩子建一份"健康成长档案"——从出生起持续记录环境、饮食、基因与疾病数据。8 万人的规模意味着统计效力足以捕捉罕见暴露与慢病的微弱关联，突破点在于"全国性"带来的地域与人群多样性。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 年）可支撑儿童哮喘、过敏、肥胖的早期风险预测模型；中长期（3-10 年）将成为药物靶点验证与疫苗安全性评价的公共底座，并催生"队列即服务"的数据授权商业模式。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若队列数据与电子病历、可穿戴设备打通，未来儿童体检可能直接输出"个体化风险曲线"，慢病预防从治疗前移到出生前。伦理上则必须回答：谁拥有这 8 万人的一生数据？</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Nature 结构生物学：Ni(I)-甲基辅酶 M 还原酶揭示水介导的辅因子重排</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">《Nature》刊出 Ni(I)-methyl-coenzyme M reductase 的结构研究，发现水分子介导的辅因子重排机制，直接触及产甲烷古菌能量代谢的核心催化环节。该发现为理解甲烷生成与碳循环提供了原子级证据，也为设计仿生催化剂、干预温室气体排放提供结构模板。</p>
+      <div class="bilingual">
+        <p class="en-title">Structural Studies Reveal Water-Mediated Cofactor Rearrangements in Ni(I)-MCR</p>
+        <p class="en-summary">Structural studies of Ni(I)-methyl-coenzyme M reductase uncover water-mediated cofactor rearrangements that trigger catalysis. The work offers atomic-level insight into methanogenesis and a template for biomimetic catalyst design.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>cofactor</b> 辅因子</span>
+            <span class="vocab-item"><b>rearrangement</b> 重排</span>
+            <span class="vocab-item"><b>methanogenesis</b> 产甲烷作用</span>
+            <span class="vocab-item"><b>catalytic mechanism</b> 催化机制</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>产甲烷古菌靠 MCR 酶把简单碳化合物变成甲烷，是地球上最强的"制甲烷工厂"。这次研究相当于拍到了工厂流水线上水分子如何"扳动开关"的高清特写。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期可用于甲烷抑制剂研发（反刍动物减排、废弃物处理）；中长期或指导仿生催化剂，实现温和条件下的甲烷定向转化，服务于碳捕集与利用。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若能精准"关掉"或"接管"这条反应链，农业与垃圾填埋场的甲烷排放可能被大幅压低，全球温室气体账本将被重写。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.nature.com/nature/research-articles" target="_blank">Nature Research Articles</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">基因定义持续扩展：非编码转录本纳入"基因"范畴</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">权威工具书与学术数据库对"gene"的定义正在从"蛋白质编码序列"扩展为"被转录的 DNA 序列"，明确纳入不编码蛋白的转录本。这一概念更新将影响基因组注释、罕见病变异解读与药物靶点筛选的标准口径，属于基础但影响面广的范式微调。</p>
+      <div class="bilingual">
+        <p class="en-title">The Definition of a Gene Broadens to Include Non-Coding Transcripts</p>
+        <p class="en-summary">Reference works increasingly define a gene as any transcribed DNA sequence, explicitly including non-protein-coding transcripts. The shift reshapes genome annotation standards and variant interpretation in rare-disease diagnostics.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>non-coding RNA</b> 非编码 RNA</span>
+            <span class="vocab-item"><b>genome annotation</b> 基因组注释</span>
+            <span class="vocab-item"><b>locus</b> 基因座</span>
+            <span class="vocab-item"><b>variant interpretation</b> 变异解读</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去教科书说"基因是编码蛋白质的片段"，如今更准确的说法是"凡是被转录出来的 DNA 片段都算基因"。就像过去只把"成品车间"算工厂，现在把"设计稿和调度室"也算进去。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期影响基因检测报告的注释口径；中长期将推动 lncRNA、miRNA 类药物靶点进入主流研发管线。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当"非编码"部分被正式承认为基因，人类对遗传信息的理解将从"蓝图"升级为"完整操作系统"，大量此前被视为"垃圾 DNA"的区域将被重新估值。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/gene" target="_blank">Britannica · Gene</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：生命科学今日以"基础数据与结构机制"为主线——超 8 万人的全国出生队列补齐了人群层面的证据底座，Ni(I)-MCR 结构研究补上了分子层面的机制拼图，而"基因"定义的扩展则提示概念框架正在松动。三者叠加，指向一个共同方向：生命科学正从"单点发现"转向"基础设施化"，谁掌握队列、结构与注释标准，谁就掌握未来十年的靶点话语权。</div>
+  </div>
+
+  <!-- 板块 2 经济金融 -->
+  <div class="section">
+    <div class="section-title">💰 经济 / 金融</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美元走强叠加升息预期，人民币汇率承压</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">受美元走强及市场预期美联储未来 <span class="num-key">一年</span> 内升息拖累，人民币汇率中间价与离岸价同步承压；同时芯片出口限制与对古巴军事打击担忧压制风险偏好。参考汇率显示 <span class="num-key">1,000 美元</span> 约兑 <span class="num-key">6,662.55 人民币</span>，年内波动区间成为跨境资本流动的关键变量。</p>
+      <div class="bilingual">
+        <p class="en-title">Dollar Strength and Rate-Hike Expectations Weigh on the Yuan</p>
+        <p class="en-summary">A firmer dollar and expectations of Fed rate hikes over the coming year are pressuring the yuan, with risk appetite further dampened by chip export restrictions and geopolitical concerns. The central parity and offshore rates have both come under strain.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>central parity rate</b> 中间价</span>
+            <span class="vocab-item"><b>offshore yuan</b> 离岸人民币</span>
+            <span class="vocab-item"><b>risk appetite</b> 风险偏好</span>
+            <span class="vocab-item"><b>capital outflow</b> 资本外流</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>汇率像两国货币之间的"天平"。美联储若升息，美元存款收益更高，资金自然往美元跑，天平就向美元倾斜，人民币相对变"轻"。芯片管制与地缘摩擦则给天平加了额外砝码。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-3 个月）中间价管理工具与外汇存款准备金率仍是主要稳定手段；中期看，出口结汇需求与外资回流节奏将决定波动幅度。企业层面，出口商与美元债发行人的对冲需求将显著上升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若美元强势周期延续数年，全球贸易结算多元化、本币互换网络扩容将加速，跨境支付基础设施可能迎来一轮重构。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://finance.sina.com.cn/money/forex/hq/USDCNY.shtml" target="_blank">新浪财经 · 美元兑人民币</a> / <a href="https://www.safe.gov.cn/safe/rmbhlzjj/" target="_blank">国家外汇管理局</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美股年末收官：全球市场数据平台进入休市窗口</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">年末最后一个交易日，美股主要指数进入收官定价阶段，市场关注 <span class="num-key">Q4</span> 财报季前的盈利预期修正。华尔街机构普遍提示，明年 <span class="num-key">Q1</span> 的利率路径与科技资本开支节奏将决定指数能否延续强势。</p>
+      <div class="bilingual">
+        <p class="en-title">U.S. Equities Close the Year With Rate Path and AI Capex in Focus</p>
+        <p class="en-summary">On the final trading day of the year, investors are positioning around earnings revisions ahead of the Q4 reporting season. Analysts flag the rate path and technology capital expenditure as the two swing factors for Q1.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>year-end positioning</b> 年末仓位调整</span>
+            <span class="vocab-item"><b>earnings revision</b> 盈利预期修正</span>
+            <span class="vocab-item"><b>capital expenditure</b> 资本开支</span>
+            <span class="vocab-item"><b>reporting season</b> 财报季</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>年末最后一天的市场，更像是"结账日"而非"交易日"——机构锁定全年收益、调整仓位，为明年一月的财报季腾出空间。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期看，若 Q4 财报季科技巨头资本开支指引继续上修，AI 相关板块仍是资金主战场；若利率预期继续上行，估值敏感的成长股将首先承压。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若 AI 资本开支在数年内形成"新基建周期"，美股指数结构将从消费主导进一步转向算力与能源主导。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://finance.yahoo.com/" target="_blank">Yahoo Finance</a> / <a href="https://www.marketwatch.com/" target="_blank">MarketWatch</a></p>
+    </div>
+
+    <div class="compare-box">
+      <div class="compare-side compare-bull">
+        <div class="compare-label">📈 乐观方</div>
+        AI 资本开支与企业级渗透仍在加速，OpenAI 等头部机构明确表示"AI 使用正在加速"，科技盈利周期尚未见顶，指数具备结构性上行基础。
+      </div>
+      <div class="compare-side compare-bear">
+        <div class="compare-label">📉 悲观方</div>
+        美元走强叠加升息预期，压缩估值空间；芯片出口管制与地缘摩擦抬升风险溢价，跨境资金流向美元资产，新兴市场与人民币资产承压。
+      </div>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：金融端的核心矛盾已从"增长是否够强"转为"利率是否更高"。美元走强与升息预期共同压低了全球风险溢价容忍度，而 AI 资本开支又提供了唯一明确的盈利抓手。这种"高利率 + 高资本开支"的组合，意味着资金将更集中地流向少数确定性资产，中小市值与高杠杆主体的融资环境将持续收紧。</div>
+  </div>
+
+  <!-- 板块 3 人工智能 -->
+  <div class="section">
+    <div class="section-title">🤖 人工智能</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">OpenAI 推出 Voyager 计划：向企业开放前沿模型能力</span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+      </div>
+      <p class="item-summary">OpenAI 宣布推出新项目 OpenAI Voyager，让企业与研究者获得实验室之外的前沿模型访问权限。官方同时指出"AI 使用正在加速，企业之间的差距也在扩大"，标志着竞争重心从"谁有模型"转向"谁能把模型嵌入业务流程"。</p>
+      <div class="bilingual">
+        <p class="en-title">OpenAI Launches Voyager Program to Extend Frontier Models Beyond the Lab</p>
+        <p class="en-summary">OpenAI has introduced Voyager, a program granting companies and researchers access to frontier capabilities beyond its own lab. The company argues AI adoption is accelerating while the gap between leading and lagging firms widens.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>frontier model</b> 前沿模型</span>
+            <span class="vocab-item"><b>enterprise adoption</b> 企业级采用</span>
+            <span class="vocab-item"><b>deployment</b> 部署</span>
+            <span class="vocab-item"><b>productivity gap</b> 生产率差距</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去前沿模型像"实验室里的原型机"，只有少数人能用；Voyager 相当于开了一条"企业试驾车通道"，让公司直接在前沿能力上做业务实验。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1 年内）将催生一批基于前沿模型的垂直 SaaS；中期看，模型厂商的收入结构将从 API 调用费转向"能力订阅 + 落地服务"组合，企业内部的 AI 组织架构也将随之重组。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若前沿能力被广泛外溢，行业壁垒将从"模型独占"转为"数据与流程独占"，中小企业有机会借外部能力完成一次"跳级式"数字化。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://openai.com/" target="_blank">OpenAI</a> / <a href="https://x.com/OpenAI" target="_blank">OpenAI on X</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">DeepSeek 持续开源路线：47 个仓库构建开放生态</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">DeepSeek 在 GitHub 上已维护 <span class="num-key">47</span> 个仓库，持续以开源方式发布模型与工具链，并同步提供 API 平台与移动端应用。其由量化机构 High-Flyer 出资、总部位于杭州，代表"中国开源模型 + 低成本推理"这一路线正在形成稳定供给。</p>
+      <div class="bilingual">
+        <p class="en-title">DeepSeek Sustains Open-Source Strategy With 47 Public Repositories</p>
+        <p class="en-summary">DeepSeek maintains 47 public repositories on GitHub, releasing models and toolchains under open licenses alongside an API platform. Backed by the hedge fund High-Flyer and based in Hangzhou, it anchors China's low-cost open-model supply.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>open-source</b> 开源</span>
+            <span class="vocab-item"><b>inference cost</b> 推理成本</span>
+            <span class="vocab-item"><b>model weights</b> 模型权重</span>
+            <span class="vocab-item"><b>toolchain</b> 工具链</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>闭源模型像"只卖成品的餐厅"，开源模型则是"公开菜谱"。DeepSeek 把菜谱公开，任何人都能自己开火，这让全球开发者有了不依赖单一供应商的选择。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期将压低行业 API 定价，加速中小企业的 AI 采用；中长期看，开源生态可能成为国产算力适配、行业微调的主要载体。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若开源模型能力逼近闭源前沿，AI 的"基础设施化"将真正完成——模型像水电一样廉价可得，竞争焦点彻底转向应用与数据。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://github.com/deepseek-ai" target="_blank">DeepSeek · GitHub</a> / <a href="https://www.deepseek.com/" target="_blank">DeepSeek</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">GitHub Copilot 多模型托管架构：模型供给走向"可替换"</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">GitHub 官方文档说明 Copilot 可调用多种 AI 模型并按用途托管，包括 OpenAI 系列模型。这一"模型可插拔"架构意味着开发者工具层已把模型视为可替换组件，供应方竞争的焦点转向调用成本与延迟。</p>
+      <div class="bilingual">
+        <p class="en-title">GitHub Copilot Adopts Multi-Model Hosting, Making Model Choice Swappable</p>
+        <p class="en-summary">GitHub documents that Copilot can use a variety of AI models with differentiated hosting. Treating models as pluggable components shifts competition toward cost per call and latency rather than raw capability alone.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>model hosting</b> 模型托管</span>
+            <span class="vocab-item"><b>pluggable architecture</b> 可插拔架构</span>
+            <span class="vocab-item"><b>latency</b> 延迟</span>
+            <span class="vocab-item"><b>vendor lock-in</b> 供应商锁定</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>就像手机能换 SIM 卡，Copilot 把"模型"变成了可替换的卡槽。哪个模型便宜、快、准，就切到哪个。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期将削弱单一模型厂商的议价能力；中长期看，模型路由（router）与评测基准将成为新的关键技术层。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>未来开发者可能根本不知道背后用的是哪个模型——模型彻底隐身，成为像带宽一样被静默优化的资源。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://docs.github.com/en/copilot/reference/ai-models/model-hosting" target="_blank">GitHub Docs · Model Hosting</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：AI 板块今日呈现清晰的三层结构——顶层是 OpenAI 通过 Voyager 把前沿能力"外溢"到企业场景，中层是 DeepSeek 以开源压低成本曲线，底层是 GitHub 等工具平台把模型做成可插拔组件。三层叠加意味着：模型本身正在"商品化"，真正稀缺的是落地场景、数据资产与工程化能力。企业间的 AI 差距，将更多由组织能力而非模型选型决定。</div>
+  </div>
+
+  <!-- 板块 4 硬科技 -->
+  <div class="section">
+    <div class="section-title">💻 科技 / 硬科技</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">芯片出口限制持续发酵，半导体供应链再承压</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">市场消息显示，芯片出口限制仍是压制风险偏好的核心变量之一，与美元走强形成叠加效应。半导体作为电导率介于导体与绝缘体之间的基础材料，其设备与设计工具的可获得性直接决定算力扩张速度，管制升级将迫使供应链加速区域化重构。</p>
+      <div class="bilingual">
+        <p class="en-title">Chip Export Restrictions Continue to Reshape Semiconductor Supply Chains</p>
+        <p class="en-summary">Export restrictions on advanced chips remain a dominant drag on market sentiment, compounding dollar strength. Because semiconductors underpin all computing, constrained access to equipment and design tools directly caps compute expansion.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>export control</b> 出口管制</span>
+            <span class="vocab-item"><b>supply chain regionalization</b> 供应链区域化</span>
+            <span class="vocab-item"><b>design tool</b> 设计工具</span>
+            <span class="vocab-item"><b>compute capacity</b> 算力容量</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>半导体是所有电子设备的"开关材料"——既能导电又能绝缘，靠这种"两副面孔"实现逻辑运算。出口管制相当于限制"开关工厂"的关键设备和图纸外流。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期（1-2 年）将推高区域内替代产线的资本开支，成熟制程扩产加速；中长期看，全球可能形成两套并行的设备—材料—设计工具生态，重复投资与效率损失不可避免。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若分裂长期化，全球算力成本将系统性上升，"算力主权"会成为国家战略的核心指标，芯片从商品变为战略物资。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.ibm.com/think/topics/semiconductors" target="_blank">IBM · What is a Semiconductor</a> / <a href="https://finance.sina.com.cn/money/forex/hq/USDCNY.shtml" target="_blank">新浪财经</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">华为以 ICT 基础设施 + 智能终端双轮推进"万物互联"</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">华为官网重申其全球领先 ICT 基础设施与智能终端提供商定位，业务覆盖通信网络、计算、云与终端。其 Mate 系列已支持北斗卫星消息功能，需在空旷无遮蔽环境使用，显示消费终端正把卫星通信作为差异化能力下沉。</p>
+      <div class="bilingual">
+        <p class="en-title">Huawei Advances an ICT Infrastructure Plus Smart Device Dual-Engine Strategy</p>
+        <p class="en-summary">Huawei reiterates its position as a leading global ICT infrastructure and smart device provider. Its Mate series supports BeiDou satellite messaging, pushing satellite connectivity into mainstream consumer handsets.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>ICT infrastructure</b> ICT 基础设施</span>
+            <span class="vocab-item"><b>satellite messaging</b> 卫星消息</span>
+            <span class="vocab-item"><b>smart device ecosystem</b> 智能终端生态</span>
+            <span class="vocab-item"><b>connectivity</b> 连接能力</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>华为同时做"路"（通信网络）和"车"（手机、穿戴、汽车），形成从基础设施到终端体验的闭环。卫星消息相当于给手机装了"没有基站也能发短信"的保险。</p>
+          <p class="dl dl-prospect"><span class="dl dl-prospect">📈 前景：</span>短期卫星通信将成为高端机标配；中长期看，天地一体化网络若与车联网、应急通信结合，将在户外、海洋、灾害场景形成刚需市场。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当卫星直连成为默认能力，"无信号"将变成历史词汇，偏远地区与极端环境下的信息可达性被彻底改写。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.huawei.com/cn/" target="_blank">华为官网</a> / <a href="https://consumer.huawei.com/cn/phones/" target="_blank">华为手机</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">量子信息基础概念持续普及：从"离散能量包"到算力范式</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">权威百科与词典持续更新对 quantum（量子）的定义——能量、电荷、角动量等物理量的最小离散单位。量子力学可描述经典物理无法解释的系统，这一基础概念的普及为量子计算、量子通信的公众理解与人才储备提供支撑。</p>
+      <div class="bilingual">
+        <p class="en-title">Quantum Fundamentals: From Discrete Energy Packets to a New Computing Paradigm</p>
+        <p class="en-summary">Reference sources continue to refine the definition of a quantum as the minimum discrete unit of energy, charge or angular momentum. Quantum mechanics describes systems beyond classical physics, underpinning quantum computing and communication.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>quantum</b> 量子</span>
+            <span class="vocab-item"><b>discrete unit</b> 离散单位</span>
+            <span class="vocab-item"><b>superposition</b> 叠加态</span>
+            <span class="vocab-item"><b>quantum mechanics</b> 量子力学</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>经典世界里能量像"连续的水流"，量子世界里能量像"一勺一勺的量杯"——只能整勺取用，这就是"量子化"。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期量子计算仍以专用场景（材料模拟、优化）为主；中长期若纠错能力突破，将在密码学、药物设计领域形成颠覆性影响。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若容错量子计算机落地，现有公钥加密体系将面临重写，全球网络安全基础设施需要一次"换锁"级别的升级。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/quantum" target="_blank">Britannica · Quantum</a> / <a href="https://en.wikipedia.org/wiki/Quantum_mechanics" target="_blank">Wikipedia · Quantum Mechanics</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">网络基础设施运维痛点凸显：千兆链路实测仅 10 Mbit</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">技术社区高频讨论显示，千兆路由器与千兆网卡组合下实测速率被锁定在 <span class="num-down">10 Mbit</span> 的情况并不罕见，涉及协商模式、驱动与线序等多重因素。此类"最后一米"问题在企业内网与边缘算力节点部署中造成的实际带宽损失不容低估。</p>
+      <div class="bilingual">
+        <p class="en-title">Gigabit Links Stuck at 10 Mbit: The Persistent Last-Mile Bottleneck</p>
+        <p class="en-summary">Users report gigabit routers and NICs negotiating down to 10 Mbit, traced to auto-negotiation, drivers and cabling. Such last-mile bottlenecks quietly erode effective bandwidth in enterprise and edge deployments.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>auto-negotiation</b> 自动协商</span>
+            <span class="vocab-item"><b>throughput</b> 吞吐量</span>
+            <span class="vocab-item"><b>network interface card</b> 网卡</span>
+            <span class="vocab-item"><b>bottleneck</b> 瓶颈</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>就像高速公路修好了，但收费站只开一个人工窗口——硬件标称千兆，实际协商到 10M，速度差 <span class="num-key">100 倍</span>。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期靠运维排查与自动化检测工具解决；中长期看，AI 集群与边缘节点的部署将把网络健康度监测纳入标准运维流程。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若网络自诊断成为默认能力，"网速慢"这类模糊抱怨将被精确定位到具体端口与线缆，运维从经验驱动转为数据驱动。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://superuser.com/questions/1163116/how-to-fix-ethernet-speed-being-stuck-at-10-mbit-in-win10" target="_blank">Super User · Ethernet Speed Stuck at 10 Mbit</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：硬科技今日呈现"强约束 + 强替代"的双重特征。出口管制构成外部强约束，迫使供应链区域化；华为等中国厂商则在 ICT 基础设施与终端上推进纵向整合，寻找替代路径。与此同时，量子与网络基础设施的讨论提醒我们：真正的算力瓶颈往往不在最前沿，而在基础连接与底层可靠性上。</div>
+  </div>
+
+  <!-- 板块 5 材料科学 -->
+  <div class="section">
+    <div class="section-title">🔬 材料科学</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">半导体材料本征特性再受关注：电导率可调是算力物理基础</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">权威资料重申半导体是电导率介于导体与绝缘体之间的晶体固体，其导电性可通过掺杂、温度与电场调控。绝大多数芯片与晶体管依赖这一可调特性，材料层面的掺杂精度与界面控制直接决定 <span class="num-key">2nm</span> 及以下节点的良率与功耗表现。</p>
+      <div class="bilingual">
+        <p class="en-title">Tunable Conductivity: The Physical Foundation of Semiconductor Scaling</p>
+        <p class="en-summary">Semiconductors are crystalline solids whose conductivity sits between conductors and insulators and can be tuned by doping, temperature and field. Doping precision and interface control now determine yield and power at advanced nodes.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>doping</b> 掺杂</span>
+            <span class="vocab-item"><b>crystalline solid</b> 晶体固体</span>
+            <span class="vocab-item"><b>interface control</b> 界面控制</span>
+            <span class="vocab-item"><b>yield</b> 良率</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>半导体像"可调亮度的灯"——掺入不同杂质、施加不同电压，就能在导电与绝缘之间切换，这正是晶体管开关的原理。</p>
+          <p class="dl dl-prospect"><span class="dl dl-prospect">📈 前景：</span>短期看，先进节点的竞争将集中在原子级掺杂与新型沟道材料（如二维材料）；中长期看，宽禁带材料在电力电子与车规领域将继续替代硅基器件。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若原子级制造能力成熟，材料设计将从"试错"转为"按需定制"，芯片性能提升不再只靠缩小尺寸，而是靠"换材料"。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.britannica.com/science/semiconductor" target="_blank">Britannica · Semiconductor</a> / <a href="https://www.techtarget.com/whatis/definition/semiconductor" target="_blank">TechTarget</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">电气工程材料规范更新：刚性金属导管标准 ANSI C80.1-2020 与 UL 651 第 8 版</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">电气施工材料标准持续更新：ANSI C80.1-2020 规定电气刚性钢导管作为线缆通道的要求，UL 651 第 <span class="num-key">8</span> 版（<span class="num-key">2011</span> 版，<span class="num-key">2026</span> 年修订）覆盖 Schedule 40/80 及 EB、A 型导管与接头。数据中心与新能源项目的电气材料合规性要求随之收紧。</p>
+      <div class="bilingual">
+        <p class="en-title">Electrical Conduit Standards Updated: ANSI C80.1-2020 and UL 651 Edition 8</p>
+        <p class="en-summary">ANSI C80.1-2020 specifies requirements for electrical rigid steel conduit used as a raceway. UL 651 Edition 8 covers Schedule 40 and 80 as well as Type EB and A conduit and fittings, tightening compliance for data center and energy projects.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>conduit</b> 导管</span>
+            <span class="vocab-item"><b>raceway</b> 线管通道</span>
+            <span class="vocab-item"><b>rigid steel conduit</b> 刚性钢导管</span>
+            <span class="vocab-item"><b>compliance</b> 合规性</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>导管就是电线的"保护壳"。标准规定了壳的壁厚、材质与接头要求，避免线缆在物理损伤环境下出问题。</p>
+          <p class="dl dl-prospect"><span class="dl-label">📈 前景：</span>短期影响数据中心、光伏与储能项目的材料选型与验收；中长期看，随着高功率密度机柜普及，电气材料的耐火与散热要求会继续提升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若标准与数字化验收结合，材料合规将可被扫码追溯，工程质量的"黑箱"部分将大幅缩小。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://blog.ansi.org/ansi/ansi-c80-1-2020-electric-rigid-steel-conduit/" target="_blank">ANSI Blog</a> / <a href="https://webstore.ansi.org/standards/ul/ul651ed20112026" target="_blank">ANSI Webstore · UL 651</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">能源材料侧信号：美国燃油价格搜索量累计超 9 亿次</span>
+        <span class="stars">⭐⭐⭐</span>
+        <span class="impact impact-low">冲击：Low</span>
+      </div>
+      <p class="item-summary">燃油价格平台 GasBuddy 披露其累计完成超 <span class="num-key">9 亿</span> 次搜索，并称已为用户节省超过 <span class="num-up">31 亿美元</span>。高频油价查询数据可作为消费端能源成本压力的实时代理指标，对判断通胀黏性与出行需求具有参考价值。</p>
+      <div class="bilingual">
+        <p class="en-title">Fuel Price Searches Surpass 900 Million, A Proxy for Energy Cost Pressure</p>
+        <p class="en-summary">GasBuddy reports over 900 million searches and more than $3.1 billion in user savings. High-frequency fuel price queries serve as a real-time proxy for consumer energy cost pressure and inflation stickiness.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>real-time proxy</b> 实时代理指标</span>
+            <span class="vocab-item"><b>energy cost pressure</b> 能源成本压力</span>
+            <span class="vocab-item"><b>inflation stickiness</b> 通胀黏性</span>
+            <span class="vocab-item"><b>consumer demand</b> 消费需求</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>人们频繁查油价，说明油价正在影响钱包。这类搜索数据比官方统计更"实时"，能提前反映消费端的成本焦虑。</p>
+          <p class="dl dl-prospect"><span class="dl dl-prospect">📈 前景：</span>短期可作为通胀观察的辅助指标；中长期看，若电动化渗透继续提升，油价数据的宏观指示意义将逐步弱化，电价与充电成本数据的重要性上升。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>当出行能源结构切换完成，"油价焦虑"可能变成"电价与充电排队焦虑"，宏观监测指标需要一次系统性替换。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.gasbuddy.com/home" target="_blank">GasBuddy</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：材料科学今日缺少"突破性论文"，但三条线索指向同一逻辑——材料是算力与能源的物理边界。半导体的可调电导率决定芯片上限，电气导管标准决定基础设施安全底线，燃油价格数据则反映能源成本向消费端的传导。材料与标准的进步通常缓慢，但一旦形成代际差异，其影响将远超单一产品周期。</div>
+  </div>
+
+  <!-- 板块 6 中国政策与监管 -->
+  <div class="section">
+    <div class="section-title">🇨🇳 中国政策与监管</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">国家政务服务平台整合 <span class="num-key">43</span> 个部门 <span class="num-key">1391</span> 项政务服务</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">国家政务服务平台显示，已直通国务院部门服务，覆盖 <span class="num-key">43</span> 个部门的 <span class="num-key">1391</span> 项政务服务事项，并直通 <span class="num-key">31</span> 个省（自治区、直辖市）及新疆生产建设兵团。数字政府建设正从"上网"走向"跨部门通办"，成为营商环境与行政效能的关键抓手。</p>
+      <div class="bilingual">
+        <p class="en-title">National Government Service Platform Integrates 1,391 Items Across 43 Ministries</p>
+        <p class="en-summary">China's national government service platform now links 1,391 service items from 43 central departments and connects 31 provincial-level regions. Digital government is shifting from online presence to cross-departmental one-stop processing.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>digital government</b> 数字政府</span>
+            <span class="vocab-item"><b>one-stop service</b> 一站式服务</span>
+            <span class="vocab-item"><b>administrative efficiency</b> 行政效能</span>
+            <span class="vocab-item"><b>business environment</b> 营商环境</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>过去办事要跑多个部门窗口，现在相当于把 <span class="num-key">43</span> 个部门的柜台搬到同一个"网上大厅"，一次登录就能办多项事。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期看，跨省通办与电子证照互认将显著降低企业办事成本；中长期看，政务数据打通将为信用体系、社保医保结算与监管执法提供统一底座。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若政务数据与 AI 审批结合，大量标准化审批可能实现"秒批"，行政资源将集中到复杂裁量与风险识别上。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="http://gjzwfw.www.gov.cn/index.html" target="_blank">国家政务服务平台</a> / <a href="https://www.gov.cn/" target="_blank">中国政府网</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">比亚迪半导体：国内唯一实现车规级功率器件全链布局的样本</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+        <span class="risk-yellow">🟡 值得观察</span>
+      </div>
+      <p class="item-summary">公开资料显示，比亚迪半导体成立于 <span class="num-key">2004</span> 年，被描述为国内唯一实现车规级功率器件全链条布局的企业，覆盖 IGBT、SiC 等关键器件。在整车销量支撑下，"整车 + 自研芯片"的垂直整合模式正在成为应对外部芯片管制的重要缓冲。</p>
+      <div class="bilingual">
+        <p class="en-title">BYD Micro: A Vertically Integrated Automotive Semiconductor Model</p>
+        <p class="en-summary">Founded in 2004, BYD Micro is described as the only domestic player with a full automotive-grade power device chain, spanning IGBT and SiC. Vehicle volume provides internal demand that cushions external chip restrictions.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>automotive-grade</b> 车规级</span>
+            <span class="vocab-item"><b>power device</b> 功率器件</span>
+            <span class="vocab-item"><b>vertical integration</b> 垂直整合</span>
+            <span class="vocab-item"><b>silicon carbide (SiC)</b> 碳化硅</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>车规芯片是电动车的"油门与刹车控制中枢"。比亚迪自己做车又自己做芯片，相当于"开餐馆的自己种菜"，供应稳定性更强。</p>
+          <p class="dl dl-prospect"><span class="dl dl-prospect">📈 前景：</span>短期看，SiC 器件在高压平台车型中的渗透率将继续提升；中长期看，若产能外供，可能成为中国车规功率器件的重要供给方。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若"整车厂即芯片厂"成为行业常态，传统 Tier1 供应商的角色将被重新定义，汽车产业链的权力结构会向整车端集中。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://xueqiu.com/9466865662/375358803" target="_blank">雪球 · 比亚迪半导体业务全景解析</a> / <a href="https://xueqiu.com/S/SZ002594/" target="_blank">雪球 · 比亚迪</a></p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">外汇与汇率管理：中间价机制仍是稳预期核心工具</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-med">冲击：Med</span>
+      </div>
+      <p class="item-summary">国家外汇管理局与中国银行持续发布人民币汇率中间价及外汇牌价，覆盖美元、欧元、英镑、日元及澳门元、林吉特、卢布、兰特、韩元、迪拉姆、里亚尔等币种。在美元走强背景下，中间价与跨境资金流动管理成为稳定预期的主要政策抓手。</p>
+      <div class="bilingual">
+        <p class="en-title">FX Management: Central Parity Remains the Anchor for Expectations</p>
+        <p class="en-summary">SAFE and Bank of China publish daily central parity and FX quotes covering major and regional currencies. With the dollar firming, parity guidance and cross-border flow management serve as the main policy anchors.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>FX quote</b> 外汇牌价</span>
+            <span class="vocab-item"><b>cross-border flow</b> 跨境资金流动</span>
+            <span class="vocab-item"><b>exchange rate guidance</b> 汇率引导</span>
+            <span class="vocab-item"><b>policy anchor</b> 政策锚</span>
+          </div>
+        </div>
+      </div>
+      <details class="deepdive">
+        <summary>📖 深度解读</summary>
+        <div class="deepdive-content">
+          <p class="dl dl-what"><span class="dl-label">📌 是什么：</span>中间价像"官方给出的参考价"，每天公布，市场在此基础上浮动。它既是信号，也是工具。</p>
+          <p class="dl dl-prospect"><span class="dl dl-label">📈 前景：</span>短期看，若美元继续走强，中间价逆周期因子与外汇存款准备金率仍将发挥作用；中长期看，人民币跨境结算占比提升将削弱单一美元周期的影响。</p>
+          <p class="dl dl-vision"><span class="dl-label">🔮 畅想：</span>若多币种结算网络成熟，汇率波动的传导路径会变得更分散，单一货币冲击的破坏力将被稀释。</p>
+        </div>
+      </details>
+      <p class="item-source">来源：<a href="https://www.safe.gov.cn/safe/rmbhlzjj/" target="_blank">国家外汇管理局</a> / <a href="https://www.boc.cn/sourcedb/whpj/" target="_blank">中国银行 · 外汇牌价</a></p>
+    </div>
+
+    <div class="trend-comment">📊 板块趋势：中国政策端今日呈现"数字政府提效 + 产业自主补链 + 汇率稳预期"三条并行主线。政务服务跨部门整合提升的是制度效率，车规半导体的垂直整合提升的是供应链韧性，汇率中间价管理提升的是外部冲击的缓冲能力。三者共同指向一个目标：在外部管制与货币环境收紧的背景下，把不确定性尽量内部化。</div>
+  </div>
+
+  <!-- 板块 7 地缘政治 -->
+  <div class="section">
+    <div class="section-title">🌍 地缘政治与国际关系</div>
+
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">美国对古巴军事打击担忧升温，市场风险偏好受抑</span>
+        <span class="stars">⭐⭐⭐⭐</span>
+        <span class="impact impact-high">冲击：High</span>
+        <span class="risk-red">🔴 重大风险</span>
+      </div>
+      <p class="item-summary">市场消息将"美国对古巴军事打击的担忧"与芯片出口限制并列为压制情绪的两大因素，叠加美元走强，共同打击风险资产表现。地缘冲突预期一旦兑现，将直接推升能源与航运风险溢价，并加剧新兴市场资本外流。</p>
+      <div class="bilingual">
+        <p class="en-title">Concerns Over U.S. Military Action Against Cuba Weigh on Risk Sentiment</p>
+        <p class="en-summary">Market commentary cites fears of U.S. military action against Cuba alongside chip export restrictions as twin drags on sentiment. Escalation would raise energy and shipping risk premia and accelerate outflows from emerging markets.</p>
+        <div class="vocab-card">
+          <div class="vocab-title">📖 Key Vocabulary</div>
+          <div class="vocab-list">
+            <span class="vocab-item"><b>military strike</b> 军事打击</span>
+            <span class="vocab-item"><b>risk premium</b> 风险溢价</span>
+<footer><p>每日全球重要动态简报 · 由 DeepSeek AI 自动生成 · v2 深度解读版</p></footer>
+</body>
+</html>
